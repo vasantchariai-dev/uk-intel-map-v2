@@ -2573,7 +2573,7 @@
         "growth"
       ],
       "value_gbp_m": 120,
-      "value_note": "£120m government funding; c.2,500 homes.",
+      "value_note": "£120m government funding; c.2,500 homes. Size: 52 acres (21ha); GDV: £950m (est.); Up to 2,500 new homes; 5 minutes from Newcastle Central Station; Hines forward funding a 519 unit, all-electric net zero enabled residential scheme (Invest North East England, November 2026).",
       "funding": "Government",
       "stage": "delivering",
       "status": "Newcastle's most significant development site; within the MDZ.",
@@ -2604,6 +2604,11 @@
           "date": "2026-11-19",
           "change": "Listed as an Invest North East England investment profile (November 2026).",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/forth-yards"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added profile figures from Invest North East England.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/forth-yards"
         }
       ],
       "last_checked": "2026-11-30"
@@ -2621,7 +2626,7 @@
         "growth"
       ],
       "value_gbp_m": null,
-      "value_note": "Part of £104m creative industries package (March 2026); arena of 12,500–15,000 seats.",
+      "value_note": "Part of £104m creative industries package (March 2026); arena of 12,500–15,000 seats. Size: 27 acres (11ha); GDV: £470m (est.); Up to 1,600 new homes and business and employment for up to 4,000 jobs on council owned land; Development of a new world class arena and infrastructure on the Quays; Gateshead Energy Network will provide renewable heat and power (Invest North East England, November 2026).",
       "funding": "North East CA; Ask:PATRIZIA (developer partner)",
       "stage": "approved",
       "status": "First major scheme in the MDZ; stalled scheme rescued but scaled back.",
@@ -2647,6 +2652,11 @@
           "date": "2026-11-19",
           "change": "Listed as an Invest North East England investment profile (November 2026).",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/gateshead-quays-and-baltic-quarter"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added profile figures from Invest North East England.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/gateshead-quays-and-baltic-quarter"
         }
       ],
       "last_checked": "2026-11-30"
@@ -2665,7 +2675,7 @@
         "growth"
       ],
       "value_gbp_m": 120,
-      "value_note": "Up to £120m public (Sunderland City Council and North East CA) leveraging £450m from Fulwell 73 and Cain International.",
+      "value_note": "Up to £120m public (Sunderland City Council and North East CA) leveraging £450m from Fulwell 73 and Cain International. Size: 81 acres (33ha); GDV: £450m (est.); Up to 19 sound stages; One of the largest film and TV studio complexes in Europe; 1.7 million sq ft of development space; Potential to support more than 8,000 jobs (Invest North East England, November 2026).",
       "funding": "Public grant plus private",
       "stage": "approved",
       "status": "Revised planning permission granted; construction expected from autumn 2026. Subsidy referred to the CMA.",
@@ -2699,6 +2709,11 @@
         {
           "date": "2026-11-19",
           "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/crown-works-studios"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added profile figures from Invest North East England.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/crown-works-studios"
         }
       ],
@@ -2751,7 +2766,7 @@
         "commercialisation"
       ],
       "value_gbp_m": 11.26,
-      "value_note": "£11.255m Investment Zone grant for infrastructure and enabling works on Zone 1.",
+      "value_note": "£11.255m Investment Zone grant for infrastructure and enabling works on Zone 1. Size: 190 acres (77ha) site A further 56 acres (22ha) available for development plus an additional 75 acres (30ha) for future expansion; GDV: £350m (est.); Established in 2004, site is an Investment Zone; 175,000 sq. ft. of existing commercial floorspace; Expected growth to 2,000 employees on site; Less than ten minutes from the A1(M) (Invest North East England, November 2026).",
       "funding": "North East Investment Zone",
       "stage": "delivering",
       "status": "Science park expansion for low-carbon manufacturing, materials and research.",
@@ -2776,6 +2791,11 @@
         {
           "date": "2026-11-19",
           "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/netpark"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added profile figures from Invest North East England.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/netpark"
         }
       ],
@@ -2824,6 +2844,11 @@
         {
           "date": "2026-11-19",
           "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/leamside-investment-corridor"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added profile figures from Invest North East England.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/leamside-investment-corridor"
         }
       ],
@@ -8333,15 +8358,15 @@
       "aliases": [
         "Riverside Sunderland MDZ"
       ],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 1500,
+      "value_note": "Size: 79 acres (32ha) site with 48 acres (20ha) of developable land; GDV: £1.5bn; Up to 1 million sq. ft. of modern office space supporting 10,000 new jobs; 1,000 high quality new homes in four riverside neighbourhoods; Includes a world leading new eye hospital, Culture House – the national centre for creative smart cities, and Housing Innovation and Construction Skills Academy; Smart City technology and sustainable transport infrastructure including the New Wear Footbridge (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "approved",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Urban core and mixed use).",
+      "status": "Riverside Sunderland is a major city centre regeneration project transforming the former industrial heartland into a vibrant urban quarter. Planning: Riverside Sunderland SPD in place and numerous schemes consented.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8358,11 +8383,16 @@
       "lat": 54.906,
       "lng": -1.39,
       "place": "Riverside Sunderland",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: developers, investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/riverside-sunderland"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/riverside-sunderland"
         }
       ],
@@ -8370,15 +8400,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 500,
+      "value_note": "Size: 35 acres (14ha); GDV: £500m; Over 150,000 sq. ft across the NESST and Lipman buildings; Further c4 acres of development land for further investment opportunities (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
-      "loc_precision": "region",
-      "status": "Listed as an investment opportunity by Invest North East England (Science and innovation).",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status": "City Gateway East is a transformative programme led by Northumbria University, set in the heart of the city centre. Planning: City Gateway East is part of the City’s Urban Core Plan, to promote the growth of knowledge economy and support the expansion of Northumbria University’s research ambitions. Planning permission for NESST was granted in 2024 and construction is underway.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8390,16 +8420,21 @@
       "type": "capital_project",
       "themes": [
         "innovation",
-        "growth"
+        "skills"
       ],
-      "lat": 54.97,
-      "lng": -1.6,
-      "place": "North East",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Location not confirmed: shown as region-wide.",
+      "lat": 54.977,
+      "lng": -1.606,
+      "place": "Northumbria University city campus east, Newcastle",
+      "unknowns": "Seeking: developers, investors. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/city-gateway-east"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/city-gateway-east"
         }
       ],
@@ -8409,15 +8444,15 @@
       "aliases": [
         "Aykley Heads"
       ],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 250,
+      "value_note": "Size: 153 acres (62ha); GDV: £250m (est.); Prime city centre location near Durham’s UNESCO World Heritage Site, Durham University and Milburngate mixed-use development; High quality offices within a woodland setting, walking distance to Durham rail station and 10 minutes from the A1(M); Up to 400,000 sq. ft. of commercial space supporting circa 3,700 knowledge intensive jobs; Collaboration Agreement with Durham University to establish an Innovation District, including consented plans for an on site supercomputer (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "approved",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Science and innovation).",
+      "status": "The Durham Innovation District is a landmark development in the heart of the city, supported by Durham County Council and Durham University. Planning: Hybrid planning consent granted in 2021.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8434,11 +8469,16 @@
       "lat": 54.784,
       "lng": -1.588,
       "place": "Aykley Heads, Durham",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district"
         }
       ],
@@ -8449,14 +8489,14 @@
         "HIN"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 30 acres (12ha) with 20 acres (8ha) of development area; GDV: £500m+; 350,000 sq. ft. research and innovation; 350,000 sq. ft. business, employment and education; 100,000 NHS and other health-related facilities; 1,250 new homes, up to 15% affordable (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "delivering",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Science and innovation).",
+      "status": "The Health Innovation Neighbourhood is a 30 acre (12 ha) brownfield site located to the west of Newcastle City Centre. Planning: Outline planning permission. Demolition completed.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8473,11 +8513,16 @@
       "lat": 54.974,
       "lng": -1.643,
       "place": "Former Newcastle General Hospital site",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker assumes the former Newcastle General Hospital site.",
+      "unknowns": "Seeking: finance & investor partners. Timetable not given. Marker is approximate. The profile places it west of the city centre.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/health-innovation-neighbourhood"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/health-innovation-neighbourhood"
         }
       ],
@@ -8488,14 +8533,14 @@
         "Copelaw"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 240 acres (97.1ha); GDV: £300m+; Up to 1,435 homes including 1,343 dwellings and 92 extra care apartments; 15% affordable housing and 10% specifically designed for older residents (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Strategic housing).",
+      "status": "Copelaw is a designated housing development site in Newton Aycliffe. Planning: Outline planning application pending determination.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8511,11 +8556,16 @@
       "lat": 54.6285,
       "lng": -1.5449,
       "place": "Copelaw, Newton Aycliffe",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: developers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/copelaw-newton-aycliffe"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/copelaw-newton-aycliffe"
         }
       ],
@@ -8523,15 +8573,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 730,
+      "value_note": "Size: 150 acres (60ha); GDV: £730m (est.); Capacity for over 4,500 homes and 645,000 sq. ft. commercial floorspace; Supporting 11,000 jobs and contributing £900m annually; Ggreen spaces, walking and cycling routes (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Strategic housing).",
+      "status": "Metro Riverside is a landmark urban regeneration project centred on the Metrocentre, just 6km from Newcastle and Gateshead. Planning: Land designated as an Opportunity Area in the Local Plan. An Area Action Plan (AAP) that provides a framework for development and infrastructure will be adopted in 2027.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8547,11 +8597,16 @@
       "lat": 54.9619,
       "lng": -1.6687,
       "place": "Metro Riverside, Gateshead",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: developers, investors. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/metro-riverside"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/metro-riverside"
         }
       ],
@@ -8560,14 +8615,14 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 47 acres (19ha); 282 homes including 10% affordable; Set across 47 acres; Set across 47 acres, the site was granted planning permission in 2014 to provide a mix of 2, 3 and 4 bedroom homes offering a unique blend of urban convenience and rural charm. (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "approved",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Strategic housing).",
+      "status": "The North East Industrial Estate Housing Regeneration is a major brownfield redevelopment that will deliver 282 new homes in East Durham. Planning: Planning consent granted in 2024.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8583,11 +8638,16 @@
       "lat": 54.764,
       "lng": -1.32,
       "place": "North East Industrial Estate, Peterlee",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: house builders. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/north-east-industrial-estate-housing-regeneration-peterlee"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/north-east-industrial-estate-housing-regeneration-peterlee"
         }
       ],
@@ -8603,7 +8663,7 @@
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "region",
-      "status": "Listed as an investment opportunity by Invest North East England (Travel and transport).",
+      "status": "Four ports. One partnership to create green jobs, investment and growth.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8620,11 +8680,16 @@
       "lat": 54.97,
       "lng": -1.6,
       "place": "North East",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Region-wide listing.",
+      "unknowns": "Timetable not given.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/ports-and-airports"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/ports-and-airports"
         }
       ],
@@ -8632,15 +8697,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 36,
+      "value_note": "Size: 32 acres available accommodating units from 5,000 – 450,000 sq. ft.; GDV: £36m (est.); Funding available to accelerate site development; Over 120,000 sq. ft. of industrial and manufacturing space; 20 minutes to Newcastle International Airport (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "status": "Ashwood Business Park is a 32-acre development site in Ashington. Planning: Site allocated for employment used in Northumberland County Council local plan.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8656,11 +8721,16 @@
       "lat": 55.1682,
       "lng": -1.5388,
       "place": "Ashwood Business Park, Ashington",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: developers, investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/ashwood-business-park"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/ashwood-business-park"
         }
       ],
@@ -8668,15 +8738,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 200,
+      "value_note": "Size: 77 ha; GDV: £200m (est.); Large scale strategic development site offering over 3.25 million sq. ft. of industrial development; Excellent access to energy and digital connectivity; Minutes from deep-water Port of Blyth and Northumberland’s pioneering offshore wind cluster, located in a clean energy and manufacturing cluster; Adjacent to the North East AI Growth Zone site. (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
-      "loc_precision": "region",
-      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "loc_precision": "area",
+      "status": "Large scale strategic development site. Planning: TBC.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8689,14 +8759,19 @@
       "themes": [
         "growth"
       ],
-      "lat": 55.1,
-      "lng": -1.6,
-      "place": "Northumberland",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Location not confirmed: shown as region-wide.",
+      "lat": 55.155,
+      "lng": -1.53,
+      "place": "Cambois, near Blyth",
+      "unknowns": "Seeking: developers, investors, occupiers. Timetable not given. Marker is approximate. Location inferred from the profile (near the Port of Blyth, next to the North East AI Growth Zone site).",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/northumberland-strategic-investment-site"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/northumberland-strategic-investment-site"
         }
       ],
@@ -8705,14 +8780,14 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 12.5 hectares (5ha at Bates Clean Energy Terminal and 7.5ha at Battleship Wharf Terminal); GDV: £80 – 125m (est.); Direct deepwater quay access (7 heavy duty berths) and within the North East Investment Zone; Existing plug and play logistics solutions for inbound and outbound goods; Close proximity to UK and European offshore wind farms; Opportunities for private wire power purchase agreement (PPA) due to nearby landfall of offshore wind farms and international interconnectors (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "delivering",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "status": "Over 50 supply chain companies within the Blyth offshore energy cluster Planning: Blyth Estuary is a strategic employment area as per Northumberland Local Plan. Sites are Investment Zones.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8739,7 +8814,7 @@
       "lng": -1.5147,
       "place": "Port of Blyth",
       "parent": "ne-investment-zone",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
@@ -8750,21 +8825,26 @@
           "date": "2024-04-08",
           "change": "Investment Zone tax site, designated with effect from 8 April 2024.",
           "source": "https://assets.publishing.service.gov.uk/media/65e9a4a63649a20011ed641a/Blyth_tax_site_-_high_res.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/port-of-blyth"
         }
       ],
       "last_checked": "2026-11-30"
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 150,
+      "value_note": "Size: 82 acres (33ha); GDV: £150m (est.); Ability to offer industrial units from 20,000 to 1.5m sq. ft.; Close proximity to A1; 10 minutes to Newcastle International Airport; 14 minutes to the Port of Tyne (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "status": "Offering a variety of options, tailored to meet diverse business needs. Planning: Environmental Impact Assessment Scoping Development (EIA Development) for the erection of an industrial unit and associated means of access on part of the site issued in 2022. Concluded this is not EIA development.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8780,11 +8860,16 @@
       "lat": 55.0469,
       "lng": -1.6044,
       "place": "Weetslade, North Tyneside",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: developers, investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/weetslade-business-park"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/weetslade-business-park"
         }
       ],
@@ -8793,14 +8878,14 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 126 acres (51ha); GDV: £150m+ (est.); Planning Approval for 1m sq. ft. + of mixed use commercial space; Only Site able to deliver large scale development of over 500,000 sq. ft. footprints, Primary Substation with 9.3MVA power secured; Less than 5 miles to the Deep Water Port of Blyth with direct European and Global links; Part of the Unique Energy Central Partnership, with excellent connectivity to both A1 and A19 major road networks (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "approved",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "status": "Fully serviced 126 acre development site Planning: Allocated as a Prestigious Employment site with Outline Planning Approved for over 1m sq. ft. of space.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8816,11 +8901,16 @@
       "lat": 55.099,
       "lng": -1.604,
       "place": "West Hartford, Cramlington",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/west-hartford-business-park"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/west-hartford-business-park"
         }
       ],
@@ -8828,15 +8918,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 25,
+      "value_note": "Size: 17 acres (7ha); GDV: £25m (est.); Up to 500,000 sq. ft. of commercial and industrial floorspace; 10 minutes to Newcastle City Centre; In close proximity to the A1(M) and A19 (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "status": "Fossway Road presents 17 acres (7 ha) of development land, strategically located close to Newcastle City Centre and the Port of Tyne. Planning: Allocated as Employment Land in Local Plan.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8852,11 +8942,16 @@
       "lat": 54.9798,
       "lng": -1.5647,
       "place": "Fossway, Newcastle",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: developers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/fossway-road"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/fossway-road"
         }
       ],
@@ -8867,14 +8962,14 @@
         "Airlink"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 29 ha; GDV: £50m + (est.); Unique opportunity within the region; Largest undeveloped employment site in Newcastle-upon-Tyne; In close proximity to the A1 (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "status": "Newcastle Airport presents exceptional development opportunities, offering first-class business destinations with unparalleled connectivity. Planning: Airlink planning application submitted in Q2 2026 construction to begin in 2027.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8890,11 +8985,16 @@
       "lat": 55.034,
       "lng": -1.69,
       "place": "Newcastle International Airport",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airlink"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airlink"
         }
       ],
@@ -8905,14 +9005,14 @@
         "Airview Park"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 18 ha; Unique opportunity within the region; Unrivalled transport links, immediately adjacent to the Airport; 1.7 million working age population within a 60-minute drive time (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "delivering",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "status": "Newcastle Airport presents exceptional development opportunities, offering first-class business destinations with unparalleled connectivity. Planning: Airview Park is part-constructed. Site D to be constructed between 2030-2035.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8928,11 +9028,16 @@
       "lat": 55.036,
       "lng": -1.705,
       "place": "Newcastle International Airport",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airview-park"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airview-park"
         }
       ],
@@ -8941,14 +9046,14 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 300 acres (120ha) with Investment Zone status; GDV: >£1 billion; Geographically located within 24 hours of all UK offshore wind projects, close to A1(M) and A19, via Tyne Tunnel; Businesses on the River Tyne already employ over 4000 people in offshore wind and subsea engineering, with cable manufacturing and repair a key strength; The corridor is an Investment Zone (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "pipeline",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "status": "The River Tyne has been at the spearhead of offshore wind and clean energy growth in the North East, the home of clean energy in the UK. Planning: Local Plan employment sites.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -8965,11 +9070,16 @@
       "lat": 54.97,
       "lng": -1.58,
       "place": "River Tyne, Newcastle",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Overlaps the Green Energy Corridor and the Mayoral Development Zone. Marker is approximate.",
+      "unknowns": "Seeking: developers, investors. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/river-tyne-economic-corridor"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/river-tyne-economic-corridor"
         }
       ],
@@ -8977,15 +9087,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 170,
+      "value_note": "Size: 116 acres (55ha). Buildings available from 40,000 – 1,000,000 sq. ft.; GDV: £170m (est.); Richardson Barberry have started on site to deliver a new regional hub for DPD, on track for practical completion in June 2026; 1.7 million sq. ft. of industrial space supporting 3,000 jobs; Strategically based on the A1(M); Newcastle International Airport and Teesside Airport within 30 minutes (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "delivering",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "status": "Forrest Park forms an extension to the highly successful Newton Aycliffe Business Park, creating the largest industrial estate in North East England. Planning: Planning permission for Phase One and Phase Two secured in 2019. Construction of Phase One began in 2023. Richardson Barberry have started on site to deliver a new regional hub for DPD.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -9001,11 +9111,16 @@
       "lat": 54.606,
       "lng": -1.588,
       "place": "Forrest Park, Newton Aycliffe",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/forrest-park"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/forrest-park"
         }
       ],
@@ -9016,15 +9131,15 @@
         "IAMSS",
         "IAMP"
       ],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 140,
+      "value_note": "Size: 436 acres (166ha); GDV: £140m (est.); More than 5.39 million sq. ft. (531,401sqm) of industrial space creating 8,600 jobs, with an additional 327,000 sq. ft. (100,000sqm) on land which is currently safeguarded for future development.; Less than 15 minute drive to the Port of Sunderland and the Port of Tyne; Site is an Investment Zone; Part of the £160m North East Investment Zone, IAMSS is a designated tax site, offering incentives like Business Rates relief, Stamp Duty and NIC reductions, plus enhanced capital allowances. (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
       "stage": "delivering",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "status": "IAMSS is a nationally significant location for advanced manufacturing, spanning 436 acres in Sunderland. Planning: Most of the development parcels have either detailed or outline planning permission in place.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -9049,7 +9164,7 @@
       "lat": 54.9256,
       "lng": -1.4778,
       "place": "International Advanced Manufacturing Park, Sunderland",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
@@ -9060,6 +9175,11 @@
           "date": "2024-04-08",
           "change": "Investment Zone tax site, designated with effect from 8 April 2024.",
           "source": "https://assets.publishing.service.gov.uk/media/65e9a4ac3649a2001aed642a/Sunderland_tax_site_1250_scale.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/iamss"
         }
       ],
       "last_checked": "2026-11-30",
@@ -9070,14 +9190,14 @@
         "Integra 61"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Size: 205 acres (83ha), plus a further 153 acres (62ha) for future development; GDV: £400 million (est. phase 1 only); Up to 5,000 jobs and 300 new homes; An estimated 50,000 vehicle trips per day past the location; Easy access to the A688 and A1(M) and 14 minutes from Durham City Centre; Already home to a major Amazon fulfilment centre (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "delivering",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "status": "Integra 61 is part of a major development site, the largest logistics and manufacturing opportunity in the North East of England. Planning: Planning consent was granted in 2018 for up to 3 million sq. ft. 90% of this floorspace has now been delivered. In April 2026, permission has been granted for phase 2, comprising a further 3.2 million sq. ft. on adjacent land.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -9093,11 +9213,16 @@
       "lat": 54.7217,
       "lng": -1.5289,
       "place": "Integra 61, Bowburn",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/integra-61"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/integra-61"
         }
       ],
@@ -9105,15 +9230,15 @@
     },
     {
       "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "",
+      "value_gbp_m": 55,
+      "value_note": "Size: 46 acres (18.85ha) site with 37 acres (15ha) of development land available; GDV: £55m (est.); Over 325,000 sq. ft. of new floorspace, generating at least 450 jobs; Strategically located on the A19 corridor; Already home to pioneering low carbon businesses; Site located adjacent to Dalton Park, the region’s largest outlet shopping centre (Invest North East England, November 2026).",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "approved",
       "loc_precision": "area",
-      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "status": "Jade Business Park is an 18.85 hectare industrial employment site emerging as a green innovation cluster attracting high-growth firms into the region. Planning: Planning approval for Phase 2 was secured in February 2026. Phase 3 was granted outline planning permission in 2022.",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
@@ -9129,11 +9254,16 @@
       "lat": 54.8053,
       "lng": -1.3901,
       "place": "Jade Business Park, Murton",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "unknowns": "Seeking: investors, occupiers. Timetable not given. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/jade-business-park"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/jade-business-park"
         }
       ],
@@ -9339,7 +9469,7 @@
         "PsiQuantum"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Sci-Tech Daresbury campus: up to 1m sq ft, developer Sci-Tech Daresbury / Langtree, timescale 2019 to 2035.",
       "funding": "",
       "confidence": "high",
       "region": "lcr",
@@ -9356,6 +9486,10 @@
         {
           "title": "GOV.UK tax site map: Daresbury",
           "url": "https://assets.publishing.service.gov.uk/media/65e9a3eb3649a20011ed6417/Daresbury_Tax_Site_v2.pdf"
+        },
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "id": "lcr-daresbury-cryogenics",
@@ -9378,6 +9512,11 @@
           "date": "2024-04-08",
           "change": "Sci-Tech Daresbury is an Investment Zone tax site, designated with effect from 8 April 2024.",
           "source": "https://assets.publishing.service.gov.uk/media/65e9a3eb3649a20011ed6417/Daresbury_Tax_Site_v2.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added campus facts from the LCR Investment Opportunities brochure.",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "last_checked": "2026-11-30",
@@ -9468,7 +9607,7 @@
         "Mersey Multimodal Gateway"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Plots include HBC Field (Marshall CDP, 5.3–13.4ha), Liberty Park (Liberty/Stoford, 23 acres) and Viking Park (Esken, 27 acres, consent for 260,000 sq ft). Alstom opened in phase 1 (May 2024 brochure).",
       "funding": "",
       "confidence": "high",
       "type": "designation",
@@ -9490,6 +9629,10 @@
         {
           "title": "GOV.UK tax site map: 3MG, Widnes",
           "url": "https://assets.publishing.service.gov.uk/media/62135c948fa8f5490e284d31/3MG_Tax_Site.pdf"
+        },
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
@@ -9503,6 +9646,11 @@
           "date": "2026-11-30",
           "change": "Record added from the GOV.UK tax site maps.",
           "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added site facts from the LCR Investment Opportunities brochure.",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -9512,7 +9660,7 @@
         "Parkside"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "232 acres; up to 2.6m sq ft. Developer: Parkside Regeneration LLP; Parkside Link Road nearing completion (May 2024 brochure).",
       "funding": "",
       "confidence": "high",
       "type": "designation",
@@ -9533,6 +9681,10 @@
         {
           "title": "GOV.UK tax site map: Parkside, Newton-le-Willows",
           "url": "https://assets.publishing.service.gov.uk/media/62135eb58fa8f549071fc713/Parkside_Tax_Site.pdf"
+        },
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
@@ -9546,6 +9698,11 @@
           "date": "2026-11-30",
           "change": "Record added from the GOV.UK tax site maps.",
           "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added site facts from the LCR Investment Opportunities brochure.",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -9553,7 +9710,7 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "202ha (500 acres); £5bn potential development value; outline permission May 2012; up to 13,000 homes. Developer: Peel Waters (May 2024 brochure).",
       "funding": "",
       "confidence": "high",
       "type": "designation",
@@ -9575,6 +9732,10 @@
         {
           "title": "GOV.UK tax site map: Wirral Waters",
           "url": "https://assets.publishing.service.gov.uk/media/62135f29e90e0710c30a464a/Wirral_Waters_Tax_Site.pdf"
+        },
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
@@ -9588,6 +9749,11 @@
           "date": "2026-11-30",
           "change": "Record added from the GOV.UK tax site maps.",
           "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added site facts from the LCR Investment Opportunities brochure.",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -9597,7 +9763,7 @@
         "Maghull Health Discovery Park"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "42ha site owned by Mersey Care; digital mental health research, innovation, training and manufacturing.",
       "funding": "",
       "confidence": "high",
       "type": "designation",
@@ -9619,6 +9785,10 @@
         {
           "title": "GOV.UK tax site map: Maghull Health Park",
           "url": "https://assets.publishing.service.gov.uk/media/65e9a3f95b65240011f21b73/Maghull_Tax_Site_v2.pdf"
+        },
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "status": "Designated tax site, with effect from 8 April 2024. Businesses on the site can claim the tax reliefs.",
@@ -9632,6 +9802,11 @@
           "date": "2026-11-30",
           "change": "Record added from the GOV.UK tax site maps.",
           "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Added site facts from the LCR Investment Opportunities brochure.",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -9941,6 +10116,941 @@
           "date": "2026-11-30",
           "change": "Record added from the GOV.UK tax site maps.",
           "source": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "13ha of employment land and 13ha of green space; 650 jobs; £18.7m GVA.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-earlsfield-park",
+      "name": "Earlsfield Park, Knowsley",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "status": "Investment Zone location in Knowsley near M57 Junction 2.",
+      "lat": 53.418,
+      "lng": -2.865,
+      "place": "Near M57 Junction 2, Knowsley",
+      "parent": "lcr-investment-zone",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "Paddington Village"
+      ],
+      "value_gbp_m": null,
+      "value_note": "12ha (30 acres). Developer: Liverpool City Council / Sciontec.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "site",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-paddington-village",
+      "name": "Paddington Village, Knowledge Quarter",
+      "themes": [
+        "innovation",
+        "housing",
+        "growth"
+      ],
+      "status": "Residential, education and commercial site for life sciences and healthcare in KQ Liverpool, home to Hemisphere. Timescale 2017 to 2027.",
+      "lat": 53.406,
+      "lng": -2.9587,
+      "place": "Paddington Village, Liverpool",
+      "parent": "lcr-liverpool-central-kq",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "12.5ha (31 acres).",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-watson-street",
+      "name": "Watson St Works, St Helens",
+      "themes": [
+        "innovation",
+        "housing",
+        "growth"
+      ],
+      "status": "Emerging masterplan led by St Helens Council and NSG Pilkington for residential, commercial, R&D and industrial uses aimed at life sciences. SINA Medical to redevelop the former United Glass warehouse.",
+      "lat": 53.4505,
+      "lng": -2.736,
+      "place": "Canal Street, St Helens",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "42ha wider town centre.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-bootle",
+      "name": "Bootle town centre",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "status": "Sefton Council seeking investment partners; Bootle Area Action Plan under way. Timescale 2023 to 2033.",
+      "lat": 53.4465,
+      "lng": -2.9935,
+      "place": "Bootle Strand",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "Canning Place"
+      ],
+      "value_gbp_m": null,
+      "value_note": "2.64 acres, freehold.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-canning-place",
+      "name": "Canning Place (former Merseyside Police HQ)",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "status": "Waterfront site for hotel, offices, retail, leisure, residential or cultural use, from 2025.",
+      "lat": 53.4017,
+      "lng": -2.9894,
+      "place": "The Strand, Liverpool",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "11 acres.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-huyton",
+      "name": "Huyton town centre",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "status": "Knowsley Council seeking investment partners for office, residential, leisure and hotel uses over 0 to 10 years.",
+      "lat": 53.4123,
+      "lng": -2.8388,
+      "place": "Huyton, Knowsley",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Sites up to 3.5 acres; planning permission for 35,000 sq ft of extra retail.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-kirkby",
+      "name": "Kirkby town centre",
+      "themes": [
+        "growth"
+      ],
+      "status": "Knowsley Council inviting offers for mixed use.",
+      "lat": 53.4825,
+      "lng": -2.893,
+      "place": "Kirkby, Knowsley",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "60ha (148 acres). Developer: Peel Waters.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-liverpool-waters",
+      "name": "Liverpool Waters",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "status": "Outline planning consent; phase 1 under way. Office, commercial, residential, hotel and leisure.",
+      "lat": 53.4111,
+      "lng": -2.9981,
+      "place": "Liverpool Waterfront (north docks)",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-prescot",
+      "name": "Prescot town centre",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "status": "Knowsley Council seeking investment partners for residential, leisure and commercial uses.",
+      "lat": 53.429,
+      "lng": -2.8048,
+      "place": "Prescot",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "St Helens Town Centre"
+      ],
+      "value_gbp_m": null,
+      "value_note": "First phase includes a 75,070 sq ft mass-timber grade A office. Developer: St Helens Borough Council / English Cities Fund.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "approved",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-st-helens-town-centre",
+      "name": "St Helens town centre regeneration",
+      "themes": [
+        "growth"
+      ],
+      "status": "Outline consent; reserved matters expected March 2024; phase 1 due to start summer 2024.",
+      "lat": 53.4535,
+      "lng": -2.7375,
+      "place": "St Helens town centre",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "Woodside"
+      ],
+      "value_gbp_m": 250,
+      "value_note": "12ha (30 acres); £250m+ potential development value.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-woodside",
+      "name": "Woodside Waterfront, Birkenhead",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Wirral Council and Peel Waters: residential, leisure and commercial. Masterplan for adoption in 2024; 2024 to 2035.",
+      "lat": 53.3955,
+      "lng": -3.0086,
+      "place": "Woodside, Birkenhead",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "Dock Branch Park"
+      ],
+      "value_gbp_m": null,
+      "value_note": "14ha (34 acres).",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-dock-branch",
+      "name": "Dock Branch, Birkenhead",
+      "themes": [
+        "housing",
+        "nature"
+      ],
+      "status": "Birkenhead 2040 neighbourhood along the former Dock Branch railway, with a linear park. Masterplan for adoption 2024; 2025 to 2040.",
+      "lat": 53.393,
+      "lng": -3.028,
+      "place": "Dock Branch, Birkenhead",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": 75,
+      "value_note": "c.150,000 sq ft of offices; £75m development value. Wirral Growth Partnership.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-mallory-irvine",
+      "name": "Mallory and Irvine buildings, Birkenhead",
+      "themes": [
+        "growth"
+      ],
+      "status": "Office and ground-floor retail and leisure in Birkenhead town centre.",
+      "lat": 53.392,
+      "lng": -3.019,
+      "place": "Birkenhead town centre",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "91.1ha (225 acres); consent for 1.6m sq ft. Developer: Marshall CDP.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "approved",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-daresbury-park",
+      "name": "Daresbury Park",
+      "themes": [
+        "growth"
+      ],
+      "status": "Office-led site identified in the Freeport strategy.",
+      "lat": 53.3306,
+      "lng": -2.644,
+      "place": "Daresbury Park, Halton",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "28 acres for B2 and B8.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-north-perimeter-road",
+      "name": "North Perimeter Road, Knowsley Business Park",
+      "themes": [
+        "growth"
+      ],
+      "status": "Knowsley Council tender for the site (spring 2024).",
+      "lat": 53.4911,
+      "lng": -2.846,
+      "place": "Knowsley Business Park",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "Littlewoods Pools Building",
+        "Littlewoods Studios"
+      ],
+      "value_gbp_m": null,
+      "value_note": "c.4.7ha (11.67 acres). Developer: Capital and Centric.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "site",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-littlewoods",
+      "name": "Littlewoods, Edge Lane",
+      "themes": [
+        "culture",
+        "growth"
+      ],
+      "status": "Offices and commercial space with an emphasis on digital and creative industries. Phase 1 started in 2023; phase 2 from 2025.",
+      "lat": 53.4077,
+      "lng": -2.9383,
+      "place": "Littlewoods Building, Edge Lane",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": 75,
+      "value_note": "24ha (60 acres); £75m estimated development value. Developer: Peel Waters.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "approved",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-mea-park",
+      "name": "MEA Park, Wirral Waters",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "status": "Outline permission for light and general industry, distribution, offices, R&D and education, starting with conversion of the Mobil building.",
+      "lat": 53.401,
+      "lng": -3.048,
+      "place": "Beaufort Road, Birkenhead",
+      "parent": "lcr-wirral-waters",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "185 acres; hybrid consent for 2.21m sq ft. Developer: Miller Developments.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "approved",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-omega-west",
+      "name": "Omega West, St Helens",
+      "themes": [
+        "growth"
+      ],
+      "status": "B2 and B8 site by the M62, available immediately.",
+      "lat": 53.4081,
+      "lng": -2.6766,
+      "place": "Omega West, Bold, St Helens",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-parkside-east",
+      "name": "Parkside East (Tritax Symmetry)",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "status": "Strategic rail freight interchange proposal at Newton-le-Willows; DCO submission targeted for 2025.",
+      "lat": 53.455,
+      "lng": -2.59,
+      "place": "Parkside East, Newton-le-Willows",
+      "unknowns": "Whether the DCO was submitted. Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [
+        "Haydock Lane",
+        "Millfield Lane"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Haydock Lane (Canmoor): 20 acres, 290,000 sq ft, £50m GDV. Millfield Lane / Liverpool Road: 50 acres, allocated in the Local Plan.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-haydock",
+      "name": "Haydock Industrial Estate sites",
+      "themes": [
+        "growth"
+      ],
+      "status": "Industrial and warehousing sites; Haydock Lane timescale 2024 to 2025.",
+      "lat": 53.4731,
+      "lng": -2.6707,
+      "place": "Haydock Lane, Haydock",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "11.7ha (27.6 acres) across two sites.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-southport-business-park",
+      "name": "Southport Business Park",
+      "themes": [
+        "growth"
+      ],
+      "status": "Sefton Council site allocated for business uses.",
+      "lat": 53.627,
+      "lng": -2.9877,
+      "place": "Southport Business Park",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": 283,
+      "value_note": "104 acres (42ha); £283m estimated development value. Developer: BXB Land Solutions.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "approved",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-cowley-hill",
+      "name": "Cowley Hill, St Helens",
+      "themes": [
+        "housing"
+      ],
+      "status": "Brownfield housing site with outline planning permission; 5 to 7 years.",
+      "lat": 53.4599,
+      "lng": -2.747,
+      "place": "Cowley Hill, St Helens",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "10ha; up to 1,500 homes.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-festival-gardens",
+      "name": "Festival Gardens, South Liverpool",
+      "themes": [
+        "housing"
+      ],
+      "status": "Developer procurement from summer 2024, subject to planning; 2026 to 2036.",
+      "lat": 53.3723,
+      "lng": -2.9543,
+      "place": "Festival Gardens, Liverpool",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": 200,
+      "value_note": "7.6 acres; £200m+ potential development value.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-kings-dock",
+      "name": "King's Dock, Liverpool",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Residential-led mixed use by Liverpool City Council and the Combined Authority. Outline planning to be submitted in 2024.",
+      "lat": 53.3975,
+      "lng": -2.991,
+      "place": "King's Dock, Liverpool",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "lcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "19 acres, freehold, owned by Wirral Council.",
+      "funding": "",
+      "confidence": "medium",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2024-05-01",
+      "sources": [
+        {
+          "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        }
+      ],
+      "id": "lcr-bromborough-mod",
+      "name": "Former MOD site, Old Hall Road, Bromborough",
+      "themes": [
+        "housing"
+      ],
+      "status": "Residential development site.",
+      "lat": 53.3317,
+      "lng": -2.9709,
+      "place": "Old Hall Road, Bromborough",
+      "unknowns": "Facts are from a May 2024 brochure and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
+          "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
         }
       ],
       "last_checked": "2026-11-30"

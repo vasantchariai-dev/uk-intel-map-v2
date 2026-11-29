@@ -1446,7 +1446,7 @@
             "Riverside Sunderland MDZ"
           ],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "approved",
           "mapped": true
         },
         {
@@ -1454,8 +1454,8 @@
           "name": "City Gateway East",
           "aliases": [],
           "type": "capital_project",
-          "stage": "pipeline",
-          "mapped": false
+          "stage": "delivering",
+          "mapped": true
         },
         {
           "id": "ne-durham-innovation-district",
@@ -1464,7 +1464,7 @@
             "Aykley Heads"
           ],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "approved",
           "mapped": true
         },
         {
@@ -1474,7 +1474,7 @@
             "HIN"
           ],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "delivering",
           "mapped": true
         },
         {
@@ -1500,7 +1500,7 @@
           "name": "North East Industrial Estate housing regeneration, Peterlee",
           "aliases": [],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "approved",
           "mapped": true
         },
         {
@@ -1525,7 +1525,7 @@
           "aliases": [],
           "type": "capital_project",
           "stage": "pipeline",
-          "mapped": false
+          "mapped": true
         },
         {
           "id": "ne-port-of-blyth",
@@ -1548,7 +1548,7 @@
           "name": "West Hartford Business Park, Cramlington",
           "aliases": [],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "approved",
           "mapped": true
         },
         {
@@ -1576,7 +1576,7 @@
             "Airview Park"
           ],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "delivering",
           "mapped": true
         },
         {
@@ -1592,7 +1592,7 @@
           "name": "Forrest Park, Newton Aycliffe",
           "aliases": [],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "delivering",
           "mapped": true
         },
         {
@@ -1613,7 +1613,7 @@
             "Integra 61"
           ],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "delivering",
           "mapped": true
         },
         {
@@ -1621,7 +1621,7 @@
           "name": "Jade Business Park, Murton",
           "aliases": [],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "approved",
           "mapped": true
         }
       ]
@@ -2490,6 +2490,222 @@
           ],
           "type": "designation",
           "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-earlsfield-park",
+          "name": "Earlsfield Park, Knowsley",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-paddington-village",
+          "name": "Paddington Village, Knowledge Quarter",
+          "aliases": [
+            "Paddington Village"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-watson-street",
+          "name": "Watson St Works, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-bootle",
+          "name": "Bootle town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-canning-place",
+          "name": "Canning Place (former Merseyside Police HQ)",
+          "aliases": [
+            "Canning Place"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-huyton",
+          "name": "Huyton town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-kirkby",
+          "name": "Kirkby town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-liverpool-waters",
+          "name": "Liverpool Waters",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-prescot",
+          "name": "Prescot town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-st-helens-town-centre",
+          "name": "St Helens town centre regeneration",
+          "aliases": [
+            "St Helens Town Centre"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-woodside",
+          "name": "Woodside Waterfront, Birkenhead",
+          "aliases": [
+            "Woodside"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-dock-branch",
+          "name": "Dock Branch, Birkenhead",
+          "aliases": [
+            "Dock Branch Park"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-mallory-irvine",
+          "name": "Mallory and Irvine buildings, Birkenhead",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-daresbury-park",
+          "name": "Daresbury Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-north-perimeter-road",
+          "name": "North Perimeter Road, Knowsley Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-littlewoods",
+          "name": "Littlewoods, Edge Lane",
+          "aliases": [
+            "Littlewoods Pools Building",
+            "Littlewoods Studios"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-mea-park",
+          "name": "MEA Park, Wirral Waters",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-omega-west",
+          "name": "Omega West, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-parkside-east",
+          "name": "Parkside East (Tritax Symmetry)",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-haydock",
+          "name": "Haydock Industrial Estate sites",
+          "aliases": [
+            "Haydock Lane",
+            "Millfield Lane"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-southport-business-park",
+          "name": "Southport Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-cowley-hill",
+          "name": "Cowley Hill, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-festival-gardens",
+          "name": "Festival Gardens, South Liverpool",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-kings-dock",
+          "name": "King's Dock, Liverpool",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-bromborough-mod",
+          "name": "Former MOD site, Old Hall Road, Bromborough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
           "mapped": true
         }
       ]

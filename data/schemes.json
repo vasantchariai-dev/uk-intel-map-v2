@@ -4727,9 +4727,9 @@
         "Integrated Pipeline"
       ],
       "value_gbp_m": null,
-      "value_note": "Initial capacity of more than £1bn, including up to £150m of GMCA borrowing against future retained business rates. First allocation c.£400m, expected to unlock a further £1.3bn of investment, 2,945 homes and over 2 million sq ft of employment space. Do not add the site allocations to this figure: they come out of it.",
+      "value_note": "Initial capacity of more than £1bn (November 2025), raised to nearly £2bn in March 2026 with £0.3bn of aligned transport funding, a National Wealth Fund target of £0.5bn and £175m from government. First allocation c.£400m; March 2026 allocations £84.8m housing, £314.1m transport, £15m SMMC and a £10m social housing pilot. Do not add the site allocations to the fund figure.",
       "funding": "GMCA, including borrowing against retained business rates; £300m ring-fenced by the Greater Manchester Pension Fund",
-      "unknowns": "Whether every recommendation was approved as written (the report is the recommendation, not the minutes). Final terms for each allocation follow due diligence. Outcome of the March 2026 allocations.",
+      "unknowns": "Whether the March 2026 recommendations were approved as written. Station Gardens (Rochdale) and Crompton Place (Bolton) allocations are still to come. Further transport allocations were due in September 2026.",
       "confidence": "high",
       "id": "gm-good-growth-fund",
       "region": "gm",
@@ -4740,8 +4740,8 @@
         "housing"
       ],
       "stage": "approved",
-      "status": "On 28 November 2025 the Combined Authority was asked to approve borrowing of up to £150m and indicative allocations to nine housing and nine employment schemes (£222.2m and £147.5m), subject to due diligence. Funding for Wythenshawe town centre, Stretford town centre phase 2, Prestwich Village housing and Rochdale Station Gardens was to be considered in March 2026. The Integrated Pipeline is organised around six Growth Locations.",
-      "status_date": "2025-11-28",
+      "status": "Borrowing of up to £150m and the first indicative allocations approved on 28 November 2025 (minute GMCA 160/25). On 27 March 2026 the Combined Authority was asked to approve a second round: three housing schemes, six transport schemes, the SMMC and a social and affordable homes pilot. A subsidised loan call was opened, with allocations due in May 2026.",
+      "status_date": "2026-03-27",
       "lat": 53.48,
       "lng": -2.24,
       "loc_precision": "region",
@@ -4750,6 +4750,14 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
+        },
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "history": [
@@ -4757,6 +4765,16 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Borrowing and first allocations approved.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
+        },
+        {
+          "date": "2026-03-27",
+          "change": "Second round of allocations recommended; fund raised to nearly £2bn.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4777,7 +4795,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £34.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Far East Consortium.",
+      "status": "Approved for an indicative housing allocation of £34.1m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Far East Consortium.",
       "status_date": "2025-11-28",
       "lat": 53.4889,
       "lng": -2.2319,
@@ -4787,6 +4805,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -4795,6 +4817,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4815,7 +4842,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £17m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Glenbrook.",
+      "status": "Approved for an indicative housing allocation of £17m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Glenbrook.",
       "status_date": "2025-11-28",
       "lat": 53.4743,
       "lng": -2.2428,
@@ -4825,6 +4852,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -4833,6 +4864,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4853,7 +4889,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £16.3m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: This City.",
+      "status": "Approved for an indicative housing allocation of £16.3m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: This City.",
       "status_date": "2025-11-28",
       "lat": 53.4827,
       "lng": -2.2314,
@@ -4863,6 +4899,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -4871,6 +4911,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4893,7 +4938,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £35.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Muse.",
+      "status": "Approved for an indicative housing allocation of £35.1m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Muse.",
       "status_date": "2025-11-28",
       "lat": 53.5426,
       "lng": -2.1114,
@@ -4903,6 +4948,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -4911,6 +4960,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4934,7 +4988,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £23.4m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: English Cities Fund.",
+      "status": "Approved for an indicative housing allocation of £23.4m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: English Cities Fund.",
       "status_date": "2025-11-28",
       "lat": 53.484,
       "lng": -2.2648,
@@ -4944,6 +4998,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -4952,6 +5010,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4972,7 +5035,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £15m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Progressive Living / Picture This.",
+      "status": "Approved for an indicative housing allocation of £15m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Progressive Living / Picture This.",
       "status_date": "2025-11-28",
       "lat": 53.4094,
       "lng": -2.1583,
@@ -4982,6 +5045,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -4990,6 +5057,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5010,7 +5082,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £41.3m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Muse.",
+      "status": "Approved for an indicative housing allocation of £41.3m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Muse.",
       "status_date": "2025-11-28",
       "lat": 53.4057,
       "lng": -2.1624,
@@ -5020,6 +5092,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5028,6 +5104,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5048,7 +5129,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £26m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Cole Waterhouse / Heim Global.",
+      "status": "Approved for an indicative housing allocation of £26m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Cole Waterhouse / Heim Global.",
       "status_date": "2025-11-28",
       "lat": 53.4711,
       "lng": -2.3071,
@@ -5058,6 +5139,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5066,6 +5151,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5089,7 +5179,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative housing allocation of £14m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Heaton Group.",
+      "status": "Approved for an indicative housing allocation of £14m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Heaton Group.",
       "status_date": "2025-11-28",
       "lat": 53.5434,
       "lng": -2.633,
@@ -5099,6 +5189,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5107,6 +5201,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5126,7 +5225,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £17.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Harworth Group.",
+      "status": "Approved for an indicative employment allocation of £17.1m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Harworth Group.",
       "status_date": "2025-11-28",
       "lat": 53.558,
       "lng": -2.5323,
@@ -5136,6 +5235,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5145,6 +5248,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5152,7 +5260,7 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "£6.8m indicative Good Growth Fund allocation (GMCA, November 2025); 34,455 sq ft of employment space; a separate £15m allocation towards a new travel hub. The allocation is GMCA's contribution, not the scheme's total value.",
+      "value_note": "£6.8m indicative Good Growth Fund allocation (GMCA, November 2025); 34,455 sq ft of employment space; a separate £15m allocation towards a new travel hub. The allocation is GMCA's contribution, not the scheme's total value. March 2026: a further £34.9m indicative allocation for 248 homes for rent (62 at a 20% discount) by the Bury Council and Muse joint venture, alongside a £14m travel hub under construction.",
       "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
       "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
       "confidence": "high",
@@ -5162,10 +5270,11 @@
       "type": "capital_project",
       "themes": [
         "growth",
-        "transport"
+        "transport",
+        "housing"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £6.8m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Muse.",
+      "status": "Approved for an indicative employment allocation of £6.8m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Muse.",
       "status_date": "2025-11-28",
       "lat": 53.5304,
       "lng": -2.296,
@@ -5175,6 +5284,14 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
+        },
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5183,6 +5300,16 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
+        },
+        {
+          "date": "2026-03-27",
+          "change": "Second allocation recommended for the residential phase.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5203,7 +5330,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £22.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Property Alliance Group.",
+      "status": "Approved for an indicative employment allocation of £22.1m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Property Alliance Group.",
       "status_date": "2025-11-28",
       "lat": 53.4699,
       "lng": -2.2327,
@@ -5213,6 +5340,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5222,6 +5353,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5244,7 +5380,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £44m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Kendals Regeneration Ltd.",
+      "status": "Approved for an indicative employment allocation of £44m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Kendals Regeneration Ltd.",
       "status_date": "2025-11-28",
       "lat": 53.4817,
       "lng": -2.2471,
@@ -5254,6 +5390,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5262,6 +5402,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5281,7 +5426,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £13m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Mayfield Partnership.",
+      "status": "Approved for an indicative employment allocation of £13m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Mayfield Partnership.",
       "status_date": "2025-11-28",
       "lat": 53.4748,
       "lng": -2.2255,
@@ -5291,6 +5436,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5299,6 +5448,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5323,7 +5477,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £20m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Bruntwood SciTech / University of Manchester.",
+      "status": "Approved for an indicative employment allocation of £20m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Bruntwood SciTech / University of Manchester.",
       "status_date": "2025-11-28",
       "lat": 53.4776,
       "lng": -2.2381,
@@ -5333,6 +5487,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5342,6 +5500,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5362,7 +5525,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £7m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Mix Mcr JV.",
+      "status": "Approved for an indicative employment allocation of £7m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Mix Mcr JV.",
       "status_date": "2025-11-28",
       "lat": 53.359,
       "lng": -2.2934,
@@ -5376,6 +5539,10 @@
         {
           "title": "The Great North Investment Prospectus (May 2026)",
           "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5385,6 +5552,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5406,7 +5578,7 @@
         "growth"
       ],
       "stage": "pipeline",
-      "status": "Recommended for an indicative employment allocation of £7.6m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Tameside Council.",
+      "status": "Approved for an indicative employment allocation of £7.6m from the Good Growth Fund by the Combined Authority on 28 November 2025, subject to due diligence and a final approval. Developer: Tameside Council.",
       "status_date": "2025-11-28",
       "lat": 53.4865,
       "lng": -2.0987,
@@ -5416,6 +5588,14 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA minutes, 28 November 2025 (item GMCA 160/25: Good Growth Fund and Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
+        },
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "parent": "gm-good-growth-fund",
@@ -5424,6 +5604,16 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "date": "2025-11-28",
+          "change": "Indicative allocation approved by the Combined Authority (minute GMCA 160/25).",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf"
+        },
+        {
+          "date": "2026-03-27",
+          "change": "Final approval sought for £3.75m of the £7.6m loan.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -5436,7 +5626,7 @@
         "SMMC"
       ],
       "value_gbp_m": null,
-      "value_note": "GDV in excess of £1bn; 17m sq ft of employment space; 7,000 homes; 20,000 jobs (Great North Investment Prospectus, May 2026).",
+      "value_note": "GDV in excess of £1bn; 17m sq ft of employment space; 7,000 homes; 20,000 jobs (Great North Investment Prospectus, May 2026). March 2026: £52.1m indicative transport allocation for the Northern Gateway Western Access (c.3,000 homes, 1.2m sq m of employment space, 20,000 jobs) and up to £15m for the Sustainable Materials and Manufacturing Centre, the first major development in the Atom Valley MDZ.",
       "funding": "",
       "unknowns": "Phasing and occupiers. Highway funding for the Northern Gateway is still being sought from government. Marker is a geocode of Kingsway Business Park.",
       "confidence": "high",
@@ -5464,6 +5654,10 @@
         {
           "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "history": [
@@ -5471,6 +5665,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "date": "2026-03-27",
+          "change": "Western Access and SMMC allocations recommended.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -14040,6 +14239,280 @@
           "date": "2026-11-30",
           "change": "Record added from the Local Growth Plan.",
           "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-wythenshawe",
+      "name": "Wythenshawe town centre housing",
+      "themes": [
+        "housing"
+      ],
+      "value_note": "£26.0m indicative allocation; 423 homes (233 social rent, 109 extra care, 81 affordable rent). The allocation is GMCA's contribution, not the scheme total.",
+      "status": "Three brownfield developments by Wythenshawe Community Housing Group and Muse Places, starting a masterplan for 2,000 homes in Wythenshawe town centre over 15 years.",
+      "lat": 53.3802,
+      "lng": -2.2638,
+      "place": "Wythenshawe town centre",
+      "unknowns": "Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-stretford",
+      "name": "Stretford town centre phase 2",
+      "themes": [
+        "housing"
+      ],
+      "value_note": "£23.9m indicative allocation; 249 apartments for rent. Masterplan for up to 800 homes.",
+      "status": "First residential phase of the Trafford Council and Bruntwood joint venture redeveloping the former Arndale shopping centre, after the reimagined King Street.",
+      "lat": 53.446,
+      "lng": -2.309,
+      "place": "Stretford town centre",
+      "unknowns": "Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [
+        "Carrington Relief Road",
+        "New Carrington"
+      ],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-new-carrington",
+      "name": "New Carrington (Carrington Relief Road)",
+      "themes": [
+        "transport",
+        "housing",
+        "growth"
+      ],
+      "value_note": "£89.1m indicative transport allocation; unlocks 5,000 homes, 350,000 sq m of employment space and 4,000–5,300 jobs over 15 years.",
+      "status": "Carrington Relief Road, the main transport element for the New Carrington allocation in the Places for Everyone plan; c.£7m already funded.",
+      "lat": 53.4184,
+      "lng": -2.3752,
+      "place": "Carrington, Trafford",
+      "unknowns": "Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [
+        "Park Avenue",
+        "Northfold link road",
+        "Lee Hall"
+      ],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-park-avenue-northfold",
+      "name": "Park Avenue, Northfold (Bolton)",
+      "themes": [
+        "transport",
+        "housing",
+        "growth"
+      ],
+      "value_note": "£69.8m indicative transport allocation; unlocks 4,000 homes, 25,000 sq m and 1,250 jobs.",
+      "status": "Eastern gateway and first phase of the c.18km M61–M6 Northfold east–west link road near Westhoughton, with segregated active travel and bus provision. Supports the Lee Hall and Park Avenue planning application and Peel's Ryder Cup bid.",
+      "lat": 53.549,
+      "lng": -2.52,
+      "place": "Westhoughton, Bolton",
+      "corridor": "Northfold",
+      "unknowns": "Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-sandhills-metrolink",
+      "name": "Sandhills Metrolink stop",
+      "themes": [
+        "transport",
+        "housing"
+      ],
+      "value_note": "£60.0m indicative transport allocation; serves 15,000+ homes in Victoria North.",
+      "status": "Proposed new tram stop for Victoria North and the Vauxhall Gardens neighbourhood; outline design due to finish summer 2026.",
+      "lat": 53.497,
+      "lng": -2.2236,
+      "place": "Sandhills, Collyhurst, Manchester",
+      "unknowns": "Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-wigan-hindley-link",
+      "name": "Wigan–Hindley Link Road",
+      "themes": [
+        "transport",
+        "housing"
+      ],
+      "value_note": "£25.7m indicative allocation (the 15% local share); c.£128m sought from DfT; unlocks 2,000 homes and 1,460 jobs.",
+      "status": "New 4km link extending the A49 Link Road with a new crossing of the West Coast Main Line; DfT decision on the bid was expected imminently.",
+      "unknowns": "DfT funding decision. Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "lat": 53.537,
+      "lng": -2.59,
+      "place": "Between Wigan and Hindley",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gm",
+      "aliases": [],
+      "value_gbp_m": null,
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-03-27",
+      "sources": [
+        {
+          "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "id": "gm-godley-green",
+      "name": "Godley Green Garden Village",
+      "themes": [
+        "housing",
+        "transport"
+      ],
+      "value_note": "£17.4m indicative transport allocation; first allocation towards 2,150 homes, plus 7,000 sq m of employment and community uses and 600 jobs.",
+      "status": "Key strategic priority for Tameside; a residential allocation is to follow.",
+      "lat": 53.4522,
+      "lng": -2.0556,
+      "place": "Godley, Hyde",
+      "unknowns": "Whether the March 2026 recommendation was approved as written. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the March 2026 Good Growth Fund report.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
         }
       ],
       "last_checked": "2026-11-30"

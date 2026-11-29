@@ -133,6 +133,55 @@
     ]
   },
   {
+    "slug": "gm-good-growth-fund-2026-03",
+    "title": "GMCA, 27 March 2026: Good Growth Fund March allocations",
+    "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf",
+    "dated": "March 2026",
+    "md5": "d64e6fd42160d1e2b1ea5dcbd30dfc92",
+    "pages": 51,
+    "used_by": [
+      "gm-good-growth-fund",
+      "gm-prestwich",
+      "gm-ashton",
+      "gm-atom-valley",
+      "gm-wythenshawe",
+      "gm-stretford",
+      "gm-new-carrington",
+      "gm-park-avenue-northfold",
+      "gm-sandhills-metrolink",
+      "gm-wigan-hindley-link",
+      "gm-godley-green"
+    ]
+  },
+  {
+    "slug": "gmca-minutes-2025-11-28",
+    "title": "GMCA minutes, 28 November 2025",
+    "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s41396/4A%20Draft%20minutes%20GMCA%2028%20November%202025.pdf",
+    "dated": "November 2025",
+    "md5": "6c2a4ea42104d6182cc37a22b75b7a9a",
+    "pages": 18,
+    "used_by": [
+      "gm-good-growth-fund",
+      "gm-victoria-north",
+      "gm-whitworth-street-west",
+      "gm-postal-street",
+      "gm-princes-gate",
+      "gm-adelphi-village",
+      "gm-fletcher-street",
+      "gm-stockport-8",
+      "gm-trafford-wharf",
+      "gm-cottonworks-wigan",
+      "gm-wingates",
+      "gm-prestwich",
+      "gm-upper-brook-street",
+      "gm-kendals",
+      "gm-mayfield",
+      "gm-sister",
+      "gm-mix-manchester",
+      "gm-ashton"
+    ]
+  },
+  {
     "slug": "great-north-prospectus-2026",
     "title": "The Great North Investment Prospectus",
     "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",

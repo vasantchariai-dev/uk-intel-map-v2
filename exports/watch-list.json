@@ -2866,6 +2866,69 @@
           "type": "designation",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "gm-wythenshawe",
+          "name": "Wythenshawe town centre housing",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-stretford",
+          "name": "Stretford town centre phase 2",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-new-carrington",
+          "name": "New Carrington (Carrington Relief Road)",
+          "aliases": [
+            "Carrington Relief Road",
+            "New Carrington"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-park-avenue-northfold",
+          "name": "Park Avenue, Northfold (Bolton)",
+          "aliases": [
+            "Park Avenue",
+            "Northfold link road",
+            "Lee Hall"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-sandhills-metrolink",
+          "name": "Sandhills Metrolink stop",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-wigan-hindley-link",
+          "name": "Wigan–Hindley Link Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-godley-green",
+          "name": "Godley Green Garden Village",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
         }
       ]
     },

@@ -74,10 +74,10 @@ export const regionSchema = z.object({
   sectors: sectorsSchema,
 });
 
-export const OTHER_GROUPS = ['established', 'emerging', 'devolved'] as const;
+export const OTHER_GROUPS = ['established', 'emerging', 'devolved', 'councils'] as const;
 /** A non-priority region: drawn in grey, listed and zoomable, with no scheme records. */
 export const otherRegionSchema = z.object({
-  id: z.string().regex(/^[a-z]+$/),
+  id: z.string().regex(/^[a-z][a-z0-9]*$/),
   name: z.string().min(1),
   group: z.enum(OTHER_GROUPS),
   type: z.string().min(1),

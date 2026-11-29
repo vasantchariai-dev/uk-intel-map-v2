@@ -76,3 +76,26 @@ Note: West Midlands is built from constituent members only, which is how ONS dra
 | Mid Wales | Listed councils | 2 | 6960 |
 | South West Wales | Listed councils | 4 | 4791 |
 | Derry and Strabane | Listed councils | 1 | 1243 |
+| Argyll and Bute (gap fill) | ONS county or unitary authority | 1 | |
+| Armagh City, Banbridge and Craigavon (gap fill) | ONS county or unitary authority | 1 | |
+| Bedford (gap fill) | ONS county or unitary authority | 1 | |
+| Causeway Coast and Glens (gap fill) | ONS county or unitary authority | 1 | |
+| Central Bedfordshire (gap fill) | ONS county or unitary authority | 1 | |
+| Dumfries and Galloway (gap fill) | ONS county or unitary authority | 1 | |
+| Falkirk (gap fill) | ONS county or unitary authority | 1 | |
+| Fermanagh and Omagh (gap fill) | ONS county or unitary authority | 1 | |
+| Gloucestershire (gap fill) | ONS county or unitary authority | 6 | |
+| Herefordshire (gap fill) | ONS county or unitary authority | 1 | |
+| Isles of Scilly (gap fill) | ONS county or unitary authority | 1 | |
+| Luton (gap fill) | ONS county or unitary authority | 1 | |
+| Mid Ulster (gap fill) | ONS county or unitary authority | 1 | |
+| Moray (gap fill) | ONS county or unitary authority | 1 | |
+| Na h-Eileanan Siar (gap fill) | ONS county or unitary authority | 1 | |
+| North Northamptonshire (gap fill) | ONS county or unitary authority | 1 | |
+| North Somerset (gap fill) | ONS county or unitary authority | 1 | |
+| Orkney Islands (gap fill) | ONS county or unitary authority | 1 | |
+| Shetland Islands (gap fill) | ONS county or unitary authority | 1 | |
+| Shropshire (gap fill) | ONS county or unitary authority | 1 | |
+| Telford and Wrekin (gap fill) | ONS county or unitary authority | 1 | |
+| West Northamptonshire (gap fill) | ONS county or unitary authority | 1 | |
+| Worcestershire (gap fill) | ONS county or unitary authority | 6 | |

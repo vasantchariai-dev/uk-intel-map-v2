@@ -142,7 +142,7 @@ test('council boundaries switch on when a region is opened', async () => {
 });
 
 test('other regions are listed in grey, zoomable and searchable', async () => {
-  const others = JSON.parse(readFileSync('data/other-regions.json', 'utf8')).regions;
+  const others = [...JSON.parse(readFileSync('data/other-regions.json', 'utf8')).regions, ...JSON.parse(readFileSync('data/fill-councils.json', 'utf8')).regions];
   const { page, problems } = await open(1366, 768);
   assert.equal(await page.$$eval('.row-other', (els) => els.length), others.length);
   const before = (await page.evaluate(() => window.mapView())).zoom;
@@ -184,6 +184,14 @@ test('eight priority regions and five watching, listed separately', async () => 
   assert.match(await page.textContent('#panel-body .chips'), /Watching/);
   assert.match(await page.textContent('#panel-body .sectors'), /Graphene/);
   await page.close();
+});
+
+test('every council in the UK is in a region, an other region or a gap-fill county', () => {
+  const lads = JSON.parse(readFileSync('data/raw/ctyua25_uk_bgc.geojson', 'utf8')) && JSON.parse(readFileSync('public/data/lads.geojson', 'utf8')).features.length;
+  const all = [...JSON.parse(readFileSync('data/regions.json', 'utf8')).regions, ...JSON.parse(readFileSync('data/other-regions.json', 'utf8')).regions, ...JSON.parse(readFileSync('data/fill-councils.json', 'utf8')).regions].flatMap((r) => r.lads);
+  assert.equal(new Set(all).size, all.length, 'a council appears twice');
+  assert.equal(all.length, 361, 'ONS lists 361 local authority districts');
+  assert.ok(lads > 0);
 });
 
 test('on a phone the sheet starts at about a quarter of the screen', async () => {

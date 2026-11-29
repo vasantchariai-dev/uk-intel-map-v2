@@ -95,7 +95,11 @@ export function renderOverview(): string {
     <p class="hint">Shown in grey. Not priority or watching regions, so they carry no scheme records. Choose one to zoom to it.</p>
     ${OTHER_GROUPS.map((group) => {
       const items = otherRegions.filter((o) => o.group === group);
-      return `<h3>${GROUP_HEADINGS[group]} (${items.length})</h3>${list(items.map(otherRow))}`;
+      const block = `<h3>${GROUP_HEADINGS[group]} (${items.length})</h3>${list(items.map(otherRow))}`;
+      // The gap-fill list is long and carries no information, so it starts folded away.
+      return group === 'councils'
+        ? `<details class="fold"><summary>${GROUP_HEADINGS[group]} (${items.length})</summary><p class="hint">Councils not in any region above, shown in grey to complete the map.</p>${list(items.map(otherRow))}</details>`
+        : block;
     }).join('')}`;
 }
 
@@ -103,6 +107,7 @@ const GROUP_HEADINGS: Record<(typeof OTHER_GROUPS)[number], string> = {
   established: 'Established authorities in England',
   emerging: 'Emerging and proposed authorities in England',
   devolved: 'Deal areas and joint committees in Scotland, Wales and Northern Ireland',
+  councils: 'Other councils and counties',
 };
 
 function otherRow(o: OtherRegion): string {

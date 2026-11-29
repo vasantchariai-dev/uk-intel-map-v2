@@ -1,18 +1,20 @@
 # Location check
 
-Checked 180 mapped schemes (site and area precision). Region-wide schemes are not on the map and are not checked.
+Checked 291 mapped schemes (site and area precision). Region-wide schemes are not on the map and are not checked.
 
 Rules: flag a site more than 2km from the Nominatim geocode of its `place`; flag any scheme more than 10km outside its region polygon.
 Coordinates in `data/schemes.json` have **not** been changed. A geocode of a town name gives the town centre, so a flag is a prompt to check, not proof of an error.
 
-## Flagged for review (2)
+## Flagged for review (4)
 
 | Scheme | Precision | Place | Entered (lat, lng) | Geocode (lat, lng) | Offset (km) | Outside region (km) | Flag |
 |---|---|---|---|---|---|---|---|
 | tv-teesworks | site | Redcar | 54.605, -1.12 | 54.6179, -1.0688 | 3.6 | inside | 3.6km from geocode |
 | gcr-amids | site | Inchinnan / Glasgow Airport, Renfrewshire | 55.878, -4.428 | 55.8594, -4.4248 | 2.1 | inside | 2.1km from geocode |
+| bel-gobbins | site | The Gobbins, Islandmagee | 54.81, -5.7 | 54.7810, -5.7079 | 3.3 | inside | 3.3km from geocode |
+| gcr-clyde-waterfront-renfrew | site | Renfrew Bridge | 55.88, -4.388 | 56.1356, -3.9329 | 40.1 | inside | 40.1km from geocode |
 
-## Place could not be geocoded (12)
+## Place could not be geocoded (38)
 
 - tv-nzt-power: "Teesworks, Redcar"
 - gm-stockport-8: "Stockport town centre (Stockport MDC area)"
@@ -25,14 +27,47 @@ Coordinates in `data/schemes.json` have **not** been changed. A geocode of a tow
 - mk-lower-westside: "Lower Westside, Central Milton Keynes"
 - mk-events-venue: "Lower Westside, Central Milton Keynes"
 - ne-health-innovation-neighbourhood: "Former Newcastle General Hospital site"
+- ne-northumberland-strategic-site: "Cambois, near Blyth"
 - ne-forrest-park: "Forrest Park, Newton Aycliffe"
+- em-explore-park: "Explore Park, Worksop"
+- lcr-earlsfield-park: "Near M57 Junction 2, Knowsley"
+- lcr-dock-branch: "Dock Branch, Birkenhead"
+- lcr-mallory-irvine: "Birkenhead town centre"
+- lcr-kings-dock: "King's Dock, Liverpool"
+- bel-i4c: "St Patrick's Barracks, Ballymena"
+- bel-bangor-waterfront: "Bangor seafront"
+- bel-lagan-bridge: "River Lagan near Ormeau Park, Belfast"
+- sy-unity: "Unity, near Stainforth"
+- sy-carcroft-hav: "Carcroft Common, Doncaster"
+- tv-boho-zone: "Boho Zone, Middlesbrough"
+- tv-tees-central: "Tees Marshalling Yards, Thornaby"
+- tv-seah-wind: "Teesworks, Redcar"
+- ccr-aberthaw-tidal-lagoon: "Aberthaw coast"
+- gcr-canal-north-gateway: "Sighthill and Port Dundas, Glasgow"
+- gcr-collegelands-calton-barras: "Calton and the Barras, Glasgow"
+- gcr-govan-partick-bridge: "River Clyde, Govan"
+- gcr-gartcosh-glenboig: "Gartcosh and Glenboig"
+- yny-olympia-park: "Olympia Park, Barlby Road, Selby"
+- yny-gascoigne-wood: "Gascoigne Wood, Sherburn in Elmet"
+- yny-maltkiln: "Near Cattal, between Harrogate and York"
+- yny-scarborough-business-park: "Scarborough Business Park, Eastfield"
+- yny-woodsmith: "Woodsmith mine, near Whitby"
+- gm-stretford: "Stretford town centre"
+- gm-wigan-hindley-link: "Between Wigan and Hindley"
 
-## Outside the region boundary by 10km or less (2)
+## Outside the region boundary by 10km or less (9)
 
 Expected for some schemes, such as the Gigapark and the East Midlands Freeport airport site. Not corrected.
 
 - wm-gigapark: 0.5km outside West Midlands
 - em-freeport: 3.3km outside East Midlands
+- em-emagic: 1.8km outside East Midlands
+- lcr-woodside: 0.0km outside Liverpool City Region
+- lcr-north-perimeter-road: 0.2km outside Liverpool City Region
+- bel-bangor-waterfront: 0.0km outside Belfast Region City Deal
+- ccr-aberthaw-tidal-lagoon: 0.4km outside Cardiff Capital Region
+- gcr-govan-partick-bridge: 0.0km outside Glasgow City Region
+- gcr-inchgreen: 0.0km outside Glasgow City Region
 
 ## Identical coordinates (1 group)
 
@@ -206,12 +241,14 @@ These markers sit exactly on top of each other on the map. All remain reachable 
 | mk-east-west-rail | area | Bletchley station | 51.9955, -0.736 | 51.9966, -0.7374 | 0.2 | inside |  |
 | mk-sciot | area | Bletchley | 51.997, -0.735 | 51.9944, -0.7326 | 0.3 | inside |  |
 | ne-riverside-sunderland | area | Riverside Sunderland | 54.906, -1.39 | 51.3929, 0.5447 | 411.4 | inside |  |
+| ne-city-gateway-east | area | Northumbria University city campus east, Newcastle | 54.977, -1.606 | 54.9779, -1.6071 | 0.1 | inside |  |
 | ne-durham-innovation-district | area | Aykley Heads, Durham | 54.784, -1.588 | 54.7894, -1.5877 | 0.6 | inside |  |
 | ne-health-innovation-neighbourhood | area | Former Newcastle General Hospital site | 54.974, -1.643 | not found | n/a | inside |  |
 | ne-copelaw | area | Copelaw, Newton Aycliffe | 54.6285, -1.5449 | 54.6273, -1.5483 | 0.3 | inside |  |
 | ne-metro-riverside | area | Metro Riverside, Gateshead | 54.9619, -1.6687 | 54.9619, -1.6687 | 0.0 | inside |  |
 | ne-peterlee-housing | area | North East Industrial Estate, Peterlee | 54.764, -1.32 | 54.7728, -1.3685 | 3.3 | inside |  |
 | ne-ashwood | area | Ashwood Business Park, Ashington | 55.1682, -1.5388 | 55.1682, -1.5388 | 0.0 | inside |  |
+| ne-northumberland-strategic-site | area | Cambois, near Blyth | 55.155, -1.53 | not found | n/a | inside |  |
 | ne-port-of-blyth | area | Port of Blyth | 55.1334, -1.5147 | 55.1330, -1.5139 | 0.1 | inside |  |
 | ne-weetslade | area | Weetslade, North Tyneside | 55.0469, -1.6044 | 55.0469, -1.6044 | 0.0 | inside |  |
 | ne-west-hartford | area | West Hartford, Cramlington | 55.099, -1.604 | 55.1039, -1.5977 | 0.7 | inside |  |
@@ -224,3 +261,112 @@ These markers sit exactly on top of each other on the map. All remain reachable 
 | ne-integra-61 | area | Integra 61, Bowburn | 54.7217, -1.5289 | 54.7217, -1.5289 | 0.0 | inside |  |
 | ne-jade | area | Jade Business Park, Murton | 54.8053, -1.3901 | 54.8053, -1.3901 | 0.0 | inside |  |
 | lcr-daresbury-cryogenics | site | Sci-Tech Daresbury | 53.3434, -2.6398 | 53.3434, -2.6398 | 0.0 | inside |  |
+| lcr-3mg | area | 3MG, Ditton, Widnes | 53.355, -2.765 | 53.3673, -2.7640 | 1.4 | inside |  |
+| lcr-parkside | area | Parkside, Newton-le-Willows | 53.448, -2.6041 | 53.4480, -2.6041 | 0.0 | inside |  |
+| lcr-wirral-waters | area | Wirral Waters, Birkenhead | 53.4054, -3.0306 | 53.4054, -3.0306 | 0.0 | inside |  |
+| lcr-maghull | area | Maghull, Sefton | 53.518, -2.923 | 53.5176, -2.9443 | 1.4 | inside |  |
+| lcr-st-helens-campus | area | Glass Futures, St Helens | 53.4365, -2.721 | 53.4458, -2.7266 | 1.1 | inside |  |
+| em-emagic | area | East Midlands Gateway, Kegworth | 52.8335, -1.3005 | 52.8335, -1.3005 | 0.0 | 1.8 |  |
+| em-emip | area | Etwall, South Derbyshire | 52.879, -1.577 | 52.8819, -1.6018 | 1.7 | inside |  |
+| em-infinity-park | area | Infinity Park, Derby | 52.876, -1.4664 | 52.8760, -1.4664 | 0.0 | inside |  |
+| em-hartington | area | Hartington, Staveley, Chesterfield | 53.2731, -1.3491 | 53.2731, -1.3491 | 0.0 | inside |  |
+| em-explore-park | area | Explore Park, Worksop | 53.3, -1.16 | not found | n/a | inside |  |
+| tv-wilton | area | Wilton International, Redcar | 54.5895, -1.1123 | 54.5895, -1.1123 | 0.0 | inside |  |
+| lcr-earlsfield-park | area | Near M57 Junction 2, Knowsley | 53.418, -2.865 | not found | n/a | inside |  |
+| lcr-paddington-village | site | Paddington Village, Liverpool | 53.406, -2.9587 | 53.4060, -2.9587 | 0.0 | inside |  |
+| lcr-watson-street | area | Canal Street, St Helens | 53.4505, -2.736 | 53.4504, -2.6498 | 5.7 | inside |  |
+| lcr-bootle | area | Bootle Strand | 53.4465, -2.9935 | 53.4527, -2.9925 | 0.7 | inside |  |
+| lcr-canning-place | site | The Strand, Liverpool | 53.4017, -2.9894 | 53.4046, -2.9930 | 0.4 | inside |  |
+| lcr-huyton | area | Huyton, Knowsley | 53.4123, -2.8388 | 53.4114, -2.8382 | 0.1 | inside |  |
+| lcr-kirkby | area | Kirkby, Knowsley | 53.4825, -2.893 | 53.4821, -2.8886 | 0.3 | inside |  |
+| lcr-liverpool-waters | area | Liverpool Waterfront (north docks) | 53.4111, -2.9981 | 53.3992, -2.9918 | 1.4 | inside |  |
+| lcr-prescot | area | Prescot | 53.429, -2.8048 | 53.4276, -2.8042 | 0.2 | inside |  |
+| lcr-st-helens-town-centre | area | St Helens town centre | 53.4535, -2.7375 | 53.3199, -3.4900 | 52.1 | inside |  |
+| lcr-woodside | area | Woodside, Birkenhead | 53.3955, -3.0086 | 53.3955, -3.0086 | 0.0 | 0.0 |  |
+| lcr-dock-branch | area | Dock Branch, Birkenhead | 53.393, -3.028 | not found | n/a | inside |  |
+| lcr-mallory-irvine | area | Birkenhead town centre | 53.392, -3.019 | not found | n/a | inside |  |
+| lcr-daresbury-park | area | Daresbury Park, Halton | 53.3306, -2.644 | 53.3306, -2.6440 | 0.0 | inside |  |
+| lcr-north-perimeter-road | area | Knowsley Business Park | 53.4911, -2.846 | 53.4616, -2.8626 | 3.5 | 0.2 |  |
+| lcr-littlewoods | site | Littlewoods Building, Edge Lane | 53.4077, -2.9383 | 53.4077, -2.9383 | 0.0 | inside |  |
+| lcr-mea-park | area | Beaufort Road, Birkenhead | 53.401, -3.048 | 53.4025, -3.0481 | 0.2 | inside |  |
+| lcr-omega-west | area | Omega West, Bold, St Helens | 53.4081, -2.6766 | 53.4081, -2.6766 | 0.0 | inside |  |
+| lcr-parkside-east | area | Parkside East, Newton-le-Willows | 53.455, -2.59 | 53.4461, -2.5846 | 1.1 | inside |  |
+| lcr-haydock | area | Haydock Lane, Haydock | 53.4731, -2.6707 | 53.4731, -2.6707 | 0.0 | inside |  |
+| lcr-southport-business-park | area | Southport Business Park | 53.627, -2.9877 | 53.6270, -2.9877 | 0.0 | inside |  |
+| lcr-cowley-hill | area | Cowley Hill, St Helens | 53.4599, -2.747 | 53.4599, -2.7470 | 0.0 | inside |  |
+| lcr-festival-gardens | area | Festival Gardens, Liverpool | 53.3723, -2.9543 | 53.3723, -2.9543 | 0.0 | inside |  |
+| lcr-kings-dock | site | King's Dock, Liverpool | 53.3975, -2.991 | not found | n/a | inside |  |
+| lcr-bromborough-mod | area | Old Hall Road, Bromborough | 53.3317, -2.9709 | 53.3325, -2.9682 | 0.2 | inside |  |
+| bel-cdht | site | Ulster University Belfast campus | 54.603, -5.929 | 54.6047, -5.9293 | 0.2 | inside |  |
+| bel-studio-ulster | site | Giant's Park, Belfast | 54.625, -5.913 | 54.6365, -5.9089 | 1.3 | inside |  |
+| bel-digital-twin | area | Belfast Harbour | 54.613, -5.912 | 54.6317, -5.8908 | 2.5 | inside |  |
+| bel-andbc-hub | area | Holywood | 54.637, -5.841 | 54.6404, -5.8362 | 0.5 | inside |  |
+| bel-i4c | site | St Patrick's Barracks, Ballymena | 54.867, -6.27 | not found | n/a | inside |  |
+| bel-bangor-waterfront | area | Bangor seafront | 54.665, -5.67 | not found | n/a | 0.0 |  |
+| bel-carrickfergus | area | Carrickfergus | 54.714, -5.806 | 54.7136, -5.8073 | 0.1 | inside |  |
+| bel-newry-city-centre | area | Newry city centre | 54.176, -6.339 | 54.3107, -6.3664 | 15.1 | inside |  |
+| bel-royal-hillsborough | area | Royal Hillsborough | 54.462, -6.082 | 54.4628, -6.0831 | 0.1 | inside |  |
+| bel-gobbins | site | The Gobbins, Islandmagee | 54.81, -5.7 | 54.7810, -5.7079 | 3.3 | inside | 3.3km from geocode |
+| bel-mourne-gateway | area | Newcastle, County Down | 54.21, -5.92 | 54.2118, -5.8897 | 2.0 | inside |  |
+| bel-lagan-bridge | site | River Lagan near Ormeau Park, Belfast | 54.59, -5.92 | not found | n/a | inside |  |
+| bel-newry-relief-road | area | South of Newry | 54.16, -6.32 | 54.3255, -5.7215 | 43.0 | inside |  |
+| sy-olympic-legacy-park | area | Sheffield Olympic Legacy Park | 53.3978, -1.4233 | 53.3978, -1.4233 | 0.0 | inside |  |
+| sy-usid | area | Sheffield Business Park | 53.3957, -1.3826 | 53.3957, -1.3826 | 0.0 | inside |  |
+| sy-m1-j37 | area | Dodworth, Barnsley | 53.5442, -1.532 | 53.5442, -1.5320 | 0.0 | inside |  |
+| sy-m1-j36 | area | Hoyland, Barnsley | 53.5007, -1.4381 | 53.5007, -1.4381 | 0.0 | inside |  |
+| sy-the-seam | area | County Way, Barnsley | 53.5561, -1.4797 | 53.5561, -1.4797 | 0.0 | inside |  |
+| sy-goldthorpe | area | Goldthorpe, Barnsley | 53.5338, -1.3129 | 53.5338, -1.3129 | 0.0 | inside |  |
+| sy-unity | area | Unity, near Stainforth | 53.596, -1.028 | not found | n/a | inside |  |
+| sy-thorne-north | area | Thorne, Doncaster | 53.628, -0.935 | 53.6211, -0.9301 | 0.8 | inside |  |
+| sy-doncaster-city-centre | area | Doncaster city centre | 53.523, -1.14 | 53.5220, -1.1399 | 0.1 | inside |  |
+| sy-carcroft-hav | area | Carcroft Common, Doncaster | 53.5723, -1.1708 | not found | n/a | inside |  |
+| tv-house-of-fraser | site | Linthorpe Road, Middlesbrough | 54.5745, -1.235 | 54.5690, -1.2393 | 0.7 | inside |  |
+| tv-mands-middlesbrough | site | Linthorpe Road, Middlesbrough | 54.5752, -1.2355 | 54.5690, -1.2393 | 0.7 | inside |  |
+| tv-northern-studios | area | Hartlepool town centre | 54.686, -1.213 | 54.6854, -1.2160 | 0.2 | inside |  |
+| tv-boho-zone | area | Boho Zone, Middlesbrough | 54.577, -1.228 | not found | n/a | inside |  |
+| tv-tees-central | area | Tees Marshalling Yards, Thornaby | 54.56, -1.27 | not found | n/a | inside |  |
+| tv-darlington-economic-campus | area | Darlington town centre | 54.523, -1.548 | 54.5227, -1.5522 | 0.3 | inside |  |
+| tv-stockton-waterfront | area | Stockton town centre | 54.564, -1.315 | 54.5390, -1.2904 | 3.2 | inside |  |
+| tv-middlesbrough-station | site | Middlesbrough station | 54.579, -1.234 | 54.5789, -1.2347 | 0.0 | inside |  |
+| tv-hartlepool-regeneration | area | Hartlepool | 54.685, -1.21 | 54.6857, -1.2094 | 0.1 | inside |  |
+| tv-seah-wind | area | Teesworks, Redcar | 54.598, -1.13 | not found | n/a | inside |  |
+| ccr-newport-semiconductor-hub | area | Imperial Park, Newport | 51.553, -3.045 | 51.5517, -3.0371 | 0.6 | inside |  |
+| ccr-cardiff-parkway | area | St Mellons, east Cardiff | 51.527, -3.098 | 51.5220, -3.1363 | 2.7 | inside |  |
+| ccr-callaghan-square | site | Callaghan Square, Cardiff | 51.4755, -3.176 | 51.4753, -3.1742 | 0.1 | inside |  |
+| ccr-foundry | area | Newport | 51.551, -3.04 | 51.5719, -2.9752 | 5.0 | inside |  |
+| ccr-aberthaw-tidal-lagoon | area | Aberthaw coast | 51.38, -3.39 | not found | n/a | 0.4 |  |
+| gcr-place-and-growth | area | Westerhill, Bishopbriggs | 55.903, -4.224 | 55.9068, -4.1920 | 2.0 | inside |  |
+| gcr-m77-corridor | area | Barrhead | 55.8, -4.392 | 55.8011, -4.3900 | 0.2 | inside |  |
+| gcr-canal-north-gateway | area | Sighthill and Port Dundas, Glasgow | 55.871, -4.24 | not found | n/a | inside |  |
+| gcr-collegelands-calton-barras | area | Calton and the Barras, Glasgow | 55.856, -4.237 | not found | n/a | inside |  |
+| gcr-avenues | area | Glasgow city centre | 55.864, -4.256 | 55.8612, -4.2502 | 0.5 | inside |  |
+| gcr-govan-partick-bridge | site | River Clyde, Govan | 55.8645, -4.3065 | not found | n/a | 0.0 |  |
+| gcr-inchgreen | area | Inchgreen, Greenock | 55.942, -4.713 | 55.9420, -4.7171 | 0.3 | 0.0 |  |
+| gcr-ocean-terminal | site | Ocean Terminal, Greenock | 55.948, -4.752 | 55.9538, -4.7657 | 1.1 | inside |  |
+| gcr-inverkip | area | Inverkip | 55.905, -4.876 | 55.9061, -4.8724 | 0.3 | inside |  |
+| gcr-a8-m8-corridor | area | Eurocentral, North Lanarkshire | 55.845, -3.985 | 55.8376, -3.9960 | 1.1 | inside |  |
+| gcr-gartcosh-glenboig | area | Gartcosh and Glenboig | 55.889, -4.09 | not found | n/a | inside |  |
+| gcr-pan-lanarkshire-orbital | area | Ravenscraig, Motherwell | 55.785, -3.935 | 55.7771, -3.9762 | 2.7 | inside |  |
+| gcr-clyde-waterfront-renfrew | site | Renfrew Bridge | 55.88, -4.388 | 56.1356, -3.9329 | 40.1 | inside | 40.1km from geocode |
+| gcr-cathkin-relief-road | area | Cathkin, Rutherglen | 55.804, -4.201 | 55.8044, -4.1900 | 0.7 | inside |  |
+| gcr-greenhills-road | area | Greenhills Road, East Kilbride | 55.748, -4.205 | 55.7421, -4.1689 | 2.4 | inside |  |
+| gcr-east-kilbride-town-centre | area | East Kilbride town centre | 55.764, -4.177 | 55.7623, -4.1825 | 0.4 | inside |  |
+| gcr-slc-community-growth-areas | area | South Lanarkshire | 55.77, -4.05 | 55.5832, -3.8332 | 24.8 | inside |  |
+| gcr-exxon-bowling | area | Bowling, West Dunbartonshire | 55.93, -4.48 | 55.9311, -4.4929 | 0.8 | inside |  |
+| yny-olympia-park | area | Olympia Park, Barlby Road, Selby | 53.785, -1.055 | not found | n/a | inside |  |
+| yny-selby-station-gateway | site | Selby station | 53.7826, -1.0647 | 53.7829, -1.0634 | 0.1 | inside |  |
+| yny-eggborough | area | Eggborough, Selby | 53.712, -1.129 | 53.7016, -1.1544 | 2.0 | inside |  |
+| yny-gascoigne-wood | area | Gascoigne Wood, Sherburn in Elmet | 53.778, -1.239 | not found | n/a | inside |  |
+| yny-maltkiln | area | Near Cattal, between Harrogate and York | 53.985, -1.335 | not found | n/a | inside |  |
+| yny-middle-deepdale | area | Eastfield, Scarborough | 54.258, -0.43 | 54.2286, -0.3675 | 5.2 | inside |  |
+| yny-scarborough-business-park | area | Scarborough Business Park, Eastfield | 54.255, -0.415 | not found | n/a | inside |  |
+| yny-york-station-gateway | site | York station | 53.958, -1.093 | 53.9590, -1.0941 | 0.1 | inside |  |
+| yny-rail-innovation-hub | area | York Central | 53.962, -1.1 | 50.7492, -1.2765 | 357.4 | inside |  |
+| yny-woodsmith | site | Woodsmith mine, near Whitby | 54.438, -0.6 | not found | n/a | inside |  |
+| gm-wythenshawe | area | Wythenshawe town centre | 53.3802, -2.2638 | 53.3802, -2.2638 | 0.0 | inside |  |
+| gm-stretford | area | Stretford town centre | 53.446, -2.309 | not found | n/a | inside |  |
+| gm-new-carrington | area | Carrington, Trafford | 53.4184, -2.3752 | 53.4184, -2.3752 | 0.0 | inside |  |
+| gm-park-avenue-northfold | area | Westhoughton, Bolton | 53.549, -2.52 | 53.5502, -2.5226 | 0.2 | inside |  |
+| gm-sandhills-metrolink | site | Sandhills, Collyhurst, Manchester | 53.497, -2.2236 | 53.4970, -2.2236 | 0.0 | inside |  |
+| gm-wigan-hindley-link | area | Between Wigan and Hindley | 53.537, -2.59 | not found | n/a | inside |  |
+| gm-godley-green | area | Godley, Hyde | 53.4522, -2.0556 | 53.4522, -2.0556 | 0.0 | inside |  |

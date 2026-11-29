@@ -71,7 +71,7 @@
           "note": ""
         }
       ],
-      "documents_gaps": "The regional capital investment pipeline, which the Growth Plan says will set out the corridors in full, has not been found.",
+      "documents_gaps": "The regional capital investment pipeline has not been found. The list of red-rated Investment Programme schemes is in a WMCA Investment Board appendix that cannot be read from here.",
       "tier": "priority",
       "sectors": {
         "basis": "West Midlands Growth Plan (July 2025) names five sectors. Specialisms come from the WMCA Investment Prospectus 2025 and the earlier Plan for Growth (2022), which set out eight primary clusters and four nascent ones.",
@@ -237,6 +237,13 @@
           "url": "https://www.cardiffcapitalregion.wales/investment-hub/",
           "dated": "October 2025",
           "note": "Investment pipeline: Aberthaw, Investment Zone, Strategic Sites and Premises Fund. Direct PDF link not confirmed."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Wales Investment Prospectus",
+          "url": "https://tradeandinvest.wales/sites/tradeinvest/files/2026-07/Wales%20Investment%20Prospectus%20%28WG54629%29%20WEB%20ONLY.pdf",
+          "dated": "July 2026",
+          "note": "Welsh Government; includes Cardiff Parkway and Callaghan Square."
         }
       ],
       "documents_gaps": "",
@@ -397,6 +404,13 @@
           "url": "https://www.spt.co.uk/about-us/what-we-are-doing/clyde-metro/",
           "dated": "Not dated",
           "note": ""
+        },
+        {
+          "kind": "prospectus",
+          "title": "Glasgow City Region City Deal: projects",
+          "url": "https://glasgowcityregion.co.uk/city-deal/projects/",
+          "dated": "Not dated",
+          "note": "Project pages by council."
         }
       ],
       "documents_gaps": "No current investment prospectus found. The two Regional Projects of Scale are still unnamed.",
@@ -552,9 +566,16 @@
           "url": "https://www.infrastructure-ni.gov.uk/articles/eastern-transport-plan-etp-2035",
           "dated": "Not dated",
           "note": "In preparation. Replaces the Belfast Metropolitan Transport Plan 2015. Covers five councils, not Newry, Mourne and Down."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Belfast Region City Deal Annual Report 2024–25",
+          "url": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf",
+          "dated": "September 2025",
+          "note": "Full project list with funding and status."
         }
       ],
-      "documents_gaps": "No region-wide growth plan found. A digital Belfast Region investment guide is being developed by the Place Partnership. The transport plan is still in preparation.",
+      "documents_gaps": "No region-wide growth plan found. The Place Partnership is developing a Belfast Region investment guide. The transport plan is still in preparation.",
       "tier": "priority",
       "sectors": {
         "basis": "Belfast Region City Deal growth sectors and Invest in Belfast key sector pages. There is no single region-wide growth plan.",
@@ -689,9 +710,16 @@
           "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
           "dated": "May 2026",
           "note": "Covers the whole North."
+        },
+        {
+          "kind": "prospectus",
+          "title": "South Yorkshire Investment Zone prospectus",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf",
+          "dated": "July 2023",
+          "note": "Investment Zone sites and opportunity sites."
         }
       ],
-      "documents_gaps": "No published Local Transport Plan found. October 2026 board papers describe it as emerging.",
+      "documents_gaps": "No published Local Transport Plan found. The Investment Zone prospectus dates from 2023.",
       "tier": "priority",
       "sectors": {
         "basis": "South Yorkshire Growth Plan 2025–2035, Annex 1: sector strengths (pages 54 to 75).",
@@ -1311,7 +1339,7 @@
           "note": "26 investment profiles."
         }
       ],
-      "documents_gaps": "The North East Investment Prospectus document itself was not found. The investment profile pages could not be read from here, so the new records lack figures.",
+      "documents_gaps": "The North East Investment Prospectus document itself was not found; the Invest North East England profiles are used instead.",
       "tier": "watching",
       "sectors": {
         "basis": "North East Local Growth Plan 2025–2035 (updated April 2026): six areas of opportunity.",
@@ -1646,7 +1674,7 @@
           "note": "Second round: housing, six transport schemes and the SMMC."
         }
       ],
-      "documents_gaps": "The transport strategy documents themselves are on a host this environment cannot reach.",
+      "documents_gaps": "The transport strategy documents are on a host this environment cannot reach.",
       "tier": "watching",
       "sectors": {
         "basis": "Greater Manchester's five frontier sectors, from its Sector Development Plans (November 2025) and Innovation Plan 2035.",
@@ -1781,9 +1809,16 @@
           "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2023/07/STP-Main-Report-Design-Jan20-4.pdf",
           "dated": "January 2020",
           "note": "Older: adopted in 2020."
+        },
+        {
+          "kind": "growth_plan",
+          "title": "Tees Valley Local Growth Plan (draft brochure)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf",
+          "dated": "June 2026",
+          "note": "Draft. Six priority packages."
         }
       ],
-      "documents_gaps": "No investment prospectus found. The transport plan dates from 2020.",
+      "documents_gaps": "The Local Growth Plan is a draft. The transport plan dates from 2020.",
       "tier": "watching",
       "sectors": {
         "basis": "Tees Valley Local Growth Plan 2026–2036 (page), the Cabinet report on its priorities (December 2024) and the combined authority's key sector pages. The full plan is published as an online flipbook that could not be read.",
@@ -1933,9 +1968,16 @@
           "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229",
           "dated": "May 2026",
           "note": "Decision record; the strategy is attached as Appendix 1."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Liverpool City Region Investment Opportunities",
+          "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf",
+          "dated": "May 2024",
+          "note": "Site-by-site opportunities; dated 2024."
         }
       ],
-      "documents_gaps": "The Local Transport Plan is not yet published: the Growth Plan commits to publishing it.",
+      "documents_gaps": "The Local Transport Plan is not yet published. The site list dates from May 2024.",
       "tier": "watching",
       "sectors": {
         "basis": "Liverpool City Region Growth Plan 2025–2035: priority growth sectors, \"smart specialisms\" and supporting sectors.",

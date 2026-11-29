@@ -530,6 +530,89 @@
           "type": "capital_project",
           "stage": "proposed",
           "mapped": true
+        },
+        {
+          "id": "ccr-newport-semiconductor-hub",
+          "name": "Newport semiconductor hub (Investment Zone)",
+          "aliases": [
+            "Imperial Park",
+            "Newport semiconductor cluster"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ccr-cardiff-science-park",
+          "name": "Cardiff science and technology park (Investment Zone)",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": false
+        },
+        {
+          "id": "ccr-cardiff-parkway",
+          "name": "Cardiff Parkway",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ccr-callaghan-square",
+          "name": "Callaghan Square South Side, Cardiff",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ccr-foundry",
+          "name": "Compound semiconductor foundry",
+          "aliases": [
+            "The Foundry",
+            "CSC Foundry",
+            "Mega foundry"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-aberthaw-tidal-lagoon",
+          "name": "Aberthaw tidal lagoon",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "ccr-homes-for-region",
+          "name": "Homes for the Region (Housing Viability Gap Fund)",
+          "aliases": [
+            "Housing Viability Gap Fund"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ccr-innovation-investment-capital",
+          "name": "Innovation Investment Capital",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ccr-lipf",
+          "name": "Local Innovation Partnerships Fund (Cardiff Capital Region)",
+          "aliases": [
+            "LIPF"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },

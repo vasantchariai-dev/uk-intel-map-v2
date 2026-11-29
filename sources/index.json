@@ -273,6 +273,18 @@
     ]
   },
   {
+    "slug": "wales-investment-prospectus-2026",
+    "title": "Wales Investment Prospectus",
+    "url": "https://tradeandinvest.wales/sites/tradeinvest/files/2026-07/Wales%20Investment%20Prospectus%20%28WG54629%29%20WEB%20ONLY.pdf",
+    "dated": "July 2026",
+    "md5": "56622451999396c6d890b24d342a5736",
+    "pages": 25,
+    "used_by": [
+      "ccr-cardiff-parkway",
+      "ccr-callaghan-square"
+    ]
+  },
+  {
     "slug": "wm-growth-plan-2025",
     "title": "West Midlands Growth Plan",
     "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf",

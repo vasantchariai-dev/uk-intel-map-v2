@@ -3517,7 +3517,7 @@
       "value_note": "£160m over ten years; £500m private investment, 4,000 jobs and 3m sq ft expected.",
       "funding": "UK Government, supported by Welsh Government",
       "stage": "delivering",
-      "status": "Moving into delivery (October 2026); focused on Cardiff and Newport and the compound semiconductor cluster.",
+      "status": "Key sites announced 23 June 2025: a semiconductor hub in Newport and a science and technology park in Cardiff. Focus: advanced manufacturing (compound semiconductors) and digital and technology. Moving into delivery.",
       "status_date": "2026-10-05",
       "unknowns": "Sites and first projects.",
       "lat": 51.53,
@@ -3532,11 +3532,21 @@
         {
           "title": "Semiconductor Today: Investment Zone moving into delivery",
           "url": "https://semiconductor-today.com/news_items/2026/oct/ccr-051026.shtml"
+        },
+        {
+          "title": "GOV.UK: Cardiff Capital Region Investment Zone advances (26 June 2025)",
+          "url": "https://www.gov.uk/government/news/growth-and-local-jobs-top-of-the-agenda-as-cardiff-capital-region-investment-zone-advances"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2025-06-26",
+          "change": "Key sites announced: Newport semiconductor hub and a Cardiff science and technology park.",
+          "source": "https://www.gov.uk/government/news/growth-and-local-jobs-top-of-the-agenda-as-cardiff-capital-region-investment-zone-advances"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "ccr-wider-investment-fund",
@@ -3603,7 +3613,8 @@
       ],
       "confidence": "medium",
       "history": [],
-      "last_checked": "2026-11-14"
+      "last_checked": "2026-11-14",
+      "parent": "ccr-newport-semiconductor-hub"
     },
     {
       "id": "ccr-csconnected",
@@ -12524,6 +12535,352 @@
           "date": "2026-11-30",
           "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
           "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [
+        "Imperial Park",
+        "Newport semiconductor cluster"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2025-06-26",
+      "sources": [
+        {
+          "title": "GOV.UK: Cardiff Capital Region Investment Zone advances (26 June 2025)",
+          "url": "https://www.gov.uk/government/news/growth-and-local-jobs-top-of-the-agenda-as-cardiff-capital-region-investment-zone-advances"
+        }
+      ],
+      "id": "ccr-newport-semiconductor-hub",
+      "name": "Newport semiconductor hub (Investment Zone)",
+      "themes": [
+        "innovation",
+        "commercialisation",
+        "growth"
+      ],
+      "status": "Investment Zone key site: the semiconductor hub in Newport where KLA, IQE and Vishay are located, announced with the Industrial Strategy on 23 June 2025.",
+      "unknowns": "Site boundary and allocation from the £160m. Marker is approximate.",
+      "lat": 51.553,
+      "lng": -3.045,
+      "place": "Imperial Park, Newport",
+      "parent": "ccr-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from GOV.UK: Cardiff Capital Region Investment Zone advances (26 June 2025).",
+          "source": "https://www.gov.uk/government/news/growth-and-local-jobs-top-of-the-agenda-as-cardiff-capital-region-investment-zone-advances"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "region",
+      "status_date": "2025-06-26",
+      "sources": [
+        {
+          "title": "GOV.UK: Cardiff Capital Region Investment Zone advances (26 June 2025)",
+          "url": "https://www.gov.uk/government/news/growth-and-local-jobs-top-of-the-agenda-as-cardiff-capital-region-investment-zone-advances"
+        }
+      ],
+      "id": "ccr-cardiff-science-park",
+      "name": "Cardiff science and technology park (Investment Zone)",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Investment Zone key site: a new science and technology park to become the focus for R&D activity and investment in Cardiff.",
+      "unknowns": "Location not announced: shown as region-wide. Allocation and timetable. ",
+      "lat": 51.48,
+      "lng": -3.18,
+      "place": "Cardiff",
+      "parent": "ccr-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from GOV.UK: Cardiff Capital Region Investment Zone advances (26 June 2025).",
+          "source": "https://www.gov.uk/government/news/growth-and-local-jobs-top-of-the-agenda-as-cardiff-capital-region-investment-zone-advances"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "200 acres; £5bn GVA claimed. Sponsor: Cardiff Parkway Developments Ltd.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-07-01",
+      "sources": [
+        {
+          "title": "Wales Investment Prospectus (Welsh Government, July 2026)",
+          "url": "https://tradeandinvest.wales/sites/tradeinvest/files/2026-07/Wales%20Investment%20Prospectus%20%28WG54629%29%20WEB%20ONLY.pdf"
+        }
+      ],
+      "id": "ccr-cardiff-parkway",
+      "name": "Cardiff Parkway",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "status": "Transport-led business district around a planned new station in east Cardiff, with a direct rail gateway to Cardiff, Newport, Bristol and London. Promoted as a flagship capital investment project in the Wales Investment Prospectus.",
+      "unknowns": "Station funding and construction start. Marker is approximate.",
+      "lat": 51.527,
+      "lng": -3.098,
+      "place": "St Mellons, east Cardiff",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Wales Investment Prospectus (Welsh Government, July 2026).",
+          "source": "https://tradeandinvest.wales/sites/tradeinvest/files/2026-07/Wales%20Investment%20Prospectus%20%28WG54629%29%20WEB%20ONLY.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [],
+      "value_gbp_m": 100,
+      "value_note": "11.4 acres next to Cardiff Central; scope for 1.3m sq ft; £100m GDV. Sponsors: Welsh Government and Cardiff Council.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2026-07-01",
+      "sources": [
+        {
+          "title": "Wales Investment Prospectus (Welsh Government, July 2026)",
+          "url": "https://tradeandinvest.wales/sites/tradeinvest/files/2026-07/Wales%20Investment%20Prospectus%20%28WG54629%29%20WEB%20ONLY.pdf"
+        }
+      ],
+      "id": "ccr-callaghan-square",
+      "name": "Callaghan Square South Side, Cardiff",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "status": "Mixed-use offices, build-to-rent, leisure and retail promoted as a flagship capital investment project.",
+      "unknowns": "Developer and timetable. Marker is approximate.",
+      "lat": 51.4755,
+      "lng": -3.176,
+      "place": "Callaghan Square, Cardiff",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Wales Investment Prospectus (Welsh Government, July 2026).",
+          "source": "https://tradeandinvest.wales/sites/tradeinvest/files/2026-07/Wales%20Investment%20Prospectus%20%28WG54629%29%20WEB%20ONLY.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [
+        "The Foundry",
+        "CSC Foundry",
+        "Mega foundry"
+      ],
+      "value_gbp_m": null,
+      "value_note": "CCR acquired the foundry for £38m in 2017 (Investment Vision).",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region: project hub",
+          "url": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "id": "ccr-foundry",
+      "name": "Compound semiconductor foundry",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "status": "A major compound semiconductor foundry between Newport and Cardiff, as a regional anchor for high-end production. Listed as in delivery on the CCR project hub.",
+      "unknowns": "Current occupier terms and returns. Marker is approximate.",
+      "lat": 51.551,
+      "lng": -3.04,
+      "place": "Newport",
+      "parent": "ccr-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region: project hub.",
+          "source": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region: project hub",
+          "url": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "id": "ccr-aberthaw-tidal-lagoon",
+      "name": "Aberthaw tidal lagoon",
+      "themes": [
+        "energy"
+      ],
+      "status": "Early development of a proposed tidal lagoon at Aberthaw on the South Wales coast.",
+      "unknowns": "Scale, cost, partners and consenting route. Marker is approximate.",
+      "lat": 51.38,
+      "lng": -3.39,
+      "place": "Aberthaw coast",
+      "parent": "ccr-aberthaw",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region: project hub.",
+          "source": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [
+        "Housing Viability Gap Fund"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Housing Viability Gap Fund 1: £35m (Investment Vision).",
+      "funding": "",
+      "confidence": "high",
+      "type": "fund",
+      "stage": "delivering",
+      "loc_precision": "region",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region: project hub",
+          "url": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "id": "ccr-homes-for-region",
+      "name": "Homes for the Region (Housing Viability Gap Fund)",
+      "themes": [
+        "housing"
+      ],
+      "status": "Viability gap funding to unlock stalled residential sites across the region.",
+      "unknowns": "Sites funded. ",
+      "lat": 51.55,
+      "lng": -3.2,
+      "place": "Cardiff Capital Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region: project hub.",
+          "source": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [],
+      "value_gbp_m": 50,
+      "value_note": "£50m equity fund.",
+      "funding": "",
+      "confidence": "high",
+      "type": "fund",
+      "stage": "delivering",
+      "loc_precision": "region",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region: project hub",
+          "url": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "id": "ccr-innovation-investment-capital",
+      "name": "Innovation Investment Capital",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Equity fund for scale-up businesses across the region.",
+      "unknowns": "Portfolio. ",
+      "lat": 51.55,
+      "lng": -3.2,
+      "place": "Cardiff Capital Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region: project hub.",
+          "source": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "ccr",
+      "aliases": [
+        "LIPF"
+      ],
+      "value_gbp_m": 30,
+      "value_note": "£30m earmarked by UK Government.",
+      "funding": "",
+      "confidence": "high",
+      "type": "fund",
+      "stage": "approved",
+      "loc_precision": "region",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region: project hub",
+          "url": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "id": "ccr-lipf",
+      "name": "Local Innovation Partnerships Fund (Cardiff Capital Region)",
+      "themes": [
+        "innovation"
+      ],
+      "status": "Targeted innovation investment in South East Wales.",
+      "unknowns": "Projects funded. ",
+      "lat": 51.55,
+      "lng": -3.2,
+      "place": "Cardiff Capital Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region: project hub.",
+          "source": "https://www.cardiffcapitalregion.wales/project-hub/"
         }
       ],
       "last_checked": "2026-11-30"

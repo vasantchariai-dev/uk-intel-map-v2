@@ -90,7 +90,7 @@ export const UPDATE_NAME = /^\d{4}-\d{2}-\d{2}-[a-z0-9]+\.json$/;
 export function pendingFiles(dir: string): string[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
+    .filter((f) => UPDATE_NAME.test(f))
     .sort()
     .map((f) => join(dir, f));
 }

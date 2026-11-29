@@ -71,3 +71,33 @@ test('the repository has no pending update files with problems', () => {
   const r = spawnSync(tsx, ['scripts/check-updates.ts'], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stdout + r.stderr);
 });
+
+test('pull-updates takes proposals from watcher branches, drops what the map already has, and never pulls twice', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'pull-'));
+  const cw = join(dir, 'councilwatch');
+  const sh = (cmd, cwd) => spawnSync('sh', ['-c', cmd], { cwd, encoding: 'utf8' });
+  sh(`git init -q -b main "${cw}" && git -C "${cw}" -c user.email=t@t -c user.name=t commit -q --allow-empty -m init && git -C "${cw}" checkout -q -b watcher/2026-11-30`);
+  const doc = JSON.parse(readFileSync('tests/fixtures/2026-11-30-wm.json', 'utf8'));
+  doc.new.push({ ...doc.new[0], id: 'wm-smithfield-2', name: 'Smithfield' });
+  doc.patches.push({ ...doc.patches[0], id: 'wm-not-on-map' });
+  cpSync('tests/fixtures', join(cw, 'updates'), { recursive: true });
+  writeFileSync(join(cw, 'updates', '2026-11-30-wm.json'), JSON.stringify(doc));
+  sh(`git add -A && git -c user.email=t@t -c user.name=t commit -q -m proposals`, cw);
+  for (const f of ['schemes.json', 'regions.json']) cpSync(join('data', f), join(dir, 'data', f));
+  const pull = () =>
+    spawnSync(tsx, ['scripts/pull-updates.ts', '--repo', cw, '--data-dir', join(dir, 'data'), '--updates-dir', join(dir, 'updates'), '--cache', join(dir, 'cache.git')], { encoding: 'utf8' });
+  const first = pull();
+  assert.equal(first.status, 0, first.stderr);
+  assert.match(first.stdout, /dropped: patch for wm-not-on-map/);
+  assert.match(first.stdout, /dropped: new scheme "Smithfield": the map already tracks it/);
+  const got = JSON.parse(readFileSync(join(dir, 'updates', '2026-11-30-wm.json'), 'utf8'));
+  assert.deepEqual(got.patches.map((p) => p.id), ['wm-sports-quarter']);
+  assert.deepEqual(got.new.map((n) => n.id), ['wm-fixture-hub']);
+  assert.match(pull().stdout, /0 file\(s\) pulled/);
+});
+
+test('exports/watch-list.json is up to date with the schemes', () => {
+  const before = readFileSync('exports/watch-list.json', 'utf8');
+  spawnSync('node', ['scripts/export-watch-list.mjs'], { encoding: 'utf8' });
+  assert.equal(readFileSync('exports/watch-list.json', 'utf8'), before, 'run npm run export-watch-list and commit the result');
+});

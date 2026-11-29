@@ -13,7 +13,9 @@
     "test:e2e": "npm run build && node --test \"tests/*.test.mjs\"",
     "catapults": "node --disable-warning=ExperimentalWarning scripts/fetch-catapults.mjs",
     "apply-updates": "tsx scripts/apply-updates.ts",
-    "check-updates": "tsx scripts/check-updates.ts"
+    "check-updates": "tsx scripts/check-updates.ts",
+    "pull-updates": "tsx scripts/pull-updates.ts",
+    "export-watch-list": "node scripts/export-watch-list.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^5.24.1",

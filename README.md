@@ -50,7 +50,10 @@ To add a region that is not yet in `data/regions.json`, add it there with its co
 
 ## Proposed updates (council papers watcher)
 
-The council papers watcher (`vasantchariai-dev/councilwatch`) and any other agent propose changes as files in `updates/`, on a `watcher/YYYY-MM-DD` branch. They never edit the data directly. The format and rules are in [`AGENT.md`](AGENT.md).
+The council papers watcher (`vasantchariai-dev/councilwatch`) keeps its own data and writes proposed changes on `watcher/YYYY-MM-DD` branches in its own repository. It never edits the map's data. The format and rules are in [`AGENT.md`](AGENT.md).
+
+- `npm run pull-updates` copies new proposals from the watcher's branches into `updates/`, dropping any the map already has or can't use, and lists what it dropped.
+- `exports/watch-list.json` lists every scheme on the map, so the watcher can add the names to its search terms. `npm run export-watch-list` regenerates it; `apply-updates` does so automatically.
 
 - `npm run check-updates` checks the pending files. It runs on every pull request.
 - `npm run apply-updates -- --dry-run` shows what they would change.

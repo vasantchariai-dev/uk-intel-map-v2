@@ -4,22 +4,22 @@ This is for any agent that proposes changes to the map's data, such as the counc
 
 ## 1. The one rule
 
-**Never edit `data/schemes.json`, `data/regions.json` or `data/assets.json`.** Write a proposal file into `updates/`. A person reviews it and runs `npm run apply-updates`, which is the only thing that changes the data.
+**Never edit the map's `data/` files.** Propose changes as files. A person reviews them and runs `npm run apply-updates`, which is the only thing that changes the data.
 
-## 2. Where the current data is
+## 2. How the watcher and the map share work
 
-Always read the live data from `main` of `vasantchariai-dev/uk-intel-map-v2`, not from a copy:
+- **The watcher keeps its own data** (`councilwatch/data/`). Its scheme ids are the same as the map's, so its proposals line up.
+- **The watcher writes proposals in its own repository**: `updates/YYYY-MM-DD-<region>.json` on a branch named `watcher/YYYY-MM-DD`, pushed to `vasantchariai-dev/councilwatch`. Never to `main`.
+- **The map pulls them.** `npm run pull-updates` in this repository fetches every `watcher/*` branch, copies new files into `updates/` here, and drops anything the map can't use:
+  - patches for a scheme id the map doesn't have;
+  - "new scheme" proposals the map already tracks, matched by id, name or alias.
+  Each dropped item is listed, never silently lost. A file is pulled once; `updates/pulled.json` records what was taken.
+- **Extra search terms.** The map tracks some schemes the watcher may not know yet. `exports/watch-list.json` in this repository lists every scheme on the map (id, region, tier, name, aliases). The watcher can add these names to its search terms without changing its own data. Its raw address is `https://raw.githubusercontent.com/vasantchariai-dev/uk-intel-map-v2/main/exports/watch-list.json`, and it is regenerated whenever the map's schemes change.
 
-- schemes: `https://raw.githubusercontent.com/vasantchariai-dev/uk-intel-map-v2/main/data/schemes.json`
-- regions (with `tier`, councils and sector strengths): `https://raw.githubusercontent.com/vasantchariai-dev/uk-intel-map-v2/main/data/regions.json`
+## 3. Files
 
-Match findings to schemes by `id`, `name` and every entry in `aliases`. A scheme's `region` tells you which region it belongs to.
-
-## 3. Where the file goes
-
-- **Folder:** `updates/` in this repository.
-- **Name:** `updates/YYYY-MM-DD-<region>.json`, using the region's `id` from `regions.json` (for example `2026-11-30-wm.json`). One file per region per day. A second run on the same day adds to the same file.
-- **Branch:** commit on a branch named `watcher/YYYY-MM-DD` and push it. Never push to `main`. A pull request from that branch runs `npm run check-updates` automatically, which catches format errors before anyone reviews it.
+- **Name:** `updates/YYYY-MM-DD-<region>.json`, using the region id (for example `2026-11-30-wm.json`). One file per region per day; a second run on the same day adds to the same file.
+- **Ids:** patch only ids that exist in the watcher's data or in `exports/watch-list.json`. A new scheme's id starts with its region id and a hyphen.
 
 ## 4. The format
 
@@ -84,7 +84,7 @@ If you can't quote it, don't propose it.
 
 ## 6. What happens next
 
-1. The pull request runs the checks. A file that fails is not reviewed until it is fixed.
+1. `npm run pull-updates` brings the files into this repository; `npm run check-updates` checks them (it also runs on every pull request here).
 2. A person runs `npm run apply-updates`, sees each change as "was" and "now" with its quote, and accepts or rejects it one at a time.
 3. Accepted changes go into `data/schemes.json` with a `history` entry and the source. They then appear on the map's "What's moved" view.
 4. Reviewed files move to `updates/applied/`, with a note of what was accepted and rejected. Don't propose a rejected change again unless a newer paper supports it.

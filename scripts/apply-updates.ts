@@ -12,6 +12,7 @@
 // Reviewed files move to updates/applied/ with a note of what was accepted.
 import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { createInterface } from 'node:readline';
 import { LOC_PRECISIONS, SCHEME_TYPES, STAGES, THEMES, type Scheme } from '../src/schema';
 import {
@@ -223,4 +224,6 @@ if (!DRY && applied) {
   schemesFile._meta.last_checked = TODAY;
   writeFileSync(schemesPath, JSON.stringify(schemesFile, null, 2) + '\n');
   console.log(`\n${applied} change(s) written to ${schemesPath}. Run npm run validate, then commit.`);
+  // Keep the watcher's list of scheme names in step with the data.
+  if (DATA === 'data') execFileSync('node', ['scripts/export-watch-list.mjs'], { stdio: 'inherit' });
 } else if (!DRY) console.log('\nNothing applied.');

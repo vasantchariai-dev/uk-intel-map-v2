@@ -235,6 +235,28 @@
     "used_by": []
   },
   {
+    "slug": "sy-investment-zone-prospectus",
+    "title": "South Yorkshire Investment Zone prospectus",
+    "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf",
+    "dated": "July 2023",
+    "md5": "fb4fca26202fa93ea4b1d5e3c8aa996d",
+    "pages": 18,
+    "used_by": [
+      "sy-investment-zone",
+      "sy-amp",
+      "sy-olympic-legacy-park",
+      "sy-usid",
+      "sy-m1-j37",
+      "sy-m1-j36",
+      "sy-the-seam",
+      "sy-goldthorpe",
+      "sy-unity",
+      "sy-thorne-north",
+      "sy-doncaster-city-centre",
+      "sy-carcroft-hav"
+    ]
+  },
+  {
     "slug": "wm-growth-plan-2025",
     "title": "West Midlands Growth Plan",
     "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf",

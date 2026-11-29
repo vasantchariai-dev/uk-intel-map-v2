@@ -172,7 +172,7 @@
         "commercialisation"
       ],
       "value_gbp_m": 80,
-      "value_note": "£80m government support at launch (2023); expected to leverage £1.2bn private investment and 8,000 jobs. Check current 10-year envelope.",
+      "value_note": "£80m government support at launch (2023); expected to leverage £1.2bn private investment and 8,000 jobs. Check current 10-year envelope. Prospectus: more than £1.2bn private funding and 8,000 jobs by 2030; sites in a Sheffield–Rotherham spatial core plus four opportunity sites each in Barnsley and Doncaster.",
       "funding": "Government Investment Zone funding; business rates retention; tax sites",
       "stage": "delivering",
       "status": "UK's first Investment Zone. Expands the Advanced Manufacturing Innovation District to Sheffield city centre and Rotherham town centre, with opportunity sites in Barnsley and Doncaster. Co-designed with University of Sheffield and Sheffield Hallam.",
@@ -190,6 +190,10 @@
         {
           "title": "SYMCA Investment Zone prospectus",
           "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        },
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
         }
       ],
       "confidence": "medium",
@@ -198,9 +202,14 @@
           "date": "2026-11-15",
           "change": "Place name changed from \"Sheffield–Rotherham corridor\" to \"Sheffield Business Park, Sheffield\" so it can be geocoded. Coordinates not changed.",
           "source": "https://www.gov.uk/government/news/south-yorkshire-named-as-first-uk-investment-zone"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Site list added from the Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "sy-compass",
@@ -252,7 +261,7 @@
         "growth"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "150 acres within the 740-acre Waverley neighbourhood; 148,500 sq m of innovation floorspace (Investment Zone prospectus).",
       "funding": "",
       "stage": "delivering",
       "status": "Core of the Advanced Manufacturing Innovation District; occupiers include Rolls-Royce, McLaren Automotive and Boeing. Expansion land at Waverley and around Magna at Templeborough.",
@@ -266,11 +275,22 @@
         {
           "title": "Rothbiz: Investment Zone to focus on Sheffield-Rotherham corridor",
           "url": "https://www.rothbiz.co.uk/2023/07/news-8139-south-yorkshire-investment.html"
+        },
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Added campus figures from the Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30",
+      "parent": "sy-investment-zone"
     },
     {
       "id": "sy-programme-approvals-oct26",
@@ -11690,6 +11710,415 @@
       ],
       "last_checked": "2026-11-30",
       "value_gbp_m": null
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "OLP",
+        "Advanced Wellbeing Research Centre",
+        "AWRC",
+        "National Centre for Child Health Technology",
+        "NCCHT"
+      ],
+      "value_gbp_m": null,
+      "value_note": "60ha campus; 52,600 sq m of R&D floorspace.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-don-valley-corridor",
+      "id": "sy-olympic-legacy-park",
+      "name": "Sheffield Olympic Legacy Park",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Health, wellbeing and life sciences innovation campus around Sheffield Hallam's Advanced Wellbeing Research Centre, with Canon Medical and the National Centre of Excellence for Food Engineering. The National Centre for Child Health Technology was under construction.",
+      "lat": 53.3978,
+      "lng": -1.4233,
+      "place": "Sheffield Olympic Legacy Park",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "USID",
+        "Factory 2050",
+        "TERC",
+        "Translational Energy Research Centre",
+        "Gene Therapy Innovation Manufacturing Centre"
+      ],
+      "value_gbp_m": null,
+      "value_note": "35,000 sq m of R&D floorspace; nine specialist facilities over 14,500 sq m.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-usid",
+      "name": "University of Sheffield Innovation District and Sheffield Business Park",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Campus that began with AMRC Factory 2050 (2015), now including TERC, the Gene Therapy Innovation Manufacturing Centre, the Royce Translational Centre and Boeing.",
+      "lat": 53.3957,
+      "lng": -1.3826,
+      "place": "Sheffield Business Park",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Capitol Park, Barnsley",
+        "MU1",
+        "Dodworth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Employment floorspace capacity 114,000 sq m; 64,000 sq m (B2 and B8) in planning.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-m1-j37",
+      "name": "M1 Junction 37, Barnsley (Capitol Park and MU1)",
+      "themes": [
+        "growth"
+      ],
+      "status": "Investment Zone opportunity site with an active developer pursuing planning permission.",
+      "lat": 53.5442,
+      "lng": -1.532,
+      "place": "Dodworth, Barnsley",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Hoyland"
+      ],
+      "value_gbp_m": null,
+      "value_note": "69ha allocated employment land; 38,000 sq m available; 79,500 sq m further capacity, 34,200 sq m with permission.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-m1-j36",
+      "name": "M1 Junction 36, Hoyland",
+      "themes": [
+        "growth"
+      ],
+      "status": "Investment Zone opportunity site with several developers on site, including speculative development.",
+      "lat": 53.5007,
+      "lng": -1.4381,
+      "place": "Hoyland, Barnsley",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "The Seam"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Outline application: 136 homes and 1,990 sq m of commercial floorspace.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-the-seam",
+      "name": "The Seam Digital Campus, Barnsley",
+      "themes": [
+        "innovation",
+        "housing"
+      ],
+      "status": "Barnsley's digital campus extending the town centre on County Way car parks, linked to the DMC buildings and Barnsley College's digital hub.",
+      "lat": 53.5561,
+      "lng": -1.4797,
+      "place": "County Way, Barnsley",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Goldthorpe"
+      ],
+      "value_gbp_m": null,
+      "value_note": "73ha allocated employment land.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-goldthorpe",
+      "name": "Goldthorpe (ES10)",
+      "themes": [
+        "growth"
+      ],
+      "status": "One of the larger undeveloped allocated sites, with fast access to the M1 and A1(M); active developer.",
+      "lat": 53.5338,
+      "lng": -1.3129,
+      "place": "Goldthorpe, Barnsley",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Unity"
+      ],
+      "value_gbp_m": null,
+      "value_note": "428ha allocated employment land.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-unity",
+      "name": "Unity, Doncaster (M18 Junction 5)",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "status": "Privately owned Investment Zone opportunity site near Stainforth, supported by Business Doncaster.",
+      "lat": 53.596,
+      "lng": -1.028,
+      "place": "Unity, near Stainforth",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Thorne North"
+      ],
+      "value_gbp_m": null,
+      "value_note": "74ha allocated employment land.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-thorne-north",
+      "name": "Thorne North (M18 Junction 6)",
+      "themes": [
+        "growth"
+      ],
+      "status": "Privately owned Investment Zone opportunity site.",
+      "lat": 53.628,
+      "lng": -0.935,
+      "place": "Thorne, Doncaster",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Doncaster Waterfront",
+        "City Gateway, Doncaster"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Various sites, 50ha. £24.8m Towns Deal and £18.6m Levelling Up Fund.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-doncaster-city-centre",
+      "name": "Doncaster city centre corridor (Waterfront and City Gateway)",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "status": "Investment Zone opportunity site; a film studio application was being considered for the Waterfront site.",
+      "lat": 53.523,
+      "lng": -1.14,
+      "place": "Doncaster city centre",
+      "unknowns": "Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "sy",
+      "aliases": [
+        "Hybrid Air Vehicles",
+        "Airlander",
+        "Carcroft Common"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "private_investment",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2023-07-14",
+      "sources": [
+        {
+          "title": "South Yorkshire Investment Zone prospectus (SYMCA)",
+          "url": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "parent": "sy-investment-zone",
+      "id": "sy-carcroft-hav",
+      "name": "Hybrid Air Vehicles, Carcroft Common",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "status": "Hybrid Air Vehicles to locate production of the Airlander 10 at Carcroft Common, Doncaster.",
+      "unknowns": "Investment value and production start. Facts are from the 2023 Investment Zone prospectus and may have moved on. Marker is approximate.",
+      "lat": 53.5723,
+      "lng": -1.1708,
+      "place": "Carcroft Common, Doncaster",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the South Yorkshire Investment Zone prospectus.",
+          "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
     }
   ]
 }

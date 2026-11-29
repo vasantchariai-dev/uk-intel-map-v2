@@ -1026,6 +1026,119 @@
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true
+        },
+        {
+          "id": "sy-olympic-legacy-park",
+          "name": "Sheffield Olympic Legacy Park",
+          "aliases": [
+            "OLP",
+            "Advanced Wellbeing Research Centre",
+            "AWRC",
+            "National Centre for Child Health Technology",
+            "NCCHT"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "sy-usid",
+          "name": "University of Sheffield Innovation District and Sheffield Business Park",
+          "aliases": [
+            "USID",
+            "Factory 2050",
+            "TERC",
+            "Translational Energy Research Centre",
+            "Gene Therapy Innovation Manufacturing Centre"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "sy-m1-j37",
+          "name": "M1 Junction 37, Barnsley (Capitol Park and MU1)",
+          "aliases": [
+            "Capitol Park, Barnsley",
+            "MU1",
+            "Dodworth"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-m1-j36",
+          "name": "M1 Junction 36, Hoyland",
+          "aliases": [
+            "Hoyland"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "sy-the-seam",
+          "name": "The Seam Digital Campus, Barnsley",
+          "aliases": [
+            "The Seam"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-goldthorpe",
+          "name": "Goldthorpe (ES10)",
+          "aliases": [
+            "Goldthorpe"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-unity",
+          "name": "Unity, Doncaster (M18 Junction 5)",
+          "aliases": [
+            "Unity"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-thorne-north",
+          "name": "Thorne North (M18 Junction 6)",
+          "aliases": [
+            "Thorne North"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-doncaster-city-centre",
+          "name": "Doncaster city centre corridor (Waterfront and City Gateway)",
+          "aliases": [
+            "Doncaster Waterfront",
+            "City Gateway, Doncaster"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-carcroft-hav",
+          "name": "Hybrid Air Vehicles, Carcroft Common",
+          "aliases": [
+            "Hybrid Air Vehicles",
+            "Airlander",
+            "Carcroft Common"
+          ],
+          "type": "private_investment",
+          "stage": "pipeline",
+          "mapped": true
         }
       ]
     },

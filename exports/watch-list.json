@@ -302,7 +302,8 @@
           "aliases": [
             "Smithgate",
             "Brewers Yard",
-            "St George's"
+            "St George's",
+            "City Centre West"
           ],
           "type": "capital_project",
           "stage": "pipeline",
@@ -329,6 +330,93 @@
           "type": "fund",
           "stage": "approved",
           "mapped": false
+        },
+        {
+          "id": "wm-uk-central-gateway",
+          "name": "UK Central Gateway",
+          "aliases": [
+            "UKCG",
+            "East Birmingham to North Solihull corridor"
+          ],
+          "type": "designation",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wm-friargate",
+          "name": "Friargate, Coventry",
+          "aliases": [
+            "Friargate"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-coventry-cultural-gateway",
+          "name": "City Centre Cultural Gateway, Coventry",
+          "aliases": [
+            "Cultural Gateway",
+            "former IKEA building, Coventry"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wm-coventry-city-centre-north",
+          "name": "City Centre North, Coventry",
+          "aliases": [
+            "Coventry City Centre North"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "wm-coventry-vlr",
+          "name": "Coventry Very Light Rail",
+          "aliases": [
+            "Very Light Rail",
+            "VLR",
+            "Coventry VLR"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-metro-brierley-hill",
+          "name": "Wednesbury to Brierley Hill Metro extension",
+          "aliases": [
+            "Brierley Hill extension",
+            "WBHE",
+            "Wednesbury to Dudley Metro"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-port-loop",
+          "name": "Port Loop, Birmingham",
+          "aliases": [
+            "Port Loop",
+            "Tubeworks"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-walsall-gateway",
+          "name": "Walsall Gateway and town centre",
+          "aliases": [
+            "Walsall Gateway"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
         }
       ]
     },

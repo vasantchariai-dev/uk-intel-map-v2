@@ -44,10 +44,10 @@
       "documents": [
         {
           "kind": "growth_plan",
-          "title": "West Midlands Growth Plan: launch announcement",
-          "url": "https://www.wmca.org.uk/news/west-midlands-mayor-unveils-plan-to-turbocharge-the-economy-and-put-an-extra-8-600-in-people-s-pockets/",
-          "dated": "21 July 2025",
-          "note": "The announcement, not the plan itself."
+          "title": "West Midlands Growth Plan",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf",
+          "dated": "July 2025",
+          "note": "Four game-changing corridors and zones; five priority clusters."
         },
         {
           "kind": "prospectus",
@@ -71,11 +71,15 @@
           "note": ""
         }
       ],
-      "documents_gaps": "The Growth Plan document itself was not found, only its launch announcement.",
+      "documents_gaps": "The regional capital investment pipeline, which the Growth Plan says will set out the corridors in full, has not been found.",
       "tier": "priority",
       "sectors": {
         "basis": "West Midlands Growth Plan (July 2025) names five sectors. Specialisms come from the WMCA Investment Prospectus 2025 and the earlier Plan for Growth (2022), which set out eight primary clusters and four nascent ones.",
         "sources": [
+          {
+            "title": "West Midlands Growth Plan (WMCA, July 2025)",
+            "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+          },
           {
             "title": "WMCA: Mayor launches West Midlands Growth Plan, 21 July 2025",
             "url": "https://www.wmca.org.uk/news/west-midlands-mayor-unveils-plan-to-turbocharge-the-economy-and-put-an-extra-8-600-in-people-s-pockets/"
@@ -155,7 +159,7 @@
             ]
           }
         ],
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
       }
     },
     {

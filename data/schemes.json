@@ -472,6 +472,10 @@
         {
           "title": "WMCA: Birmingham East Mayoral Development Corporation",
           "url": "https://www.wmca.org.uk/what-we-do/birmingham-east-mayoral-development-corporation"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "confidence": "medium",
@@ -485,9 +489,14 @@
           "date": "2026-11-15",
           "change": "Value set to unknown: sources give £2bn, £2.9bn, £3bn and £4bn. Linked to the development corporation.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15",
+      "last_checked": "2026-11-30",
       "nwf_support": {
         "type": "Receiving advisory guidance and support through the strategic partnership (September 2026)",
         "source": {
@@ -512,7 +521,7 @@
         "commercialisation"
       ],
       "value_gbp_m": 160,
-      "value_note": "£160m; £39m first-wave capital across three sites; £15m tax incentive provision; target £5.5bn private investment and 30,000 jobs; c.£1.5bn business rates uplift over 25 years.",
+      "value_note": "£160m; £39m first-wave capital across three sites; £15m tax incentive provision; target £5.5bn private investment and 30,000 jobs; c.£1.5bn business rates uplift over 25 years. Growth Plan: Coventry-Warwick at least 6,000 jobs, with potential for 18,000 more in north and east Coventry.",
       "funding": "Government Investment Zone funding; business rates retention to 2049",
       "stage": "delivering",
       "status": "Three sites: Birmingham Knowledge Quarter, Coventry and Warwick Gigapark, Wolverhampton Green Innovation Corridor. Tax incentives at the first two.",
@@ -530,11 +539,21 @@
         {
           "title": "Invest West Midlands: Investment Zone prospectus",
           "url": "https://www.investwestmidlands.com/wp-content/uploads/2025/02/West-Midlands-Investment-Zone.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "wm-bkq",
@@ -573,6 +592,10 @@
         {
           "title": "WMCA: Birmingham East Mayoral Development Corporation",
           "url": "https://www.wmca.org.uk/what-we-do/birmingham-east-mayoral-development-corporation"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "confidence": "medium",
@@ -581,9 +604,14 @@
           "date": "2026-11-15",
           "change": "Added £4.2bn GDV from the WMCA prospectus. Linked to the development corporation.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15",
+      "last_checked": "2026-11-30",
       "parent": "wm-bemdc",
       "corridor": "Birmingham and North Solihull Gateway"
     },
@@ -625,6 +653,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "confidence": "medium",
@@ -638,9 +670,14 @@
           "date": "2026-11-15",
           "change": "Status and scale added from the WMCA prospectus. Status date is 21 October 2025, when the National Wealth Fund named Greenpower Park.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15",
+      "last_checked": "2026-11-30",
       "nwf_support": {
         "type": "Greenpower Park confirmed for support under the strategic partnership (October 2025)",
         "source": {
@@ -683,6 +720,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "confidence": "medium",
@@ -691,9 +732,14 @@
           "date": "2026-11-15",
           "change": "Status, value and planning position added from the WMCA prospectus.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15",
+      "last_checked": "2026-11-30",
       "corridor": "Wolverhampton-Walsall Growth Cluster",
       "parent": "wm-investment-zone"
     },
@@ -3592,6 +3638,10 @@
         {
           "title": "WMCA: Birmingham East Mayoral Development Corporation",
           "url": "https://www.wmca.org.uk/what-we-do/birmingham-east-mayoral-development-corporation"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "parent": "wm-bemdc",
@@ -3601,9 +3651,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
@@ -3860,7 +3915,7 @@
         "Coventry City Centre South"
       ],
       "value_gbp_m": 450,
-      "value_note": "£450m GDV; c.6.5ha; 1,575 homes.",
+      "value_note": "£450m GDV; c.6.5ha; 1,575 homes. The Growth Plan says over 1,500 homes.",
       "funding": "",
       "unknowns": "Build-to-rent investor for the first phase. Marker is a geocode of Bull Yard, inside the site.",
       "confidence": "high",
@@ -3883,6 +3938,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "corridor": "Coventry Growth Arc",
@@ -3891,9 +3950,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [],
@@ -3921,6 +3985,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "corridor": "Black Country Growth Corridor",
@@ -3929,14 +3997,19 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "More than £500m GDV; c.22ha; almost 1,400 homes and 12,000 sq m of new retail floorspace.",
+      "value_note": "More than £500m GDV; c.22ha; almost 1,400 homes and 12,000 sq m of new retail floorspace. The Growth Plan cites over £3bn of regeneration projects across Sandwell.",
       "funding": "",
       "unknowns": "Development partner.",
       "confidence": "high",
@@ -3959,6 +4032,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "corridor": "Black Country Growth Corridor",
@@ -3967,15 +4044,21 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
         "Smithgate",
         "Brewers Yard",
-        "St George's"
+        "St George's",
+        "City Centre West"
       ],
       "value_gbp_m": 400,
       "value_note": "c.£400m GDV; c.6.2ha; over 1,500 homes across three sites.",
@@ -4001,6 +4084,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "corridor": "Wolverhampton-Walsall Growth Cluster",
@@ -4009,9 +4096,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
@@ -4041,6 +4133,10 @@
         {
           "title": "WMCA: West Midlands Investment Prospectus 2025",
           "url": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "corridor": "Wolverhampton-Walsall Growth Cluster",
@@ -4049,9 +4145,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://cloudcdn.wmca.org.uk/documents/wmca/pdf/wmca-investment-prospectus_digital-reduced.pdf"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "Checked against the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
@@ -5195,6 +5296,324 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "UKCG",
+        "East Birmingham to North Solihull corridor"
+      ],
+      "value_gbp_m": null,
+      "value_note": "At least £10.2bn of private investment leveraged; over 55,000 jobs and 7,700 homes across corridor sites; £1bn a year uplift to the regional economy (Growth Plan, July 2025). Contains the Sports Quarter, Digbeth, Smithfield, Curzon Street and Arden Cross: do not add their values to this.",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-uk-central-gateway",
+      "name": "UK Central Gateway",
+      "type": "designation",
+      "themes": [
+        "growth",
+        "transport",
+        "housing"
+      ],
+      "stage": "pipeline",
+      "status": "Named in the Growth Plan as a game-changing corridor from Birmingham city centre through East Birmingham to the UK Central Hub in Solihull. Recognised by the National Infrastructure Commission as a national priority. To be set out in full in the regional capital investment pipeline.",
+      "unknowns": "Corridor boundary and phasing. Marker is a nominal point in East Birmingham.",
+      "lat": 52.48,
+      "lng": -1.83,
+      "loc_precision": "area",
+      "place": "East Birmingham",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Friargate"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-friargate",
+      "name": "Friargate, Coventry",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "stage": "delivering",
+      "status": "Coventry's new commercial district next to the railway station: grade A offices, professional services and high-density living. Part of the Coventry City Centre and Investment Zone Growth Corridor.",
+      "unknowns": "Value, remaining phases and timetable are not given in the Growth Plan.",
+      "lat": 52.4018,
+      "lng": -1.5137,
+      "loc_precision": "site",
+      "place": "Friargate, Coventry",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Cultural Gateway",
+        "former IKEA building, Coventry"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-coventry-cultural-gateway",
+      "name": "City Centre Cultural Gateway, Coventry",
+      "type": "capital_project",
+      "themes": [
+        "culture",
+        "innovation"
+      ],
+      "stage": "pipeline",
+      "status": "Conversion of the former IKEA building into a cultural and innovation destination housing major art and museum collections.",
+      "unknowns": "Cost, funding and opening date not given.",
+      "lat": 52.411,
+      "lng": -1.509,
+      "loc_precision": "site",
+      "place": "Former IKEA, Croft Road, Coventry",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Coventry City Centre North"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Over 20ha; up to 3,000 homes (Growth Plan, July 2025).",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-coventry-city-centre-north",
+      "name": "City Centre North, Coventry",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "proposed",
+      "status": "Described as Coventry's next major placemaking opportunity, on the northern edge of the city centre.",
+      "unknowns": "Value, developer and timetable. Marker is approximate.",
+      "lat": 52.4135,
+      "lng": -1.508,
+      "loc_precision": "area",
+      "place": "Coventry city centre north",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Very Light Rail",
+        "VLR",
+        "Coventry VLR"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-coventry-vlr",
+      "name": "Coventry Very Light Rail",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "innovation"
+      ],
+      "stage": "delivering",
+      "status": "Trials of battery-powered very light rail with track laid 30cm into the road. Led by Coventry City Council with WMCA, the University of Warwick and the Very Light Rail Innovation Centre in Dudley.",
+      "unknowns": "Route, funding and timetable for a first passenger line.",
+      "lat": 52.408,
+      "lng": -1.51,
+      "loc_precision": "area",
+      "place": "Coventry",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Brierley Hill extension",
+        "WBHE",
+        "Wednesbury to Dudley Metro"
+      ],
+      "value_gbp_m": null,
+      "value_note": "10.7km of new tramway.",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-metro-brierley-hill",
+      "name": "Wednesbury to Brierley Hill Metro extension",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "stage": "delivering",
+      "status": "First phase, Wednesbury to Dudley Flood Street, was due to open to passengers in autumn 2025. The full route runs through Dudley Port, Dudley town centre, the Waterfront and Merry Hill to Brierley Hill.",
+      "unknowns": "Whether the first phase opened on time. Funding and date for the Brierley Hill section. Status is from July 2025.",
+      "lat": 52.512,
+      "lng": -2.081,
+      "loc_precision": "area",
+      "place": "Dudley town centre",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Port Loop",
+        "Tubeworks"
+      ],
+      "value_gbp_m": null,
+      "value_note": "17.4ha; around 1,150 homes, a leisure centre and commercial space.",
+      "funding": "",
+      "confidence": "high",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-port-loop",
+      "name": "Port Loop, Birmingham",
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "stage": "delivering",
+      "status": "Waterside regeneration in Ladywood led by Urban Splash and Places for People with Birmingham City Council and the Canal and River Trust. Phase 1 modular townhouses complete.",
+      "unknowns": "Value and timetable for later phases.",
+      "lat": 52.479,
+      "lng": -1.925,
+      "loc_precision": "site",
+      "place": "Port Loop, Ladywood, Birmingham",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "wm",
+      "aliases": [
+        "Walsall Gateway"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "status_date": "2025-07-21",
+      "sources": [
+        {
+          "title": "West Midlands Growth Plan (WMCA, July 2025)",
+          "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "id": "wm-walsall-gateway",
+      "name": "Walsall Gateway and town centre",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "stage": "pipeline",
+      "status": "Part of the Black Country Corridor in the Growth Plan, connecting the Walsall Growth Zone with Wolverhampton's City Centre West.",
+      "unknowns": "The Growth Plan names it without detail. Value, sites and timetable not given.",
+      "lat": 52.586,
+      "lng": -1.982,
+      "loc_precision": "area",
+      "place": "Walsall town centre",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the West Midlands Growth Plan.",
+          "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
         }
       ],
       "last_checked": "2026-11-30"

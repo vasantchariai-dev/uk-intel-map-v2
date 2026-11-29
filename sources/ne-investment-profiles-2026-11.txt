@@ -1,0 +1,33 @@
+Invest North East England: investment profiles (list)
+Source: https://investnortheastengland.co.uk/investment-opportunities/
+Dated: November 2026
+Archived text of a public document. Page markers follow the PDF.
+
+--- page 1 ---
+﻿Opportunity,Category,URL,Source
+"Crown Works Studios","Urban core & mixed use","https://investnortheastengland.co.uk/investment-opportunities/crown-works-studios","Invest North East England investment profiles (page updated 19/11/2026)"
+"Gateshead Quays and Baltic Quarter","Urban core & mixed use","https://investnortheastengland.co.uk/investment-opportunities/gateshead-quays-and-baltic-quarter","Invest North East England investment profiles (page updated 19/11/2026)"
+"Riverside Sunderland","Urban core & mixed use","https://investnortheastengland.co.uk/investment-opportunities/riverside-sunderland","Invest North East England investment profiles (page updated 19/11/2026)"
+"City Gateway East","Science & innovation","https://investnortheastengland.co.uk/investment-opportunities/city-gateway-east","Invest North East England investment profiles (page updated 19/11/2026)"
+"Durham Innovation District","Science & innovation","https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district","Invest North East England investment profiles (page updated 19/11/2026)"
+"Health Innovation Neighbourhood","Science & innovation","https://investnortheastengland.co.uk/investment-opportunities/health-innovation-neighbourhood","Invest North East England investment profiles (page updated 19/11/2026)"
+"NETPark","Science & innovation","https://investnortheastengland.co.uk/investment-opportunities/netpark","Invest North East England investment profiles (page updated 19/11/2026)"
+"Copelaw, Newton Aycliffe","Strategic housing","https://investnortheastengland.co.uk/investment-opportunities/copelaw-newton-aycliffe","Invest North East England investment profiles (page updated 19/11/2026)"
+"Forth Yards","Strategic housing","https://investnortheastengland.co.uk/investment-opportunities/forth-yards","Invest North East England investment profiles (page updated 19/11/2026)"
+"Metro Riverside","Strategic housing","https://investnortheastengland.co.uk/investment-opportunities/metro-riverside","Invest North East England investment profiles (page updated 19/11/2026)"
+"North East Industrial Estate Housing Regeneration, Peterlee","Strategic housing","https://investnortheastengland.co.uk/investment-opportunities/north-east-industrial-estate-housing-regeneration-peterlee","Invest North East England investment profiles (page updated 19/11/2026)"
+"Leamside Investment Corridor","Travel & transport","https://investnortheastengland.co.uk/investment-opportunities/leamside-investment-corridor","Invest North East England investment profiles (page updated 19/11/2026)"
+"Ports and airports","Travel & transport","https://investnortheastengland.co.uk/investment-opportunities/ports-and-airports","Invest North East England investment profiles (page updated 19/11/2026)"
+"Ashwood Business Park","North Tyneside / Northumberland","https://investnortheastengland.co.uk/investment-opportunities/ashwood-business-park","Invest North East England investment profiles (page updated 19/11/2026)"
+"Northumberland Strategic Investment Site","North Tyneside / Northumberland","https://investnortheastengland.co.uk/investment-opportunities/northumberland-strategic-investment-site","Invest North East England investment profiles (page updated 19/11/2026)"
+"Port of Blyth","North Tyneside / Northumberland","https://investnortheastengland.co.uk/investment-opportunities/port-of-blyth","Invest North East England investment profiles (page updated 19/11/2026)"
+"Weetslade Business Park","North Tyneside / Northumberland","https://investnortheastengland.co.uk/investment-opportunities/weetslade-business-park","Invest North East England investment profiles (page updated 19/11/2026)"
+"West Hartford Business Park","North Tyneside / Northumberland","https://investnortheastengland.co.uk/investment-opportunities/west-hartford-business-park","Invest North East England investment profiles (page updated 19/11/2026)"
+"Fossway Road","Newcastle","https://investnortheastengland.co.uk/investment-opportunities/fossway-road","Invest North East England investment profiles (page updated 19/11/2026)"
+"Newcastle Airport: Airlink","Newcastle","https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airlink","Invest North East England investment profiles (page updated 19/11/2026)"
+"Newcastle Airport: Airview Park","Newcastle","https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airview-park","Invest North East England investment profiles (page updated 19/11/2026)"
+"River Tyne Economic Corridor","Newcastle","https://investnortheastengland.co.uk/investment-opportunities/river-tyne-economic-corridor","Invest North East England investment profiles (page updated 19/11/2026)"
+"Forrest Park","County Durham, South Tyneside and Sunderland","https://investnortheastengland.co.uk/investment-opportunities/forrest-park","Invest North East England investment profiles (page updated 19/11/2026)"
+"IAMSS","County Durham, South Tyneside and Sunderland","https://investnortheastengland.co.uk/investment-opportunities/iamss","Invest North East England investment profiles (page updated 19/11/2026)"
+"Integra 61","County Durham, South Tyneside and Sunderland","https://investnortheastengland.co.uk/investment-opportunities/integra-61","Invest North East England investment profiles (page updated 19/11/2026)"
+"Jade Business Park","County Durham, South Tyneside and Sunderland","https://investnortheastengland.co.uk/investment-opportunities/jade-business-park","Invest North East England investment profiles (page updated 19/11/2026)"

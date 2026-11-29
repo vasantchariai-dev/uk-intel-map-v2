@@ -63,6 +63,13 @@ function labelPoint(f: RegionFeature): [number, number] {
   return [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
 }
 
+const LABEL_PLACEMENT: Record<string, { anchor: maplibregl.PositionAnchor; offset: [number, number] }> = {
+  lcr: { anchor: 'top-right', offset: [-6, 8] },
+  gm: { anchor: 'right', offset: [-4, -6] },
+  wy: { anchor: 'bottom', offset: [0, -2] },
+  sy: { anchor: 'left', offset: [18, 8] },
+};
+
 export interface MapHandlers {
   onRegion(id: string): void;
   onScheme(id: string): void;
@@ -200,7 +207,7 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
       source: 'regions',
       paint: {
         'fill-color': regionColour,
-        'fill-opacity': ['case', state('selected'), 0.07, state('hover'), 0.36, state('dim'), 0.06, watching, 0.09, 0.2],
+        'fill-opacity': ['case', state('selected'), 0.07, state('hover'), 0.36, state('dim'), 0.06, 0.2],
       },
     },
     firstLabel,
@@ -231,7 +238,6 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
         'line-color': regionColour,
         'line-width': ['case', state('selected'), 3.5, state('hover'), 3, 2],
         'line-opacity': ['case', state('dim'), 0.45, 1],
-        'line-dasharray': [2, 1.5],
       },
     },
     firstLabel,
@@ -338,7 +344,9 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
       e.stopPropagation();
       handlers.onRegion(f.properties.id);
     });
-    new maplibregl.Marker({ element: el }).setLngLat(labelPoint(f)).addTo(map);
+    // Labels round the Pennines would sit on top of each other, so a few are anchored to one side.
+    const place = LABEL_PLACEMENT[f.properties.id];
+    new maplibregl.Marker({ element: el, anchor: place?.anchor ?? 'center', offset: place?.offset ?? [0, 0] }).setLngLat(labelPoint(f)).addTo(map);
     // MapLibre labels every marker "Map marker"; the button's own text is the right name.
     el.removeAttribute('aria-label');
   }

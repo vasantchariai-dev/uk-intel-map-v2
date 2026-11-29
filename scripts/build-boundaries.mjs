@@ -83,7 +83,7 @@ lines.push('', '## Combined authority cross-check', '');
 lines.push('| Region | ONS combined authority | ONS area (km²) | Our area (km²) | Difference | Result |', '|---|---|---|---|---|---|');
 let mismatches = 0;
 const norm = (s) => s.toLowerCase().replace(/\b(mayoral|combined|county|authority)\b/g, '').replace(/[^a-z]/g, '');
-for (const region of regions.filter((r) => r.nation === 'England')) {
+for (const region of regions.filter((r) => /combined/i.test(r.type))) {
   const match = cauth.features.find((f) => norm(f.properties.CAUTH25NM) === norm(region.name));
   if (!match) {
     mismatches++;

@@ -1,3 +1,4 @@
+import { REGION_COLOURS, TIER_COLOURS } from './labels';
 import type { Asset, OtherRegion, Region, Scheme } from './schema';
 
 // The JSON files in data/ are the source of truth. They are checked by
@@ -28,7 +29,10 @@ export async function loadData(): Promise<void> {
   otherRegions = o.regions;
   for (const x of otherRegions) otherById.set(x.id, x);
   lastChecked = s._meta.last_checked;
-  for (const x of regions) regionById.set(x.id, x);
+  for (const x of regions) {
+    regionById.set(x.id, x);
+    REGION_COLOURS[x.id] = TIER_COLOURS[x.tier];
+  }
   for (const x of schemes) schemeById.set(x.id, x);
   for (const x of assets) assetById.set(x.id, x);
 }

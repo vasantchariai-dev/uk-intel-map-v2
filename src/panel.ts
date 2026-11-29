@@ -89,7 +89,7 @@ export function renderOverview(): string {
     <p class="hint">${schemes.length} schemes (${mapped} on the map, ${schemes.length - mapped} region-wide) and ${assets.length} universities, Catapult sites and research centres.</p>
     ${list(priority.map(row))}
     ${watching.length ? `<h2 class="section">Regions we’re watching (${watching.length})</h2>
-    <p class="hint">Tracked more lightly. Shown on the map with a dashed outline.</p>
+    <p class="hint">Tracked more lightly. Shown on the map in orange.</p>
     ${list(watching.map(row))}` : ''}
     <h2 class="section">Other regions</h2>
     <p class="hint">Shown in grey. Not priority or watching regions, so they carry no scheme records. Choose one to zoom to it.</p>

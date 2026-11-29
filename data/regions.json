@@ -1,177 +1,9 @@
 {
   "_meta": {
     "description": "Priority regions for the CPC regional intelligence map. One entry per region. Boundary is built by dissolving the listed local authority districts (ONS LAD Dec 2025, names as LAD25NM). For English combined authorities, cross-check against ONS Combined Authorities (Dec 2025) boundaries.",
-    "last_checked": "2026-11-15"
+    "last_checked": "2026-11-29"
   },
   "regions": [
-    {
-      "id": "sy",
-      "name": "South Yorkshire",
-      "body": "South Yorkshire Mayoral Combined Authority (SYMCA)",
-      "type": "Mayoral combined authority",
-      "nation": "England",
-      "boundary_rule": "Combined authority area",
-      "lads": [
-        "Barnsley",
-        "Doncaster",
-        "Rotherham",
-        "Sheffield"
-      ],
-      "governance_sources": [
-        {
-          "label": "Meetings (ModernGov)",
-          "url": "https://governance.southyorkshire-ca.gov.uk/",
-          "notes": "Minutes published as HTML on the agenda page. Main board committee ID 137."
-        }
-      ],
-      "watch_notes": "Transport for City Regions £1.455bn programme heading to government. Airport freehold acquisition financials exempt.",
-      "boundary_source": {
-        "title": "ONS: Combined Authorities (December 2025) boundaries",
-        "url": "https://geoportal.statistics.gov.uk/"
-      },
-      "boundary_note": "4 councils. Matches the ONS combined authority boundary.",
-      "nwf_partnership": {
-        "wave": 2,
-        "agreed": "2026-09-07",
-        "source": {
-          "title": "National Wealth Fund: regional partnerships programme expanded, 7 September 2026",
-          "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-wealth-fund-expands-regional-partnerships-programme/"
-        }
-      },
-      "documents": [
-        {
-          "kind": "growth_plan",
-          "title": "South Yorkshire's Plan for Business Growth and Greater Opportunity 2025–2035 (Growth Plan)",
-          "url": "https://www.southyorkshire-ca.gov.uk/getmedia/65cac841-bc17-4ea3-8219-db0736691097/SY-Growth-Plan-2026_FINAL.pdf",
-          "dated": "File dated September 2026",
-          "note": "91 pages."
-        },
-        {
-          "kind": "prospectus",
-          "title": "South Yorkshire Investment Playbook",
-          "url": "https://www.southyorkshire-ca.gov.uk/getmedia/ea4aadd3-4711-4ae3-ba46-a244c565da2a/South-Yorkshire-Investment-Playbook_Diagnostic_September-2026.pdf",
-          "dated": "September 2026",
-          "note": "The file name calls it a diagnostic, so it may not be a full prospectus."
-        }
-      ],
-      "documents_gaps": "No published Local Transport Plan found. October 2026 board papers describe it as emerging.",
-      "tier": "priority",
-      "sectors": {
-        "basis": "South Yorkshire Growth Plan 2025–2035, Annex 1: sector strengths (pages 54 to 75).",
-        "sources": [
-          {
-            "title": "South Yorkshire's Plan for Business Growth and Greater Opportunity 2025–2035",
-            "url": "https://www.southyorkshire-ca.gov.uk/getmedia/65cac841-bc17-4ea3-8219-db0736691097/SY-Growth-Plan-2026_FINAL.pdf"
-          }
-        ],
-        "tiers": [
-          {
-            "label": "Established sectors",
-            "sectors": [
-              {
-                "name": "Advanced manufacturing",
-                "specialisms": [
-                  "Advanced materials and metals",
-                  "Precision engineering",
-                  "Machining and assembly systems",
-                  "Composites",
-                  "Additive and metals manufacturing (including powder processes)",
-                  "Digital and AI-powered manufacturing",
-                  "Specialist steel and castings"
-                ],
-                "note": "£3.4bn GVA, 12.5% of the economy; second in the UK for advanced manufacturing innovation cluster size. Anchors: AMRC, Factory 2050, Royce Translational Centre, Boeing, McLaren, Rolls-Royce."
-              },
-              {
-                "name": "Clean energy",
-                "specialisms": [
-                  "Hydrogen: electrolyser manufacture, production and storage equipment",
-                  "Nuclear: small modular reactors and fusion",
-                  "Sustainable aviation fuels",
-                  "Carbon capture",
-                  "Industrial decarbonisation"
-                ],
-                "note": "ITM Power electrolyser factory; Translational Energy Research Centre; Sustainable Aviation Fuels Innovation Centre; one of two SAF clearing houses in the world."
-              },
-              {
-                "name": "Life sciences",
-                "specialisms": [
-                  "Medical technology and manufacture",
-                  "Advanced therapies and gene therapy",
-                  "Preventative health"
-                ],
-                "note": "£3.3bn GVA; fourth among UK core cities for MedTech innovation cluster size. National Centre for Child Health Technology; Advanced Wellbeing Research Centre."
-              },
-              {
-                "name": "Defence",
-                "specialisms": [
-                  "Nuclear-grade steel",
-                  "Advanced materials for defence",
-                  "Air systems, including manufacturing",
-                  "Energetics research",
-                  "Autonomous systems",
-                  "Communications and networks",
-                  "Cyber and dual-use technology"
-                ],
-                "note": "Sheffield Forgemasters, BAE Systems."
-              }
-            ]
-          },
-          {
-            "label": "Emerging sectors",
-            "sectors": [
-              {
-                "name": "Digital and tech",
-                "specialisms": [
-                  "Physical tech and deep tech, including quantum",
-                  "AI and data analytics",
-                  "Advanced hardware",
-                  "Digital health",
-                  "Manufacturing digitalisation"
-                ],
-                "note": "Start-up value £3.1bn in 2025. Sheffield named top UK \"rising star\" in Dealroom's 2026 index."
-              },
-              {
-                "name": "Creative industries",
-                "specialisms": [
-                  "Architecture",
-                  "Crafts",
-                  "Design",
-                  "Publishing"
-                ],
-                "note": "Up to £2bn GVA; more than 31,000 jobs, mostly in Sheffield."
-              },
-              {
-                "name": "Preventative health",
-                "specialisms": [
-                  "Wellbeing and physical activity",
-                  "Digital health",
-                  "Workplace health"
-                ],
-                "note": "Sheffield Olympic Legacy Park; South Yorkshire Digital Health Hub with Google."
-              }
-            ]
-          },
-          {
-            "label": "Foundational sectors",
-            "sectors": [
-              {
-                "name": "Foundational economy",
-                "specialisms": [
-                  "Health",
-                  "Education",
-                  "Retail",
-                  "Public administration",
-                  "Food and drink production",
-                  "Logistics and transport"
-                ],
-                "note": ""
-              }
-            ]
-          }
-        ],
-        "checked": "2026-11-29"
-      }
-    },
     {
       "id": "wm",
       "name": "West Midlands",
@@ -327,632 +159,37 @@
       }
     },
     {
-      "id": "em",
-      "name": "East Midlands",
-      "body": "East Midlands Combined County Authority (EMCCA)",
-      "type": "Mayoral combined county authority",
-      "nation": "England",
-      "boundary_rule": "Combined county authority area (Derby, Derbyshire, Nottingham, Nottinghamshire)",
+      "id": "ccr",
+      "name": "Cardiff Capital Region",
+      "body": "South East Wales Corporate Joint Committee (Cardiff Capital Region)",
+      "type": "Corporate joint committee",
+      "nation": "Wales",
+      "boundary_rule": "Corporate joint committee: ten councils",
       "lads": [
-        "Derby",
-        "Amber Valley",
-        "Bolsover",
-        "Chesterfield",
-        "Derbyshire Dales",
-        "Erewash",
-        "High Peak",
-        "North East Derbyshire",
-        "South Derbyshire",
-        "Nottingham",
-        "Ashfield",
-        "Bassetlaw",
-        "Broxtowe",
-        "Gedling",
-        "Mansfield",
-        "Newark and Sherwood",
-        "Rushcliffe"
+        "Blaenau Gwent",
+        "Bridgend",
+        "Caerphilly",
+        "Cardiff",
+        "Merthyr Tydfil",
+        "Monmouthshire",
+        "Newport",
+        "Rhondda Cynon Taf",
+        "Torfaen",
+        "Vale of Glamorgan"
       ],
       "governance_sources": [
         {
-          "label": "Meetings (ModernGov)",
-          "url": "https://democracy.eastmidlands-cca.gov.uk/",
-          "notes": "Minutes published as HTML. Board ID 137. Also Innovation Advisory Board ID 161, Investment Committee ID 142."
+          "label": "CJC governance papers (WordPress PDFs)",
+          "url": "https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/",
+          "notes": "Papers listed per meeting with PDF links under /wp-content/uploads/YYYY/MM/. Pre-2020 regional cabinet papers are on Cardiff Council ModernGov."
         }
       ],
-      "watch_notes": "Actively seeking devolution of innovation funding. Accountable body for East Midlands Freeport and Investment Zone.",
+      "watch_notes": "Older City Deal investments maturing and being repaid; focus moving to Investment Zone (compound semiconductors).",
       "boundary_source": {
-        "title": "ONS: Combined Authorities (December 2025) boundaries",
-        "url": "https://geoportal.statistics.gov.uk/"
+        "title": "South East Wales Corporate Joint Committee Regulations 2021 (SI 2021/343)",
+        "url": "https://www.legislation.gov.uk/wsi/2021/343/made"
       },
-      "boundary_note": "17 councils. Matches the ONS combined authority boundary.",
-      "nwf_partnership": null,
-      "documents": [
-        {
-          "kind": "growth_plan",
-          "title": "East Midlands Growth Plan",
-          "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/10/East_midlands_growth_plan_launch_full.pdf",
-          "dated": "File dated October 2025",
-          "note": "77 pages. Ten-year plan."
-        },
-        {
-          "kind": "prospectus",
-          "title": "Irresistible to Investment: A Vision for Growth",
-          "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/06/EMCCA-Spatial-Vision-FINAL.pdf",
-          "dated": "File dated June 2025",
-          "note": "A spatial vision, the nearest thing to a prospectus found."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "Mayor's Transport Plan: draft",
-          "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/11/EMCCA-Mayors-Transport-Plan-Draft-6.1-compressed.pdf",
-          "dated": "Uploaded November 2025",
-          "note": "Draft. Not opened; linked from the page below."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "The Mayor's Big Transport Conversation (plan page)",
-          "url": "https://www.eastmidlands-cca.gov.uk/what-we-do/transport/mayors-transport-plan/",
-          "dated": "Not dated",
-          "note": "Consultation closed; 36,489 people took part. The plan will run to 2040."
-        }
-      ],
-      "documents_gaps": "The final Mayor's Transport Plan has not been published.",
-      "tier": "priority",
-      "sectors": {
-        "basis": "East Midlands Growth Plan 2025–2035: high impact sectors, established strengths and evidence annex.",
-        "sources": [
-          {
-            "title": "East Midlands Growth Plan 2025–2035",
-            "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/10/East_midlands_growth_plan_launch_full.pdf"
-          }
-        ],
-        "tiers": [
-          {
-            "label": "High impact sectors",
-            "sectors": [
-              {
-                "name": "Clean energy",
-                "specialisms": [
-                  "Fusion (STEP prototype at West Burton)",
-                  "Nuclear fission and small modular reactors",
-                  "Hydrogen, including megawatt-scale hydrogen propulsion testing",
-                  "Carbon capture, utilisation and storage",
-                  "Wind, solar and heat networks",
-                  "Sustainable aviation fuel"
-                ],
-                "note": "\"Megawatt Valley 2.0\": reusing former coal power stations along the Trent."
-              },
-              {
-                "name": "Advanced manufacturing",
-                "specialisms": [
-                  "Aerospace and marine propulsion (Rolls-Royce)",
-                  "Rail (Derby; Great British Railways headquarters)",
-                  "Automotive (Toyota)",
-                  "Defence manufacturing",
-                  "Power electronics, machines and drives"
-                ],
-                "note": "University of Nottingham Institute for Aerospace Technology and Power Electronics Machining Centre; University of Derby Rail Research and Innovation Centre."
-              },
-              {
-                "name": "MedTech and life sciences",
-                "specialisms": [
-                  "Clinical research organisations",
-                  "Data science underpinning clinical research",
-                  "MedTech logistics and packaging",
-                  "Health data"
-                ],
-                "note": "BioCity Nottingham; legacy of the Boots headquarters."
-              },
-              {
-                "name": "Digital, creative and cultural",
-                "specialisms": [
-                  "Games development and animation",
-                  "Immersive technology"
-                ],
-                "note": "Nottingham named the fastest-growing digital, creative and cultural cluster outside London."
-              },
-              {
-                "name": "Visitor economy",
-                "specialisms": [
-                  "Peak District, Sherwood Forest, Derwent Valley Mills, sports venues"
-                ],
-                "note": "77 million visitors a year."
-              }
-            ]
-          },
-          {
-            "label": "Established strengths",
-            "sectors": [
-              {
-                "name": "Defence",
-                "specialisms": [
-                  "Submarine and reactor propulsion (Rolls-Royce Raynesway)",
-                  "AUKUS programme"
-                ],
-                "note": "Closely linked to advanced manufacturing."
-              },
-              {
-                "name": "Aggregates, minerals and low-carbon construction",
-                "specialisms": [
-                  "Modern methods of construction (Laing O'Rourke pre-assembly at Explore Park)"
-                ],
-                "note": ""
-              },
-              {
-                "name": "Logistics",
-                "specialisms": [
-                  "M1 corridor",
-                  "East Midlands Airport and freeport",
-                  "Intermodal freight"
-                ],
-                "note": ""
-              }
-            ]
-          }
-        ],
-        "checked": "2026-11-29"
-      }
-    },
-    {
-      "id": "wy",
-      "name": "West Yorkshire",
-      "body": "West Yorkshire Combined Authority (WYCA)",
-      "type": "Mayoral combined authority",
-      "nation": "England",
-      "boundary_rule": "Combined authority area",
-      "lads": [
-        "Bradford",
-        "Calderdale",
-        "Kirklees",
-        "Leeds",
-        "Wakefield"
-      ],
-      "governance_sources": [
-        {
-          "label": "Meetings (ModernGov)",
-          "url": "https://westyorkshire.moderngov.co.uk/",
-          "notes": "Not yet tested by the agent."
-        }
-      ],
-      "watch_notes": "Mass Transit timeline and business case. Bus franchising phases April 2027 to October 2028.",
-      "boundary_source": {
-        "title": "ONS: Combined Authorities (December 2025) boundaries",
-        "url": "https://geoportal.statistics.gov.uk/"
-      },
-      "boundary_note": "5 councils. Matches the ONS combined authority boundary.",
-      "nwf_partnership": {
-        "wave": 1,
-        "agreed": "2025-10-21",
-        "source": {
-          "title": "National Wealth Fund: Regional Project Accelerator launched, 21 October 2025",
-          "url": "https://www.nationalwealthfund.org.uk/news/national-wealth-fund-launches-new-regional-project-accelerator-local-government"
-        }
-      },
-      "documents": [
-        {
-          "kind": "growth_plan",
-          "title": "West Yorkshire Local Growth Plan (page)",
-          "url": "https://www.westyorks-ca.gov.uk/about-us/our-vision-and-mission/local-growth-plan/",
-          "dated": "Not dated",
-          "note": ""
-        },
-        {
-          "kind": "prospectus",
-          "title": "Infrastructure pipeline: Delivering a brighter future",
-          "url": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf",
-          "dated": "March 2026",
-          "note": "Six nationally significant projects. The source for four of our records."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "The Mayor's West Yorkshire Local Transport Plan",
-          "url": "https://www.westyorks-ca.gov.uk/media/qpmbpsv4/the-mayors-west-yorkshire-local-transport-plan.pdf",
-          "dated": "File dated February 2026",
-          "note": "128 pages. Replaces Transport Strategy 2040."
-        }
-      ],
-      "documents_gaps": "The May 2026 investment prospectus was not found on the combined authority site.",
-      "tier": "priority",
-      "sectors": {
-        "basis": "West Yorkshire Local Growth Plan, priority one: regional specialisms and high-growth clusters.",
-        "sources": [
-          {
-            "title": "West Yorkshire Local Growth Plan, priority one: unlocking growth in sectors",
-            "url": "https://www.westyorks-ca.gov.uk/resources/local-growth-plan-priority-one/"
-          },
-          {
-            "title": "West Yorkshire Local Growth Plan",
-            "url": "https://www.westyorks-ca.gov.uk/about-us/our-vision-and-mission/local-growth-plan/"
-          }
-        ],
-        "tiers": [
-          {
-            "label": "Regional specialisms",
-            "sectors": [
-              {
-                "name": "Digital and tech (enabling all sectors)",
-                "specialisms": [
-                  "AI",
-                  "Data centres (Microsoft hyperscale site at Skelton Grange)"
-                ],
-                "note": "More than 2,000 digital businesses; Leeds Digital Festival."
-              },
-              {
-                "name": "Financial and professional services",
-                "specialisms": [
-                  "Fintech",
-                  "Green finance",
-                  "Banking and lending",
-                  "Payments",
-                  "Wealth management",
-                  "Insurtech",
-                  "Legal and accounting services"
-                ],
-                "note": "£6.3bn financial services sector. Bank of England, Financial Conduct Authority and UK Infrastructure Bank (now the National Wealth Fund) in Leeds; FinTech North."
-              },
-              {
-                "name": "Health and life sciences",
-                "specialisms": [
-                  "Healthtech: digital health, medical devices and diagnostics",
-                  "Pharmaceuticals"
-                ],
-                "note": "More than 300 healthtech firms, about £3bn revenue a year. Investment Zone focus. Old Medical School, Leeds; Born in Bradford; Health Innovation Campus, Huddersfield."
-              },
-              {
-                "name": "Advanced manufacturing and engineering",
-                "specialisms": [
-                  "Textiles, including technical materials",
-                  "Space: Earth observation, radio frequency, satellite design and components, geospatial intelligence",
-                  "Fine and speciality chemicals: agri-chem, surface coatings and dyes; green chemistry and industrial biotechnology",
-                  "Modern methods of construction",
-                  "Green economy technologies and low-carbon materials",
-                  "Food and drink: free-from, plant-based and alternative proteins",
-                  "Robotics"
-                ],
-                "note": "Largest manufacturing workforce in the North: 112,000 people. Bradford-Renduchintala Centre for Space AI; National Alternative Protein Innovation Centre."
-              },
-              {
-                "name": "Creative industries",
-                "specialisms": [
-                  "Live events engineering and technology",
-                  "Film and TV production",
-                  "Broadcasting (Channel 4 national headquarters)"
-                ],
-                "note": "£1.7bn of the economy. Production Park; Tileyard North."
-              }
-            ]
-          },
-          {
-            "label": "High-growth cluster areas",
-            "sectors": [
-              {
-                "name": "Emerging tech, advanced manufacturing and the green economy",
-                "specialisms": [],
-                "note": "The three areas the plan targets for focused cluster support, with engineering at their heart."
-              }
-            ]
-          }
-        ],
-        "checked": "2026-11-29"
-      }
-    },
-    {
-      "id": "yny",
-      "name": "York and North Yorkshire",
-      "body": "York and North Yorkshire Combined Authority (YNYCA)",
-      "type": "Mayoral combined authority",
-      "nation": "England",
-      "boundary_rule": "Combined authority area",
-      "lads": [
-        "York",
-        "North Yorkshire"
-      ],
-      "governance_sources": [
-        {
-          "label": "Combined Authority website",
-          "url": "https://yorknorthyorks-ca.gov.uk/",
-          "notes": "Committee papers also mirrored on City of York and North Yorkshire Council democracy sites. Not yet tested by the agent."
-        }
-      ],
-      "watch_notes": "Three Mayoral Development Zones (York Central, Scarborough, Selby). Bioeconomy partnership with Tees Valley.",
-      "boundary_source": {
-        "title": "ONS: Combined Authorities (December 2025) boundaries",
-        "url": "https://geoportal.statistics.gov.uk/"
-      },
-      "boundary_note": "2 councils. Matches the ONS combined authority boundary.",
-      "nwf_partnership": null,
-      "documents": [
-        {
-          "kind": "growth_plan",
-          "title": "York and North Yorkshire Local Growth Plan",
-          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf",
-          "dated": "File dated October 2025",
-          "note": "108 pages."
-        },
-        {
-          "kind": "prospectus",
-          "title": "Investment Strategy",
-          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/12/YNCYA-Investment-Strategy.pdf",
-          "dated": "File dated December 2025",
-          "note": ""
-        },
-        {
-          "kind": "prospectus",
-          "title": "Invest in the Great North: investment prospectus",
-          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
-          "dated": "File dated May 2026",
-          "note": "Covers the whole North, not this region alone."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "Mayor's Local Transport Plan (page)",
-          "url": "https://yorknorthyorks-ca.gov.uk/mayors-local-transport-plan/",
-          "dated": "Not dated",
-          "note": "In development."
-        }
-      ],
-      "documents_gaps": "No final Local Transport Plan document found.",
-      "tier": "priority",
-      "sectors": {
-        "basis": "York and North Yorkshire Local Growth Plan (October 2025): competitive advantage sectors and specialisms.",
-        "sources": [
-          {
-            "title": "York and North Yorkshire Local Growth Plan",
-            "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
-          }
-        ],
-        "tiers": [
-          {
-            "label": "Competitive advantage sectors",
-            "sectors": [
-              {
-                "name": "Food and farming innovation",
-                "specialisms": [
-                  "Agritech and precision agriculture",
-                  "Robotics and automation in farming",
-                  "Regenerative agriculture",
-                  "Next generation horticulture",
-                  "Crop resilience and soil science",
-                  "Food and drink manufacturing"
-                ],
-                "note": "Agritech is named as the region's main manufacturing specialism. National Agritech Centre; Fera Science; Nestlé."
-              },
-              {
-                "name": "Engineering biology and life sciences",
-                "specialisms": [
-                  "Bio-based materials replacing fossil-fuel plastics",
-                  "Biotechnology",
-                  "Alternative proteins",
-                  "Natural oils, flavours and fragrances"
-                ],
-                "note": "BioYorkshire; University of York."
-              },
-              {
-                "name": "Clean energy",
-                "specialisms": [
-                  "Geothermal (first UK conversion of a gas well into a geothermal well)",
-                  "Bioenergy with carbon capture and storage (Drax)",
-                  "Solar and battery storage",
-                  "Retrofit"
-                ],
-                "note": ""
-              },
-              {
-                "name": "Rail innovation and secure technologies",
-                "specialisms": [
-                  "Digital rail and signalling",
-                  "Railway operations and automation",
-                  "AI for rail data and train positioning",
-                  "Quantum communications",
-                  "Cyber security"
-                ],
-                "note": "York's 160-year rail history."
-              },
-              {
-                "name": "Creative industries",
-                "specialisms": [
-                  "Immersive technology (AR, VR, XR)",
-                  "Virtual production",
-                  "Visual effects",
-                  "Games",
-                  "Film and TV",
-                  "Digital storytelling"
-                ],
-                "note": "York is a UNESCO City of Media Arts. CoSTAR Lab; XR Stories."
-              }
-            ]
-          },
-          {
-            "label": "Emerging opportunity",
-            "sectors": [
-              {
-                "name": "Defence and security",
-                "specialisms": [
-                  "Cyber security (GCHQ Scarborough)",
-                  "Safe autonomy (Institute of Safe Autonomy)",
-                  "Defence manufacturing"
-                ],
-                "note": "Not yet a growth priority; to be explored."
-              }
-            ]
-          }
-        ],
-        "checked": "2026-11-29"
-      }
-    },
-    {
-      "id": "tv",
-      "name": "Tees Valley",
-      "body": "Tees Valley Combined Authority (TVCA)",
-      "type": "Mayoral combined authority",
-      "nation": "England",
-      "boundary_rule": "Combined authority area",
-      "lads": [
-        "Darlington",
-        "Hartlepool",
-        "Middlesbrough",
-        "Redcar and Cleveland",
-        "Stockton-on-Tees"
-      ],
-      "governance_sources": [
-        {
-          "label": "Democracy pages (WordPress PDFs)",
-          "url": "https://democracy.teesvalley-ca.gov.uk/",
-          "notes": "Cabinet papers and decision records are PDFs. Not ModernGov. Not yet tested by the agent."
-        }
-      ],
-      "watch_notes": "Best Value Inspection announced 15 October 2026, report to ministers by March 2027. Treat all Teesworks finance items as high-scrutiny.",
-      "boundary_source": {
-        "title": "ONS: Combined Authorities (December 2025) boundaries",
-        "url": "https://geoportal.statistics.gov.uk/"
-      },
-      "boundary_note": "5 councils. Matches the ONS combined authority boundary.",
-      "nwf_partnership": null,
-      "documents": [
-        {
-          "kind": "growth_plan",
-          "title": "Tees Valley Local Growth Plan (page)",
-          "url": "https://teesvalley-ca.gov.uk/about/local-growth-plan/",
-          "dated": "Not dated",
-          "note": ""
-        },
-        {
-          "kind": "growth_plan",
-          "title": "Local Growth Plan: Cabinet report",
-          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2024/12/13-Item-13-Local-Growth-Plan.pdf",
-          "dated": "December 2024",
-          "note": "Draft priorities, before submission to government."
-        },
-        {
-          "kind": "prospectus",
-          "title": "Tees Valley Investment Plan (page)",
-          "url": "https://teesvalley-ca.gov.uk/about/tees-valley-investment-plan/",
-          "dated": "Not dated",
-          "note": "An investment plan, not a site prospectus."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "Tees Valley Strategic Transport Plan",
-          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2023/07/STP-Main-Report-Design-Jan20-4.pdf",
-          "dated": "January 2020",
-          "note": "Older: adopted in 2020."
-        }
-      ],
-      "documents_gaps": "No investment prospectus found. The transport plan dates from 2020.",
-      "tier": "priority",
-      "sectors": {
-        "basis": "Tees Valley Local Growth Plan 2026–2036 (page), the Cabinet report on its priorities (December 2024) and the combined authority's key sector pages. The full plan is published as an online flipbook that could not be read.",
-        "sources": [
-          {
-            "title": "Tees Valley Local Growth Plan",
-            "url": "https://teesvalley-ca.gov.uk/about/local-growth-plan/"
-          },
-          {
-            "title": "Tees Valley Cabinet: Local Growth Plan report, December 2024",
-            "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2024/12/13-Item-13-Local-Growth-Plan.pdf"
-          },
-          {
-            "title": "Tees Valley: key sectors",
-            "url": "https://teesvalley-ca.gov.uk/business/invest/key-sectors/"
-          }
-        ],
-        "tiers": [
-          {
-            "label": "Industrial and technology cluster",
-            "sectors": [
-              {
-                "name": "Chemical and process",
-                "specialisms": [
-                  "Petrochemicals (SABIC gas cracker)",
-                  "Industrial gases, including the UK's largest merchant hydrogen plant",
-                  "Fertilisers",
-                  "Bio-refining",
-                  "Polymers (PET, LDPE)",
-                  "Polyhalite processing"
-                ],
-                "note": "Largest chemical complex in the UK: Wilton, Billingham, Seal Sands."
-              },
-              {
-                "name": "Clean energy",
-                "specialisms": [
-                  "Carbon capture, utilisation and storage (UK's first CCUS industrial cluster)",
-                  "Hydrogen: blue and green production (H2Teesside, H2NorthEast); hydrogen transport hub",
-                  "Offshore wind manufacturing (Teesworks, South Bank quay)"
-                ],
-                "note": ""
-              },
-              {
-                "name": "Bio-manufacturing and life sciences",
-                "specialisms": [
-                  "Biologics manufacturing (FUJIFILM Diosynth; National Biologics Manufacturing Centre)",
-                  "Pharmaceuticals and antibodies"
-                ],
-                "note": "£289m GVA; 3,700 jobs. National Horizons Centre."
-              },
-              {
-                "name": "Advanced manufacturing (enabling)",
-                "specialisms": [
-                  "Automotive and aerospace",
-                  "Composites",
-                  "Food manufacturing (Quorn, KP Snacks, Tetley)",
-                  "Defence and construction"
-                ],
-                "note": ""
-              }
-            ]
-          },
-          {
-            "label": "Digital and creative cluster",
-            "sectors": [
-              {
-                "name": "Digital and creative",
-                "specialisms": [
-                  "Games and animation",
-                  "Software development",
-                  "E-commerce",
-                  "Digital design",
-                  "Cyber security",
-                  "Film, TV and media production, visual effects",
-                  "Music and performing arts",
-                  "Industrial AI and digitalisation"
-                ],
-                "note": "Nearly 1,200 businesses, 10,000 jobs. Boho Zone, Middlesbrough; Double Eleven; Investment Zone focus."
-              }
-            ]
-          }
-        ],
-        "checked": "2026-11-29"
-      }
-    },
-    {
-      "id": "ne",
-      "name": "North East",
-      "body": "North East Combined Authority (North East CA)",
-      "type": "Mayoral combined authority",
-      "nation": "England",
-      "boundary_rule": "Combined authority area",
-      "lads": [
-        "County Durham",
-        "Gateshead",
-        "Newcastle upon Tyne",
-        "North Tyneside",
-        "Northumberland",
-        "South Tyneside",
-        "Sunderland"
-      ],
-      "governance_sources": [
-        {
-          "label": "Combined Authority downloads",
-          "url": "https://www.northeast-ca.gov.uk/",
-          "notes": "Delegated decision reports published as PDFs under /downloads/. Cabinet packs also hosted by member councils. Not yet tested by the agent."
-        }
-      ],
-      "watch_notes": "Mayoral Development Zones model (Newcastle-Gateshead, Riverside Sunderland). Crown Works Studios subsidy referred to CMA.",
-      "boundary_source": {
-        "title": "ONS: Combined Authorities (December 2025) boundaries",
-        "url": "https://geoportal.statistics.gov.uk/"
-      },
-      "boundary_note": "7 councils. Matches the ONS combined authority boundary.",
+      "boundary_note": "Ten constituent councils of the South East Wales Corporate Joint Committee.",
       "nwf_partnership": {
         "wave": 2,
         "agreed": "2026-09-07",
@@ -963,114 +200,91 @@
       },
       "documents": [
         {
-          "kind": "growth_plan",
-          "title": "Creating Real Opportunity: the North East Local Growth Plan 2025–2035",
-          "url": "https://www.northeast-ca.gov.uk/downloads/6931/the-north-east-local-growth-plan-msa-update.pdf",
-          "dated": "File dated April 2026",
-          "note": "Updated edition, 44 pages."
-        },
-        {
           "kind": "prospectus",
-          "title": "North East England's Mayor unveils £14 billion of investment opportunities",
-          "url": "https://www.northeast-ca.gov.uk/news/finance-and-investment/north-east-england-s-mayor-unveils-14-billion-of-investment-opportunities",
+          "title": "Inspire Invest Innovate: Investment Prospectus 2026",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/03/ccr-investment-prospectus-1-1.pdf",
+          "dated": "File dated March 2026",
+          "note": "35 pages."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "Cardiff Capital Region Regional Transport Plan",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2025/10/cardiff-capital-region-regional-transport-plan.pdf",
+          "dated": "File dated October 2025",
+          "note": "34 pages."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "Regional transport (page)",
+          "url": "https://www.cardiffcapitalregion.wales/about-ccr/transport/",
           "dated": "Not dated",
-          "note": "The announcement of the Investment Prospectus, not the prospectus itself."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "North East Local Transport Plan: Delivering Green Transport",
-          "url": "https://www.northeast-ca.gov.uk/downloads/3553/delivering-green-transport-north-east-local-transport-plan.pdf",
-          "dated": "File dated March 2025",
-          "note": "100 pages."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "North East Local Transport Plan: delivery plan",
-          "url": "https://www.northeast-ca.gov.uk/downloads/3635/north-east-local-transport-plan-delivery-plan.pdf",
-          "dated": "File dated April 2025",
           "note": ""
         }
       ],
-      "documents_gaps": "The Investment Prospectus document itself was not found, only its announcement.",
+      "documents_gaps": "The Regional Economic and Industrial Plan was not found as a document.",
       "tier": "priority",
       "sectors": {
-        "basis": "North East Local Growth Plan 2025–2035 (updated April 2026): six areas of opportunity.",
+        "basis": "Cardiff Capital Region Investment Prospectus 2026. The Regional Economic and Industrial Plan was not found.",
         "sources": [
           {
-            "title": "Creating Real Opportunity: the North East Local Growth Plan 2025–2035",
-            "url": "https://www.northeast-ca.gov.uk/downloads/6931/the-north-east-local-growth-plan-msa-update.pdf"
+            "title": "Cardiff Capital Region: Investment Prospectus 2026",
+            "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/03/ccr-investment-prospectus-1-1.pdf"
           }
         ],
         "tiers": [
           {
-            "label": "Areas of opportunity",
+            "label": "Priority sectors",
             "sectors": [
               {
-                "name": "Offshore wind and energy transition",
+                "name": "Compound semiconductors",
                 "specialisms": [
-                  "Cables, foundations and substructures",
-                  "Subsea technologies",
-                  "Offshore robotics",
-                  "Wind farm design optimisation",
-                  "Minewater and geothermal heat",
-                  "Hydrogen and e-fuels for ports"
+                  "Compound semiconductor manufacturing (CSconnected cluster, Newport)",
+                  "Semiconductor packaging and applications (Semiconductor Catapult)"
                 ],
-                "note": "Port of Blyth; Offshore Renewable Energy Catapult. 9% of UK offshore wind businesses."
+                "note": "World's first compound semiconductor cluster. Investment Zone focus."
               },
               {
-                "name": "Advanced manufacturing, including electric vehicles",
+                "name": "Digital, data, AI and cyber",
                 "specialisms": [
-                  "Electric vehicle manufacturing (Nissan)",
-                  "Battery gigafactories (AESC)",
-                  "Power electronics, machines and drives",
-                  "Advanced materials, including flexible semiconductors (Pragmatic) and radiation detection (Kromek)",
-                  "Rail manufacturing (Hitachi Rail)"
-                ],
-                "note": "44% of England's employment in battery manufacturing. About a third of UK cars built here."
-              },
-              {
-                "name": "Life sciences, pharmaceuticals and process industries",
-                "specialisms": [
-                  "Pharmaceutical manufacturing",
-                  "MedTech",
-                  "Process industries",
-                  "Clinical strengths in rare diseases and oncology"
-                ],
-                "note": "About 10% of England's pharma manufacturing jobs."
-              },
-              {
-                "name": "Tech, digital and AI",
-                "specialisms": [
-                  "Games and e-sports",
-                  "Software and data analytics",
-                  "Immersive technologies",
-                  "5G",
-                  "Fintech",
                   "Cyber security",
-                  "Data centres (Northumberland hyperscale campus)"
+                  "Data and AI",
+                  "Digital infrastructure"
                 ],
-                "note": "Sage Group; National Innovation Centre for Data."
+                "note": "Investment Zone focus."
               },
               {
-                "name": "Creative industries and content",
-                "specialisms": [
-                  "Screen and film production (Crown Works Studios)",
-                  "Video games and e-sports",
-                  "Music",
-                  "Publishing (Centre for Writing)"
-                ],
-                "note": "Creative jobs up 67% in ten years."
+                "name": "Fintech and financial services",
+                "specialisms": [],
+                "note": "Cardiff named a UK Government Financial Centre of Excellence."
               },
               {
-                "name": "Defence, security and space",
+                "name": "Creative industries and media",
                 "specialisms": [
-                  "Digital defence: threat detection, mitigation and communications",
-                  "Advanced materials and electronics",
-                  "Engineering and fabrication",
-                  "Satellite manufacturing (NETPark)",
-                  "Data and cyber security"
+                  "Film and TV studios",
+                  "Creative production",
+                  "Media innovation"
                 ],
-                "note": "£1.75bn; 5,300 jobs. Space North East England cluster."
+                "note": ""
+              },
+              {
+                "name": "Life sciences and healthcare technology",
+                "specialisms": [],
+                "note": ""
+              },
+              {
+                "name": "Advanced manufacturing",
+                "specialisms": [
+                  "Aviation (Vale of Glamorgan Enterprise Zone)"
+                ],
+                "note": "Aviation named as cluster potential."
+              },
+              {
+                "name": "Clean and renewable energy",
+                "specialisms": [
+                  "Tidal energy",
+                  "Green energy at the former Aberthaw power station"
+                ],
+                "note": ""
               }
             ]
           }
@@ -1382,37 +596,31 @@
       }
     },
     {
-      "id": "ccr",
-      "name": "Cardiff Capital Region",
-      "body": "South East Wales Corporate Joint Committee (Cardiff Capital Region)",
-      "type": "Corporate joint committee",
-      "nation": "Wales",
-      "boundary_rule": "Corporate joint committee: ten councils",
+      "id": "sy",
+      "name": "South Yorkshire",
+      "body": "South Yorkshire Mayoral Combined Authority (SYMCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
       "lads": [
-        "Blaenau Gwent",
-        "Bridgend",
-        "Caerphilly",
-        "Cardiff",
-        "Merthyr Tydfil",
-        "Monmouthshire",
-        "Newport",
-        "Rhondda Cynon Taf",
-        "Torfaen",
-        "Vale of Glamorgan"
+        "Barnsley",
+        "Doncaster",
+        "Rotherham",
+        "Sheffield"
       ],
       "governance_sources": [
         {
-          "label": "CJC governance papers (WordPress PDFs)",
-          "url": "https://www.cardiffcapitalregion.wales/about-ccr/governance-papers/",
-          "notes": "Papers listed per meeting with PDF links under /wp-content/uploads/YYYY/MM/. Pre-2020 regional cabinet papers are on Cardiff Council ModernGov."
+          "label": "Meetings (ModernGov)",
+          "url": "https://governance.southyorkshire-ca.gov.uk/",
+          "notes": "Minutes published as HTML on the agenda page. Main board committee ID 137."
         }
       ],
-      "watch_notes": "Older City Deal investments maturing and being repaid; focus moving to Investment Zone (compound semiconductors).",
+      "watch_notes": "Transport for City Regions £1.455bn programme heading to government. Airport freehold acquisition financials exempt.",
       "boundary_source": {
-        "title": "South East Wales Corporate Joint Committee Regulations 2021 (SI 2021/343)",
-        "url": "https://www.legislation.gov.uk/wsi/2021/343/made"
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
       },
-      "boundary_note": "Ten constituent councils of the South East Wales Corporate Joint Committee.",
+      "boundary_note": "4 councils. Matches the ONS combined authority boundary.",
       "nwf_partnership": {
         "wave": 2,
         "agreed": "2026-09-07",
@@ -1423,89 +631,129 @@
       },
       "documents": [
         {
+          "kind": "growth_plan",
+          "title": "South Yorkshire's Plan for Business Growth and Greater Opportunity 2025–2035 (Growth Plan)",
+          "url": "https://www.southyorkshire-ca.gov.uk/getmedia/65cac841-bc17-4ea3-8219-db0736691097/SY-Growth-Plan-2026_FINAL.pdf",
+          "dated": "File dated September 2026",
+          "note": "91 pages."
+        },
+        {
           "kind": "prospectus",
-          "title": "Inspire Invest Innovate: Investment Prospectus 2026",
-          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/03/ccr-investment-prospectus-1-1.pdf",
-          "dated": "File dated March 2026",
-          "note": "35 pages."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "Cardiff Capital Region Regional Transport Plan",
-          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2025/10/cardiff-capital-region-regional-transport-plan.pdf",
-          "dated": "File dated October 2025",
-          "note": "34 pages."
-        },
-        {
-          "kind": "transport_plan",
-          "title": "Regional transport (page)",
-          "url": "https://www.cardiffcapitalregion.wales/about-ccr/transport/",
-          "dated": "Not dated",
-          "note": ""
+          "title": "South Yorkshire Investment Playbook",
+          "url": "https://www.southyorkshire-ca.gov.uk/getmedia/ea4aadd3-4711-4ae3-ba46-a244c565da2a/South-Yorkshire-Investment-Playbook_Diagnostic_September-2026.pdf",
+          "dated": "September 2026",
+          "note": "The file name calls it a diagnostic, so it may not be a full prospectus."
         }
       ],
-      "documents_gaps": "The Regional Economic and Industrial Plan was not found as a document.",
+      "documents_gaps": "No published Local Transport Plan found. October 2026 board papers describe it as emerging.",
       "tier": "priority",
       "sectors": {
-        "basis": "Cardiff Capital Region Investment Prospectus 2026. The Regional Economic and Industrial Plan was not found.",
+        "basis": "South Yorkshire Growth Plan 2025–2035, Annex 1: sector strengths (pages 54 to 75).",
         "sources": [
           {
-            "title": "Cardiff Capital Region: Investment Prospectus 2026",
-            "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/03/ccr-investment-prospectus-1-1.pdf"
+            "title": "South Yorkshire's Plan for Business Growth and Greater Opportunity 2025–2035",
+            "url": "https://www.southyorkshire-ca.gov.uk/getmedia/65cac841-bc17-4ea3-8219-db0736691097/SY-Growth-Plan-2026_FINAL.pdf"
           }
         ],
         "tiers": [
           {
-            "label": "Priority sectors",
+            "label": "Established sectors",
             "sectors": [
-              {
-                "name": "Compound semiconductors",
-                "specialisms": [
-                  "Compound semiconductor manufacturing (CSconnected cluster, Newport)",
-                  "Semiconductor packaging and applications (Semiconductor Catapult)"
-                ],
-                "note": "World's first compound semiconductor cluster. Investment Zone focus."
-              },
-              {
-                "name": "Digital, data, AI and cyber",
-                "specialisms": [
-                  "Cyber security",
-                  "Data and AI",
-                  "Digital infrastructure"
-                ],
-                "note": "Investment Zone focus."
-              },
-              {
-                "name": "Fintech and financial services",
-                "specialisms": [],
-                "note": "Cardiff named a UK Government Financial Centre of Excellence."
-              },
-              {
-                "name": "Creative industries and media",
-                "specialisms": [
-                  "Film and TV studios",
-                  "Creative production",
-                  "Media innovation"
-                ],
-                "note": ""
-              },
-              {
-                "name": "Life sciences and healthcare technology",
-                "specialisms": [],
-                "note": ""
-              },
               {
                 "name": "Advanced manufacturing",
                 "specialisms": [
-                  "Aviation (Vale of Glamorgan Enterprise Zone)"
+                  "Advanced materials and metals",
+                  "Precision engineering",
+                  "Machining and assembly systems",
+                  "Composites",
+                  "Additive and metals manufacturing (including powder processes)",
+                  "Digital and AI-powered manufacturing",
+                  "Specialist steel and castings"
                 ],
-                "note": "Aviation named as cluster potential."
+                "note": "£3.4bn GVA, 12.5% of the economy; second in the UK for advanced manufacturing innovation cluster size. Anchors: AMRC, Factory 2050, Royce Translational Centre, Boeing, McLaren, Rolls-Royce."
               },
               {
-                "name": "Clean and renewable energy",
+                "name": "Clean energy",
                 "specialisms": [
-                  "Tidal energy",
-                  "Green energy at the former Aberthaw power station"
+                  "Hydrogen: electrolyser manufacture, production and storage equipment",
+                  "Nuclear: small modular reactors and fusion",
+                  "Sustainable aviation fuels",
+                  "Carbon capture",
+                  "Industrial decarbonisation"
+                ],
+                "note": "ITM Power electrolyser factory; Translational Energy Research Centre; Sustainable Aviation Fuels Innovation Centre; one of two SAF clearing houses in the world."
+              },
+              {
+                "name": "Life sciences",
+                "specialisms": [
+                  "Medical technology and manufacture",
+                  "Advanced therapies and gene therapy",
+                  "Preventative health"
+                ],
+                "note": "£3.3bn GVA; fourth among UK core cities for MedTech innovation cluster size. National Centre for Child Health Technology; Advanced Wellbeing Research Centre."
+              },
+              {
+                "name": "Defence",
+                "specialisms": [
+                  "Nuclear-grade steel",
+                  "Advanced materials for defence",
+                  "Air systems, including manufacturing",
+                  "Energetics research",
+                  "Autonomous systems",
+                  "Communications and networks",
+                  "Cyber and dual-use technology"
+                ],
+                "note": "Sheffield Forgemasters, BAE Systems."
+              }
+            ]
+          },
+          {
+            "label": "Emerging sectors",
+            "sectors": [
+              {
+                "name": "Digital and tech",
+                "specialisms": [
+                  "Physical tech and deep tech, including quantum",
+                  "AI and data analytics",
+                  "Advanced hardware",
+                  "Digital health",
+                  "Manufacturing digitalisation"
+                ],
+                "note": "Start-up value £3.1bn in 2025. Sheffield named top UK \"rising star\" in Dealroom's 2026 index."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [
+                  "Architecture",
+                  "Crafts",
+                  "Design",
+                  "Publishing"
+                ],
+                "note": "Up to £2bn GVA; more than 31,000 jobs, mostly in Sheffield."
+              },
+              {
+                "name": "Preventative health",
+                "specialisms": [
+                  "Wellbeing and physical activity",
+                  "Digital health",
+                  "Workplace health"
+                ],
+                "note": "Sheffield Olympic Legacy Park; South Yorkshire Digital Health Hub with Google."
+              }
+            ]
+          },
+          {
+            "label": "Foundational sectors",
+            "sectors": [
+              {
+                "name": "Foundational economy",
+                "specialisms": [
+                  "Health",
+                  "Education",
+                  "Retail",
+                  "Public administration",
+                  "Food and drink production",
+                  "Logistics and transport"
                 ],
                 "note": ""
               }
@@ -1513,6 +761,1191 @@
           }
         ],
         "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "em",
+      "name": "East Midlands",
+      "body": "East Midlands Combined County Authority (EMCCA)",
+      "type": "Mayoral combined county authority",
+      "nation": "England",
+      "boundary_rule": "Combined county authority area (Derby, Derbyshire, Nottingham, Nottinghamshire)",
+      "lads": [
+        "Derby",
+        "Amber Valley",
+        "Bolsover",
+        "Chesterfield",
+        "Derbyshire Dales",
+        "Erewash",
+        "High Peak",
+        "North East Derbyshire",
+        "South Derbyshire",
+        "Nottingham",
+        "Ashfield",
+        "Bassetlaw",
+        "Broxtowe",
+        "Gedling",
+        "Mansfield",
+        "Newark and Sherwood",
+        "Rushcliffe"
+      ],
+      "governance_sources": [
+        {
+          "label": "Meetings (ModernGov)",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/",
+          "notes": "Minutes published as HTML. Board ID 137. Also Innovation Advisory Board ID 161, Investment Committee ID 142."
+        }
+      ],
+      "watch_notes": "Actively seeking devolution of innovation funding. Accountable body for East Midlands Freeport and Investment Zone.",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "17 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": null,
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "East Midlands Growth Plan",
+          "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/10/East_midlands_growth_plan_launch_full.pdf",
+          "dated": "File dated October 2025",
+          "note": "77 pages. Ten-year plan."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Irresistible to Investment: A Vision for Growth",
+          "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/06/EMCCA-Spatial-Vision-FINAL.pdf",
+          "dated": "File dated June 2025",
+          "note": "A spatial vision, the nearest thing to a prospectus found."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "Mayor's Transport Plan: draft",
+          "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/11/EMCCA-Mayors-Transport-Plan-Draft-6.1-compressed.pdf",
+          "dated": "Uploaded November 2025",
+          "note": "Draft. Not opened; linked from the page below."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "The Mayor's Big Transport Conversation (plan page)",
+          "url": "https://www.eastmidlands-cca.gov.uk/what-we-do/transport/mayors-transport-plan/",
+          "dated": "Not dated",
+          "note": "Consultation closed; 36,489 people took part. The plan will run to 2040."
+        }
+      ],
+      "documents_gaps": "The final Mayor's Transport Plan has not been published.",
+      "tier": "priority",
+      "sectors": {
+        "basis": "East Midlands Growth Plan 2025–2035: high impact sectors, established strengths and evidence annex.",
+        "sources": [
+          {
+            "title": "East Midlands Growth Plan 2025–2035",
+            "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/10/East_midlands_growth_plan_launch_full.pdf"
+          }
+        ],
+        "tiers": [
+          {
+            "label": "High impact sectors",
+            "sectors": [
+              {
+                "name": "Clean energy",
+                "specialisms": [
+                  "Fusion (STEP prototype at West Burton)",
+                  "Nuclear fission and small modular reactors",
+                  "Hydrogen, including megawatt-scale hydrogen propulsion testing",
+                  "Carbon capture, utilisation and storage",
+                  "Wind, solar and heat networks",
+                  "Sustainable aviation fuel"
+                ],
+                "note": "\"Megawatt Valley 2.0\": reusing former coal power stations along the Trent."
+              },
+              {
+                "name": "Advanced manufacturing",
+                "specialisms": [
+                  "Aerospace and marine propulsion (Rolls-Royce)",
+                  "Rail (Derby; Great British Railways headquarters)",
+                  "Automotive (Toyota)",
+                  "Defence manufacturing",
+                  "Power electronics, machines and drives"
+                ],
+                "note": "University of Nottingham Institute for Aerospace Technology and Power Electronics Machining Centre; University of Derby Rail Research and Innovation Centre."
+              },
+              {
+                "name": "MedTech and life sciences",
+                "specialisms": [
+                  "Clinical research organisations",
+                  "Data science underpinning clinical research",
+                  "MedTech logistics and packaging",
+                  "Health data"
+                ],
+                "note": "BioCity Nottingham; legacy of the Boots headquarters."
+              },
+              {
+                "name": "Digital, creative and cultural",
+                "specialisms": [
+                  "Games development and animation",
+                  "Immersive technology"
+                ],
+                "note": "Nottingham named the fastest-growing digital, creative and cultural cluster outside London."
+              },
+              {
+                "name": "Visitor economy",
+                "specialisms": [
+                  "Peak District, Sherwood Forest, Derwent Valley Mills, sports venues"
+                ],
+                "note": "77 million visitors a year."
+              }
+            ]
+          },
+          {
+            "label": "Established strengths",
+            "sectors": [
+              {
+                "name": "Defence",
+                "specialisms": [
+                  "Submarine and reactor propulsion (Rolls-Royce Raynesway)",
+                  "AUKUS programme"
+                ],
+                "note": "Closely linked to advanced manufacturing."
+              },
+              {
+                "name": "Aggregates, minerals and low-carbon construction",
+                "specialisms": [
+                  "Modern methods of construction (Laing O'Rourke pre-assembly at Explore Park)"
+                ],
+                "note": ""
+              },
+              {
+                "name": "Logistics",
+                "specialisms": [
+                  "M1 corridor",
+                  "East Midlands Airport and freeport",
+                  "Intermodal freight"
+                ],
+                "note": ""
+              }
+            ]
+          }
+        ],
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "yny",
+      "name": "York and North Yorkshire",
+      "body": "York and North Yorkshire Combined Authority (YNYCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": [
+        "York",
+        "North Yorkshire"
+      ],
+      "governance_sources": [
+        {
+          "label": "Combined Authority website",
+          "url": "https://yorknorthyorks-ca.gov.uk/",
+          "notes": "Committee papers also mirrored on City of York and North Yorkshire Council democracy sites. Not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "Three Mayoral Development Zones (York Central, Scarborough, Selby). Bioeconomy partnership with Tees Valley.",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "2 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": null,
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "York and North Yorkshire Local Growth Plan",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf",
+          "dated": "File dated October 2025",
+          "note": "108 pages."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Investment Strategy",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/12/YNCYA-Investment-Strategy.pdf",
+          "dated": "File dated December 2025",
+          "note": ""
+        },
+        {
+          "kind": "prospectus",
+          "title": "Invest in the Great North: investment prospectus",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
+          "dated": "File dated May 2026",
+          "note": "Covers the whole North, not this region alone."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "Mayor's Local Transport Plan (page)",
+          "url": "https://yorknorthyorks-ca.gov.uk/mayors-local-transport-plan/",
+          "dated": "Not dated",
+          "note": "In development."
+        }
+      ],
+      "documents_gaps": "No final Local Transport Plan document found.",
+      "tier": "priority",
+      "sectors": {
+        "basis": "York and North Yorkshire Local Growth Plan (October 2025): competitive advantage sectors and specialisms.",
+        "sources": [
+          {
+            "title": "York and North Yorkshire Local Growth Plan",
+            "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Competitive advantage sectors",
+            "sectors": [
+              {
+                "name": "Food and farming innovation",
+                "specialisms": [
+                  "Agritech and precision agriculture",
+                  "Robotics and automation in farming",
+                  "Regenerative agriculture",
+                  "Next generation horticulture",
+                  "Crop resilience and soil science",
+                  "Food and drink manufacturing"
+                ],
+                "note": "Agritech is named as the region's main manufacturing specialism. National Agritech Centre; Fera Science; Nestlé."
+              },
+              {
+                "name": "Engineering biology and life sciences",
+                "specialisms": [
+                  "Bio-based materials replacing fossil-fuel plastics",
+                  "Biotechnology",
+                  "Alternative proteins",
+                  "Natural oils, flavours and fragrances"
+                ],
+                "note": "BioYorkshire; University of York."
+              },
+              {
+                "name": "Clean energy",
+                "specialisms": [
+                  "Geothermal (first UK conversion of a gas well into a geothermal well)",
+                  "Bioenergy with carbon capture and storage (Drax)",
+                  "Solar and battery storage",
+                  "Retrofit"
+                ],
+                "note": ""
+              },
+              {
+                "name": "Rail innovation and secure technologies",
+                "specialisms": [
+                  "Digital rail and signalling",
+                  "Railway operations and automation",
+                  "AI for rail data and train positioning",
+                  "Quantum communications",
+                  "Cyber security"
+                ],
+                "note": "York's 160-year rail history."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [
+                  "Immersive technology (AR, VR, XR)",
+                  "Virtual production",
+                  "Visual effects",
+                  "Games",
+                  "Film and TV",
+                  "Digital storytelling"
+                ],
+                "note": "York is a UNESCO City of Media Arts. CoSTAR Lab; XR Stories."
+              }
+            ]
+          },
+          {
+            "label": "Emerging opportunity",
+            "sectors": [
+              {
+                "name": "Defence and security",
+                "specialisms": [
+                  "Cyber security (GCHQ Scarborough)",
+                  "Safe autonomy (Institute of Safe Autonomy)",
+                  "Defence manufacturing"
+                ],
+                "note": "Not yet a growth priority; to be explored."
+              }
+            ]
+          }
+        ],
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "mk",
+      "name": "Milton Keynes",
+      "body": "Milton Keynes City Council",
+      "type": "Unitary council",
+      "nation": "England",
+      "boundary_rule": "Council area",
+      "lads": [
+        "Milton Keynes"
+      ],
+      "governance_sources": [
+        {
+          "label": "Council meetings (ModernGov)",
+          "url": "https://milton-keynes.moderngov.co.uk/",
+          "notes": "Blocks automated requests. Not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "No strategic authority agreed yet: Budget 2026 names Bedford, Central Bedfordshire, Luton and Milton Keynes as having broad agreement but not yet local consensus. Connected Places Catapult is based here.",
+      "boundary_source": {
+        "title": "ONS: Local Authority Districts (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "One council: Milton Keynes City Council. No combined authority.",
+      "nwf_partnership": null,
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "Milton Keynes Strategy for 2050 (refreshed January 2025)",
+          "url": "https://www.milton-keynes.gov.uk/sites/default/files/2025-02/Strategy%20for%202050%20FULL%20VERSION%20-%20Jan%202025_LR.pdf",
+          "dated": "January 2025",
+          "note": "44 pages. Adopted January 2021."
+        },
+        {
+          "kind": "growth_plan",
+          "title": "MK City Plan 2050: Economic and Cultural Prosperity topic paper",
+          "url": "https://www.milton-keynes.gov.uk/sites/default/files/2024-07/Economic%20and%20Cultural%20Prosperity%20Topic%20Paper%20Final.pdf",
+          "dated": "July 2024",
+          "note": ""
+        },
+        {
+          "kind": "prospectus",
+          "title": "Milton Keynes showcases multi-billion-pound investment pipeline",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline",
+          "dated": "2026",
+          "note": "The announcement at UKREiiF, not the prospectus itself."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "MK City Plan 2050 (Regulation 18 draft), including mobility policies",
+          "url": "https://www.milton-keynes.gov.uk/sites/default/files/2024-07/MK%20City%20Plan%202050%20Regulation%2018.pdf",
+          "dated": "July 2024",
+          "note": "A draft local plan, not a transport plan."
+        }
+      ],
+      "documents_gaps": "No current standalone transport plan found. The investment prospectus document itself was not found.",
+      "tier": "priority",
+      "sectors": {
+        "basis": "Milton Keynes Strategy for 2050 (January 2025) and the MK City Plan 2050 economic topic paper (July 2024). There is no growth plan in the combined authority sense.",
+        "sources": [
+          {
+            "title": "Milton Keynes Strategy for 2050",
+            "url": "https://www.milton-keynes.gov.uk/sites/default/files/2025-02/Strategy%20for%202050%20FULL%20VERSION%20-%20Jan%202025_LR.pdf"
+          },
+          {
+            "title": "MK City Plan 2050: Economic and Cultural Prosperity topic paper",
+            "url": "https://www.milton-keynes.gov.uk/sites/default/files/2024-07/Economic%20and%20Cultural%20Prosperity%20Topic%20Paper%20Final.pdf"
+          }
+        ],
+        "checked": "2026-11-29",
+        "tiers": [
+          {
+            "label": "Sector strengths",
+            "sectors": [
+              {
+                "name": "Technology and digital",
+                "specialisms": [
+                  "Data science and AI",
+                  "Autonomous vehicles, drone deliveries and advanced communications (city testbed)",
+                  "Smart city technology",
+                  "Financial technology (Santander UK technology hub, 6,000 staff)"
+                ],
+                "note": "Around a third of jobs are in the tech sector. A technology, design and innovation quarter is planned for Central Milton Keynes."
+              },
+              {
+                "name": "High-performance engineering",
+                "specialisms": [],
+                "note": "Named as an emerging focus that will drive growth."
+              },
+              {
+                "name": "Business, financial and professional services",
+                "specialisms": [],
+                "note": ""
+              },
+              {
+                "name": "Logistics and distribution",
+                "specialisms": [
+                  "Warehousing"
+                ],
+                "note": "17,000 jobs, 9.4% of employment."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [],
+                "note": "Covered by the Smart City Digital and Creative Industries Strategy 2024–2029."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ne",
+      "name": "North East",
+      "body": "North East Combined Authority (North East CA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": [
+        "County Durham",
+        "Gateshead",
+        "Newcastle upon Tyne",
+        "North Tyneside",
+        "Northumberland",
+        "South Tyneside",
+        "Sunderland"
+      ],
+      "governance_sources": [
+        {
+          "label": "Combined Authority downloads",
+          "url": "https://www.northeast-ca.gov.uk/",
+          "notes": "Delegated decision reports published as PDFs under /downloads/. Cabinet packs also hosted by member councils. Not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "Mayoral Development Zones model (Newcastle-Gateshead, Riverside Sunderland). Crown Works Studios subsidy referred to CMA.",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "7 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": {
+        "wave": 2,
+        "agreed": "2026-09-07",
+        "source": {
+          "title": "National Wealth Fund: regional partnerships programme expanded, 7 September 2026",
+          "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-wealth-fund-expands-regional-partnerships-programme/"
+        }
+      },
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "Creating Real Opportunity: the North East Local Growth Plan 2025–2035",
+          "url": "https://www.northeast-ca.gov.uk/downloads/6931/the-north-east-local-growth-plan-msa-update.pdf",
+          "dated": "File dated April 2026",
+          "note": "Updated edition, 44 pages."
+        },
+        {
+          "kind": "prospectus",
+          "title": "North East England's Mayor unveils £14 billion of investment opportunities",
+          "url": "https://www.northeast-ca.gov.uk/news/finance-and-investment/north-east-england-s-mayor-unveils-14-billion-of-investment-opportunities",
+          "dated": "Not dated",
+          "note": "The announcement of the Investment Prospectus, not the prospectus itself."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "North East Local Transport Plan: Delivering Green Transport",
+          "url": "https://www.northeast-ca.gov.uk/downloads/3553/delivering-green-transport-north-east-local-transport-plan.pdf",
+          "dated": "File dated March 2025",
+          "note": "100 pages."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "North East Local Transport Plan: delivery plan",
+          "url": "https://www.northeast-ca.gov.uk/downloads/3635/north-east-local-transport-plan-delivery-plan.pdf",
+          "dated": "File dated April 2025",
+          "note": ""
+        }
+      ],
+      "documents_gaps": "The Investment Prospectus document itself was not found, only its announcement.",
+      "tier": "watching",
+      "sectors": {
+        "basis": "North East Local Growth Plan 2025–2035 (updated April 2026): six areas of opportunity.",
+        "sources": [
+          {
+            "title": "Creating Real Opportunity: the North East Local Growth Plan 2025–2035",
+            "url": "https://www.northeast-ca.gov.uk/downloads/6931/the-north-east-local-growth-plan-msa-update.pdf"
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Areas of opportunity",
+            "sectors": [
+              {
+                "name": "Offshore wind and energy transition",
+                "specialisms": [
+                  "Cables, foundations and substructures",
+                  "Subsea technologies",
+                  "Offshore robotics",
+                  "Wind farm design optimisation",
+                  "Minewater and geothermal heat",
+                  "Hydrogen and e-fuels for ports"
+                ],
+                "note": "Port of Blyth; Offshore Renewable Energy Catapult. 9% of UK offshore wind businesses."
+              },
+              {
+                "name": "Advanced manufacturing, including electric vehicles",
+                "specialisms": [
+                  "Electric vehicle manufacturing (Nissan)",
+                  "Battery gigafactories (AESC)",
+                  "Power electronics, machines and drives",
+                  "Advanced materials, including flexible semiconductors (Pragmatic) and radiation detection (Kromek)",
+                  "Rail manufacturing (Hitachi Rail)"
+                ],
+                "note": "44% of England's employment in battery manufacturing. About a third of UK cars built here."
+              },
+              {
+                "name": "Life sciences, pharmaceuticals and process industries",
+                "specialisms": [
+                  "Pharmaceutical manufacturing",
+                  "MedTech",
+                  "Process industries",
+                  "Clinical strengths in rare diseases and oncology"
+                ],
+                "note": "About 10% of England's pharma manufacturing jobs."
+              },
+              {
+                "name": "Tech, digital and AI",
+                "specialisms": [
+                  "Games and e-sports",
+                  "Software and data analytics",
+                  "Immersive technologies",
+                  "5G",
+                  "Fintech",
+                  "Cyber security",
+                  "Data centres (Northumberland hyperscale campus)"
+                ],
+                "note": "Sage Group; National Innovation Centre for Data."
+              },
+              {
+                "name": "Creative industries and content",
+                "specialisms": [
+                  "Screen and film production (Crown Works Studios)",
+                  "Video games and e-sports",
+                  "Music",
+                  "Publishing (Centre for Writing)"
+                ],
+                "note": "Creative jobs up 67% in ten years."
+              },
+              {
+                "name": "Defence, security and space",
+                "specialisms": [
+                  "Digital defence: threat detection, mitigation and communications",
+                  "Advanced materials and electronics",
+                  "Engineering and fabrication",
+                  "Satellite manufacturing (NETPark)",
+                  "Data and cyber security"
+                ],
+                "note": "£1.75bn; 5,300 jobs. Space North East England cluster."
+              }
+            ]
+          }
+        ],
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "wy",
+      "name": "West Yorkshire",
+      "body": "West Yorkshire Combined Authority (WYCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": [
+        "Bradford",
+        "Calderdale",
+        "Kirklees",
+        "Leeds",
+        "Wakefield"
+      ],
+      "governance_sources": [
+        {
+          "label": "Meetings (ModernGov)",
+          "url": "https://westyorkshire.moderngov.co.uk/",
+          "notes": "Not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "Mass Transit timeline and business case. Bus franchising phases April 2027 to October 2028.",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "5 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": {
+        "wave": 1,
+        "agreed": "2025-10-21",
+        "source": {
+          "title": "National Wealth Fund: Regional Project Accelerator launched, 21 October 2025",
+          "url": "https://www.nationalwealthfund.org.uk/news/national-wealth-fund-launches-new-regional-project-accelerator-local-government"
+        }
+      },
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "West Yorkshire Local Growth Plan (page)",
+          "url": "https://www.westyorks-ca.gov.uk/about-us/our-vision-and-mission/local-growth-plan/",
+          "dated": "Not dated",
+          "note": ""
+        },
+        {
+          "kind": "prospectus",
+          "title": "Infrastructure pipeline: Delivering a brighter future",
+          "url": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf",
+          "dated": "March 2026",
+          "note": "Six nationally significant projects. The source for four of our records."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "The Mayor's West Yorkshire Local Transport Plan",
+          "url": "https://www.westyorks-ca.gov.uk/media/qpmbpsv4/the-mayors-west-yorkshire-local-transport-plan.pdf",
+          "dated": "File dated February 2026",
+          "note": "128 pages. Replaces Transport Strategy 2040."
+        }
+      ],
+      "documents_gaps": "The May 2026 investment prospectus was not found on the combined authority site.",
+      "tier": "watching",
+      "sectors": {
+        "basis": "West Yorkshire Local Growth Plan, priority one: regional specialisms and high-growth clusters.",
+        "sources": [
+          {
+            "title": "West Yorkshire Local Growth Plan, priority one: unlocking growth in sectors",
+            "url": "https://www.westyorks-ca.gov.uk/resources/local-growth-plan-priority-one/"
+          },
+          {
+            "title": "West Yorkshire Local Growth Plan",
+            "url": "https://www.westyorks-ca.gov.uk/about-us/our-vision-and-mission/local-growth-plan/"
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Regional specialisms",
+            "sectors": [
+              {
+                "name": "Digital and tech (enabling all sectors)",
+                "specialisms": [
+                  "AI",
+                  "Data centres (Microsoft hyperscale site at Skelton Grange)"
+                ],
+                "note": "More than 2,000 digital businesses; Leeds Digital Festival."
+              },
+              {
+                "name": "Financial and professional services",
+                "specialisms": [
+                  "Fintech",
+                  "Green finance",
+                  "Banking and lending",
+                  "Payments",
+                  "Wealth management",
+                  "Insurtech",
+                  "Legal and accounting services"
+                ],
+                "note": "£6.3bn financial services sector. Bank of England, Financial Conduct Authority and UK Infrastructure Bank (now the National Wealth Fund) in Leeds; FinTech North."
+              },
+              {
+                "name": "Health and life sciences",
+                "specialisms": [
+                  "Healthtech: digital health, medical devices and diagnostics",
+                  "Pharmaceuticals"
+                ],
+                "note": "More than 300 healthtech firms, about £3bn revenue a year. Investment Zone focus. Old Medical School, Leeds; Born in Bradford; Health Innovation Campus, Huddersfield."
+              },
+              {
+                "name": "Advanced manufacturing and engineering",
+                "specialisms": [
+                  "Textiles, including technical materials",
+                  "Space: Earth observation, radio frequency, satellite design and components, geospatial intelligence",
+                  "Fine and speciality chemicals: agri-chem, surface coatings and dyes; green chemistry and industrial biotechnology",
+                  "Modern methods of construction",
+                  "Green economy technologies and low-carbon materials",
+                  "Food and drink: free-from, plant-based and alternative proteins",
+                  "Robotics"
+                ],
+                "note": "Largest manufacturing workforce in the North: 112,000 people. Bradford-Renduchintala Centre for Space AI; National Alternative Protein Innovation Centre."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [
+                  "Live events engineering and technology",
+                  "Film and TV production",
+                  "Broadcasting (Channel 4 national headquarters)"
+                ],
+                "note": "£1.7bn of the economy. Production Park; Tileyard North."
+              }
+            ]
+          },
+          {
+            "label": "High-growth cluster areas",
+            "sectors": [
+              {
+                "name": "Emerging tech, advanced manufacturing and the green economy",
+                "specialisms": [],
+                "note": "The three areas the plan targets for focused cluster support, with engineering at their heart."
+              }
+            ]
+          }
+        ],
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "gm",
+      "name": "Greater Manchester",
+      "body": "Greater Manchester Combined Authority (GMCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": [
+        "Bolton",
+        "Bury",
+        "Manchester",
+        "Oldham",
+        "Rochdale",
+        "Salford",
+        "Stockport",
+        "Tameside",
+        "Trafford",
+        "Wigan"
+      ],
+      "governance_sources": [
+        {
+          "label": "Meetings (ModernGov)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/",
+          "notes": "Not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "10 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": {
+        "wave": 1,
+        "agreed": "2025-10-21",
+        "source": {
+          "title": "National Wealth Fund: Regional Project Accelerator launched, 21 October 2025",
+          "url": "https://www.nationalwealthfund.org.uk/news/national-wealth-fund-launches-new-regional-project-accelerator-local-government"
+        }
+      },
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "Greater Manchester Strategy 2025–35: Together we are Greater Manchester (GMCA page)",
+          "url": "https://www.greatermanchester-ca.gov.uk/who-we-are/the-greater-manchester-strategy/",
+          "dated": "Published July 2025",
+          "note": ""
+        },
+        {
+          "kind": "growth_plan",
+          "title": "Greater Manchester Innovation Plan 2035",
+          "url": "https://www.greatermanchester-ca.gov.uk/media/usaac1wc/greater-manchester-innovation-plan-web.pdf",
+          "dated": "File dated October 2026",
+          "note": "35 pages."
+        },
+        {
+          "kind": "growth_plan",
+          "title": "Sector Development Plans for the five frontier sectors",
+          "url": "https://www.greatermanchester-ca.gov.uk/what-we-do/economy/sector-development-plans/",
+          "dated": "November 2025",
+          "note": "One plan per frontier sector, updated at least once a year."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "Greater Manchester Transport Strategy (TfGM page)",
+          "url": "https://tfgm.com/strategy",
+          "dated": "Not dated",
+          "note": "Transport Strategy 2040 is current; a Transport Strategy 2050 and Delivery Plan 2027–2037 are out in draft."
+        }
+      ],
+      "documents_gaps": "No investment prospectus found. The transport strategy documents themselves are on a host this environment cannot reach.",
+      "tier": "watching",
+      "sectors": {
+        "basis": "Greater Manchester's five frontier sectors, from its Sector Development Plans (November 2025) and Innovation Plan 2035.",
+        "sources": [
+          {
+            "title": "GMCA: Sector Development Plans",
+            "url": "https://www.greatermanchester-ca.gov.uk/what-we-do/economy/sector-development-plans/"
+          },
+          {
+            "title": "Greater Manchester Innovation Plan 2035",
+            "url": "https://www.greatermanchester-ca.gov.uk/media/usaac1wc/greater-manchester-innovation-plan-web.pdf"
+          }
+        ],
+        "checked": "2026-11-29",
+        "tiers": [
+          {
+            "label": "Frontier sectors",
+            "sectors": [
+              {
+                "name": "Advanced materials and manufacturing",
+                "specialisms": [
+                  "Graphene and 2D materials",
+                  "Technical textiles",
+                  "Polymers",
+                  "Coating materials and processes",
+                  "Metals",
+                  "Forming, precision machining and cutting"
+                ],
+                "note": "National Graphene Institute; Graphene Engineering Innovation Centre; Henry Royce Institute; Dalton Nuclear Institute. Industry Strategy Zone: £160m over ten years."
+              },
+              {
+                "name": "Health innovation and life sciences",
+                "specialisms": [
+                  "Omics and genomics",
+                  "Diagnostics",
+                  "Pharma and biopharma",
+                  "MedTech, medical sensors and health software",
+                  "Health data and clinical trials",
+                  "Industrial biotechnology (emerging)"
+                ],
+                "note": "Oxford Road corridor; Citylabs; UK Biobank; GM patient record."
+              },
+              {
+                "name": "Digital, cyber and AI",
+                "specialisms": [
+                  "Artificial intelligence (largest AI cluster in the UK by employees)",
+                  "Cyber security (GCHQ)",
+                  "Fintech",
+                  "Immersive technology",
+                  "E-commerce"
+                ],
+                "note": "Institute for Data Science and AI; MediaCity Immersive Technologies Innovation Hub."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [
+                  "Broadcast and screen (MediaCity, Salford)",
+                  "Games and AI-driven applications",
+                  "Immersive technology"
+                ],
+                "note": ""
+              },
+              {
+                "name": "Low carbon",
+                "specialisms": [
+                  "Renewable energy",
+                  "Building technology and retrofit",
+                  "Green consultancy",
+                  "Waste and circular economy",
+                  "Green hydrogen (Wigan plant)"
+                ],
+                "note": "About 3,000 businesses, nearly £9bn revenue. Energy House Labs; Smart Meter Laboratory."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tv",
+      "name": "Tees Valley",
+      "body": "Tees Valley Combined Authority (TVCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": [
+        "Darlington",
+        "Hartlepool",
+        "Middlesbrough",
+        "Redcar and Cleveland",
+        "Stockton-on-Tees"
+      ],
+      "governance_sources": [
+        {
+          "label": "Democracy pages (WordPress PDFs)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/",
+          "notes": "Cabinet papers and decision records are PDFs. Not ModernGov. Not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "Best Value Inspection announced 15 October 2026, report to ministers by March 2027. Treat all Teesworks finance items as high-scrutiny.",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "5 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": null,
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "Tees Valley Local Growth Plan (page)",
+          "url": "https://teesvalley-ca.gov.uk/about/local-growth-plan/",
+          "dated": "Not dated",
+          "note": ""
+        },
+        {
+          "kind": "growth_plan",
+          "title": "Local Growth Plan: Cabinet report",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2024/12/13-Item-13-Local-Growth-Plan.pdf",
+          "dated": "December 2024",
+          "note": "Draft priorities, before submission to government."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Tees Valley Investment Plan (page)",
+          "url": "https://teesvalley-ca.gov.uk/about/tees-valley-investment-plan/",
+          "dated": "Not dated",
+          "note": "An investment plan, not a site prospectus."
+        },
+        {
+          "kind": "transport_plan",
+          "title": "Tees Valley Strategic Transport Plan",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2023/07/STP-Main-Report-Design-Jan20-4.pdf",
+          "dated": "January 2020",
+          "note": "Older: adopted in 2020."
+        }
+      ],
+      "documents_gaps": "No investment prospectus found. The transport plan dates from 2020.",
+      "tier": "watching",
+      "sectors": {
+        "basis": "Tees Valley Local Growth Plan 2026–2036 (page), the Cabinet report on its priorities (December 2024) and the combined authority's key sector pages. The full plan is published as an online flipbook that could not be read.",
+        "sources": [
+          {
+            "title": "Tees Valley Local Growth Plan",
+            "url": "https://teesvalley-ca.gov.uk/about/local-growth-plan/"
+          },
+          {
+            "title": "Tees Valley Cabinet: Local Growth Plan report, December 2024",
+            "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2024/12/13-Item-13-Local-Growth-Plan.pdf"
+          },
+          {
+            "title": "Tees Valley: key sectors",
+            "url": "https://teesvalley-ca.gov.uk/business/invest/key-sectors/"
+          }
+        ],
+        "tiers": [
+          {
+            "label": "Industrial and technology cluster",
+            "sectors": [
+              {
+                "name": "Chemical and process",
+                "specialisms": [
+                  "Petrochemicals (SABIC gas cracker)",
+                  "Industrial gases, including the UK's largest merchant hydrogen plant",
+                  "Fertilisers",
+                  "Bio-refining",
+                  "Polymers (PET, LDPE)",
+                  "Polyhalite processing"
+                ],
+                "note": "Largest chemical complex in the UK: Wilton, Billingham, Seal Sands."
+              },
+              {
+                "name": "Clean energy",
+                "specialisms": [
+                  "Carbon capture, utilisation and storage (UK's first CCUS industrial cluster)",
+                  "Hydrogen: blue and green production (H2Teesside, H2NorthEast); hydrogen transport hub",
+                  "Offshore wind manufacturing (Teesworks, South Bank quay)"
+                ],
+                "note": ""
+              },
+              {
+                "name": "Bio-manufacturing and life sciences",
+                "specialisms": [
+                  "Biologics manufacturing (FUJIFILM Diosynth; National Biologics Manufacturing Centre)",
+                  "Pharmaceuticals and antibodies"
+                ],
+                "note": "£289m GVA; 3,700 jobs. National Horizons Centre."
+              },
+              {
+                "name": "Advanced manufacturing (enabling)",
+                "specialisms": [
+                  "Automotive and aerospace",
+                  "Composites",
+                  "Food manufacturing (Quorn, KP Snacks, Tetley)",
+                  "Defence and construction"
+                ],
+                "note": ""
+              }
+            ]
+          },
+          {
+            "label": "Digital and creative cluster",
+            "sectors": [
+              {
+                "name": "Digital and creative",
+                "specialisms": [
+                  "Games and animation",
+                  "Software development",
+                  "E-commerce",
+                  "Digital design",
+                  "Cyber security",
+                  "Film, TV and media production, visual effects",
+                  "Music and performing arts",
+                  "Industrial AI and digitalisation"
+                ],
+                "note": "Nearly 1,200 businesses, 10,000 jobs. Boho Zone, Middlesbrough; Double Eleven; Investment Zone focus."
+              }
+            ]
+          }
+        ],
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "id": "lcr",
+      "name": "Liverpool City Region",
+      "body": "Liverpool City Region Combined Authority (LCRCA)",
+      "type": "Mayoral combined authority",
+      "nation": "England",
+      "boundary_rule": "Combined authority area",
+      "lads": [
+        "Halton",
+        "Knowsley",
+        "Liverpool",
+        "Sefton",
+        "St. Helens",
+        "Wirral"
+      ],
+      "governance_sources": [
+        {
+          "label": "Combined Authority website",
+          "url": "https://www.liverpoolcityregion-ca.gov.uk/",
+          "notes": "Site sits behind a bot check. Committee papers not yet tested by the agent."
+        }
+      ],
+      "watch_notes": "",
+      "boundary_source": {
+        "title": "ONS: Combined Authorities (December 2025) boundaries",
+        "url": "https://geoportal.statistics.gov.uk/"
+      },
+      "boundary_note": "6 councils. Matches the ONS combined authority boundary.",
+      "nwf_partnership": {
+        "wave": 2,
+        "agreed": "2026-09-07",
+        "source": {
+          "title": "National Wealth Fund: regional partnerships programme expanded, 7 September 2026",
+          "url": "https://www.nationalwealthfund.org.uk/news-and-publications/news/national-wealth-fund-expands-regional-partnerships-programme/"
+        }
+      },
+      "documents": [
+        {
+          "kind": "growth_plan",
+          "title": "Liverpool City Region Growth Plan 2025–2035",
+          "url": "https://api.liverpoolcityregion-ca.gov.uk/wp-content/uploads/LCR-Growth-Plan-Full-Version.pdf",
+          "dated": "File dated October 2025",
+          "note": "125 pages. The site sits behind a bot check."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Liverpool City Region Growth Plan: annex of transformational projects",
+          "url": "https://api.liverpoolcityregion-ca.gov.uk/wp-content/uploads/LCR-Growth-Plan-Annex-1.pdf",
+          "dated": "October 2025",
+          "note": "Not opened. The Growth Plan cites an £11bn investment pipeline."
+        }
+      ],
+      "documents_gaps": "The Local Transport Plan is not yet published: the Growth Plan commits to publishing it.",
+      "tier": "watching",
+      "sectors": {
+        "basis": "Liverpool City Region Growth Plan 2025–2035: priority growth sectors, \"smart specialisms\" and supporting sectors.",
+        "sources": [
+          {
+            "title": "Liverpool City Region Growth Plan 2025–2035",
+            "url": "https://api.liverpoolcityregion-ca.gov.uk/wp-content/uploads/LCR-Growth-Plan-Full-Version.pdf"
+          }
+        ],
+        "checked": "2026-11-29",
+        "tiers": [
+          {
+            "label": "Smart specialisms (cut across all sectors)",
+            "sectors": [
+              {
+                "name": "Infection prevention and control",
+                "specialisms": [
+                  "Infectious disease and pandemic preparedness (Pandemic Institute)",
+                  "Vaccine discovery, development and manufacture",
+                  "Biofilms (National Biofilms Centre)",
+                  "Microbiome"
+                ],
+                "note": "Liverpool School of Tropical Medicine; iiCON."
+              },
+              {
+                "name": "Materials chemistry",
+                "specialisms": [
+                  "AI and automation in materials science (Materials Innovation Factory; AIM-HI)",
+                  "Sustainable chemicals",
+                  "Glass manufacturing (Glass Futures)"
+                ],
+                "note": "Unilever global R&D at Port Sunlight."
+              },
+              {
+                "name": "AI solutions and emerging technologies",
+                "specialisms": [
+                  "AI and high-performance computing (Hartree Centre, Sci-Tech Daresbury)"
+                ],
+                "note": "IBM research lab at Daresbury."
+              }
+            ]
+          },
+          {
+            "label": "Priority growth sectors",
+            "sectors": [
+              {
+                "name": "Health and life sciences",
+                "specialisms": [
+                  "Biopharma and biomanufacturing",
+                  "Health tech",
+                  "Diagnostics and clinical trials",
+                  "Paediatrics (Alder Hey)",
+                  "Mental health (Maghull Health Park)"
+                ],
+                "note": "7,000 life sciences jobs. One of three UK Life Sciences Investment Zones. Health Innovation Liverpool: £550m."
+              },
+              {
+                "name": "Advanced manufacturing",
+                "specialisms": [
+                  "Automotive (15% of UK car production)",
+                  "Advanced materials",
+                  "Biomanufacturing",
+                  "Shipbuilding and maritime (Cammell Laird)",
+                  "Digital manufacturing",
+                  "Nuclear modular manufacturing (AMRC)"
+                ],
+                "note": "£3bn; 22,000 jobs. Virtual Engineering Centre; Manufacturing Technology Centre; CPI."
+              },
+              {
+                "name": "Digital and technologies",
+                "specialisms": [
+                  "Applied AI",
+                  "Fintech, WealthTech and LawTech"
+                ],
+                "note": "Fintech worth £219m in the city region."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [
+                  "Music",
+                  "Film and TV production",
+                  "Games (PlayStation)",
+                  "Immersive technology"
+                ],
+                "note": "£1.2bn; eighth-largest creative sector among UK city regions."
+              }
+            ]
+          },
+          {
+            "label": "Supporting and emerging sectors",
+            "sectors": [
+              {
+                "name": "Clean energy",
+                "specialisms": [
+                  "Tidal range power (Mersey Tidal)",
+                  "Carbon capture (HyNet)",
+                  "Hydrogen",
+                  "Offshore wind",
+                  "Waste to energy"
+                ],
+                "note": ""
+              },
+              {
+                "name": "Maritime",
+                "specialisms": [
+                  "Port of Liverpool and Freeport",
+                  "Maritime decarbonisation",
+                  "Defence shipbuilding for the Royal Navy"
+                ],
+                "note": ""
+              },
+              {
+                "name": "Visitor economy, and professional and business services",
+                "specialisms": [],
+                "note": ""
+              }
+            ]
+          }
+        ]
       }
     }
   ]

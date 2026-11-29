@@ -50,12 +50,12 @@ async function open(width, height, hash = '') {
 function assertGoodView(view, problems, label) {
   const [lng, lat] = view.centre;
   assert.ok(lng > UK.west && lng < UK.east && lat > UK.south && lat < UK.north, `${label}: map centre ${lng}, ${lat} is outside the UK`);
-  assert.ok(view.allRegionsVisible, `${label}: not all ten regions are in view`);
+  assert.ok(view.allRegionsVisible, `${label}: not all priority and watching regions are in view`);
   assert.deepEqual(problems, [], `${label}: console problems`);
 }
 
 for (const [width, height] of SIZES) {
-  test(`all ten regions are visible on first load at ${width}×${height}`, async () => {
+  test(`all priority and watching regions are visible on first load at ${width}×${height}`, async () => {
     const { page, problems } = await open(width, height);
     assertGoodView(await page.evaluate(() => window.mapView()), problems, `${width}×${height}`);
     await page.close();
@@ -107,22 +107,22 @@ test('a filtered view survives a reload, and the CSV matches the list', async ()
   await page.close();
 });
 
-test('Catapult sites: 28 inside the regions, 4 just outside, all sourced to catapult.org.uk', async () => {
+test('Catapult sites: 34 inside the regions, 4 just outside, all sourced to catapult.org.uk', async () => {
   const sites = assets.filter((a) => a.kind === 'catapult');
-  assert.equal(sites.filter((a) => !a.nearby).length, 28);
+  assert.equal(sites.filter((a) => !a.nearby).length, 34);
   assert.equal(sites.filter((a) => a.nearby).length, 4);
   assert.ok(sites.every((a) => a.sources.some((s) => s.url.includes('catapult.org.uk')) && a.catapult && a.address));
   const { page } = await open(1366, 768, '#region=wm');
   assert.match(await page.textContent('#panel-body'), /Catapult sites \(4 in the region, 1 just outside\)/);
   await page.goto(url + '#view=list&cat=Connected%20Places');
   await page.waitForSelector('[data-asset="wm-asset-catapult-connected-places-catapult-birmingham"]');
-  assert.equal(await page.$$eval('#panel-body .row', (els) => els.length), 1);
+  assert.equal(await page.$$eval('#panel-body .row', (els) => els.length), 2); // Birmingham and Milton Keynes
   await page.close();
 });
 
-test('National Wealth Fund: six partner regions and four supported schemes', async () => {
+test('National Wealth Fund: eight partner regions and four supported schemes', async () => {
   const { page } = await open(1366, 768);
-  assert.equal(await page.$$eval('.row-region .chip-nwf', (els) => els.length), 6);
+  assert.equal(await page.$$eval('.row-region .chip-nwf', (els) => els.length), 8);
   await page.goto(url + '#view=list&nwf=1');
   await page.waitForSelector('#panel-body [data-scheme]');
   assert.deepEqual(
@@ -168,6 +168,21 @@ test('every region has sector strengths, and search finds a specialism', async (
   assert.match(await page.textContent('#panel-body .sectors'), /Photonics/);
   await page.goto(url + '#view=list&q=photonics');
   await page.waitForSelector('#panel-body [data-region="gcr"]');
+  await page.close();
+});
+
+test('eight priority regions and five watching, listed separately', async () => {
+  const { page } = await open(1366, 768);
+  const headings = await page.$$eval('#panel-body h2', (els) => els.map((e) => e.textContent));
+  assert.ok(headings.includes('Priority regions (8)'), headings.join(' | '));
+  assert.ok(headings.includes('Regions we’re watching (5)'), headings.join(' | '));
+  await page.click('[data-region="mk"]');
+  await page.waitForFunction(() => document.querySelector('#panel-body h2').textContent === 'Milton Keynes');
+  assert.match(await page.textContent('#panel-body .chips'), /Priority region/);
+  await page.goto(url + '#region=gm');
+  await page.waitForFunction(() => document.querySelector('#panel-body h2')?.textContent === 'Greater Manchester');
+  assert.match(await page.textContent('#panel-body .chips'), /Watching/);
+  assert.match(await page.textContent('#panel-body .sectors'), /Graphene/);
   await page.close();
 });
 

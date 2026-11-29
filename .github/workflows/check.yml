@@ -1,0 +1,26 @@
+name: Check data and updates
+
+# Runs on every pull request, including the council papers watcher's
+# watcher/YYYY-MM-DD branches, so a bad update file is caught before review.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+      - run: npm run check-updates
+      - name: Show what the updates would change
+        run: npm run apply-updates -- --dry-run
+      - run: node --test tests/updates.test.mjs

@@ -48,6 +48,14 @@ Each region in `data/regions.json` has a `tier`. Change it from `priority` to `w
 
 To add a region that is not yet in `data/regions.json`, add it there with its councils and run `npm run boundaries`.
 
+## Proposed updates (council papers watcher)
+
+The council papers watcher (`vasantchariai-dev/councilwatch`) and any other agent propose changes as files in `updates/`, on a `watcher/YYYY-MM-DD` branch. They never edit the data directly. The format and rules are in [`AGENT.md`](AGENT.md).
+
+- `npm run check-updates` checks the pending files. It runs on every pull request.
+- `npm run apply-updates -- --dry-run` shows what they would change.
+- `npm run apply-updates` reviews them one change at a time and writes the accepted ones to `data/schemes.json`, with a history entry, the source and today's `last_checked`. Accepted changes appear in the "What's moved" view.
+
 ## Scripts
 
 | Command | What it does |

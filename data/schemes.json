@@ -596,6 +596,10 @@
         {
           "title": "West Midlands Growth Plan (WMCA, July 2025)",
           "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        },
+        {
+          "title": "GOV.UK tax site map",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a4fd62ff489bab87b245/Birmingham_Knowledge_Quarter_Tax_Site__1_.pdf"
         }
       ],
       "confidence": "medium",
@@ -609,6 +613,11 @@
           "date": "2026-11-30",
           "change": "Checked against the West Midlands Growth Plan.",
           "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        },
+        {
+          "date": "2024-04-08",
+          "change": "Investment Zone tax site, designated with effect from 8 April 2024.",
+          "source": "https://assets.publishing.service.gov.uk/media/65e9a4fd62ff489bab87b245/Birmingham_Knowledge_Quarter_Tax_Site__1_.pdf"
         }
       ],
       "last_checked": "2026-11-30",
@@ -657,6 +666,10 @@
         {
           "title": "West Midlands Growth Plan (WMCA, July 2025)",
           "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        },
+        {
+          "title": "GOV.UK tax site map",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a51b5b65240011f21b78/WM_CW_Gigapark_Tax_Site_Feb24.pdf"
         }
       ],
       "confidence": "medium",
@@ -675,6 +688,11 @@
           "date": "2026-11-30",
           "change": "Checked against the West Midlands Growth Plan.",
           "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        },
+        {
+          "date": "2024-04-08",
+          "change": "Investment Zone tax site, designated with effect from 8 April 2024.",
+          "source": "https://assets.publishing.service.gov.uk/media/65e9a51b5b65240011f21b78/WM_CW_Gigapark_Tax_Site_Feb24.pdf"
         }
       ],
       "last_checked": "2026-11-30",
@@ -1129,11 +1147,21 @@
         {
           "title": "EMCCA Spatial Vision",
           "url": "https://www.eastmidlands-cca.gov.uk/content/uploads/2025/06/EMCCA-Spatial-Vision-FINAL.pdf"
+        },
+        {
+          "title": "GOV.UK: Maps of East Midlands Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2025-02-26",
+          "change": "Tax sites at Infinity Park, Hartington and Explore Park designated with effect from 26 February 2025.",
+          "source": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "em-freeport",
@@ -1201,6 +1229,10 @@
         {
           "title": "TheBusinessDesk: Freeport in talks with potential investors",
           "url": "https://www.thebusinessdesk.com/eastmidlands/news/2087355-freeport-in-talks-with-potential-investors-to-create-tens-of-thousands-of-jobs"
+        },
+        {
+          "title": "GOV.UK tax site map: Ratcliffe on Soar",
+          "url": "https://assets.publishing.service.gov.uk/media/62160c56d3bf7f4f082f2fcf/Ratcliffe_on_Soar_Tax_Site.pdf"
         }
       ],
       "confidence": "medium",
@@ -1217,9 +1249,15 @@
           "date": "2026-11-15",
           "change": "Place name changed from \"Rushcliffe, Nottinghamshire\" to \"Ratcliffe-on-Soar Power Station, Nottinghamshire\" so it can be geocoded. Coordinates not changed.",
           "source": "https://www.thebusinessdesk.com/eastmidlands/news/2087355-freeport-in-talks-with-potential-investors-to-create-tens-of-thousands-of-jobs"
+        },
+        {
+          "date": "2022-03-22",
+          "change": "Freeport tax site, designated with effect from 22 March 2022.",
+          "source": "https://assets.publishing.service.gov.uk/media/62160c56d3bf7f4f082f2fcf/Ratcliffe_on_Soar_Tax_Site.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30",
+      "parent": "em-freeport"
     },
     {
       "id": "em-step-fusion",
@@ -2246,11 +2284,22 @@
         {
           "title": "Yorkshire Post: £350m Teesworks loan facility",
           "url": "https://www.yorkshirepost.co.uk/news/politics/teesworks-loan-facility-of-ps350m-historic-informal-arrangements-8836530"
+        },
+        {
+          "title": "GOV.UK: Maps of Teesside Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2021-11-19",
+          "change": "Teesworks East and Teesworks West are Freeport tax sites, designated with effect from 19 November 2021.",
+          "source": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30",
+      "parent": "tv-freeport"
     },
     {
       "id": "tv-best-value-inspection",
@@ -2344,6 +2393,10 @@
         {
           "title": "TVCA: Teesside Freeport",
           "url": "https://teesvalley-ca.gov.uk/about/leadership/mayor/the-mayors-priorities/teesside-freeport/"
+        },
+        {
+          "title": "GOV.UK: Maps of Teesside Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
         }
       ],
       "confidence": "medium",
@@ -2352,9 +2405,14 @@
           "date": "2026-11-15",
           "change": "Place name changed from \"South Bank / Teesworks\" to \"South Bank, Middlesbrough\" so it can be geocoded. Coordinates not changed.",
           "source": "https://teesvalley-ca.gov.uk/about/leadership/mayor/the-mayors-priorities/teesside-freeport/"
+        },
+        {
+          "date": "2021-11-19",
+          "change": "Tax sites: Teesworks East, Teesworks West, Wilton International.",
+          "source": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "tv-investment-zone",
@@ -2891,6 +2949,10 @@
         {
           "title": "Renfrewshire Council: tax incentives available at AMIDS and Glasgow Airport (2026)",
           "url": "https://www.renfrewshire.gov.uk/news/2026/tax-incentives-now-available-new-businesses-locating-amids-and-glasgow-airport"
+        },
+        {
+          "title": "GOV.UK: Maps of Glasgow City Region Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-glasgow-city-region-investment-zone-tax-sites"
         }
       ],
       "confidence": "medium",
@@ -2899,6 +2961,11 @@
           "date": "2026-02-26",
           "change": "Tax sites designated from 26 February 2026.",
           "source": "https://www.renfrewshire.gov.uk/news/2026/tax-incentives-now-available-new-businesses-locating-amids-and-glasgow-airport"
+        },
+        {
+          "date": "2026-02-26",
+          "change": "GOV.UK tax site map published.",
+          "source": "https://www.gov.uk/government/publications/maps-of-glasgow-city-region-investment-zone-tax-sites"
         }
       ],
       "last_checked": "2026-11-30"
@@ -8643,13 +8710,21 @@
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "delivering",
       "loc_precision": "area",
       "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
           "url": "https://investnortheastengland.co.uk/investment-opportunities/port-of-blyth"
+        },
+        {
+          "title": "GOV.UK tax site map",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a4a63649a20011ed641a/Blyth_tax_site_-_high_res.pdf"
+        },
+        {
+          "title": "GOV.UK: Maps of North East Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-north-east-investment-zone-tax-sites"
         }
       ],
       "id": "ne-port-of-blyth",
@@ -8663,13 +8738,18 @@
       "lat": 55.1334,
       "lng": -1.5147,
       "place": "Port of Blyth",
-      "parent": "ne-green-energy-corridor",
+      "parent": "ne-investment-zone",
       "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/port-of-blyth"
+        },
+        {
+          "date": "2024-04-08",
+          "change": "Investment Zone tax site, designated with effect from 8 April 2024.",
+          "source": "https://assets.publishing.service.gov.uk/media/65e9a4a63649a20011ed641a/Blyth_tax_site_-_high_res.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -8942,13 +9022,21 @@
       "confidence": "medium",
       "region": "ne",
       "status_date": "2026-11-19",
-      "stage": "pipeline",
+      "stage": "delivering",
       "loc_precision": "area",
       "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
       "sources": [
         {
           "title": "Invest North East England: investment profile",
           "url": "https://investnortheastengland.co.uk/investment-opportunities/iamss"
+        },
+        {
+          "title": "GOV.UK tax site map",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a4ac3649a2001aed642a/Sunderland_tax_site_1250_scale.pdf"
+        },
+        {
+          "title": "GOV.UK: Maps of North East Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-north-east-investment-zone-tax-sites"
         }
       ],
       "id": "ne-iamss",
@@ -8961,15 +9049,21 @@
       "lat": 54.9256,
       "lng": -1.4778,
       "place": "International Advanced Manufacturing Park, Sunderland",
-      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. The acronym is read as International Advanced Manufacturing Strategic Site; check the profile. Marker is approximate.",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
       "history": [
         {
           "date": "2026-11-30",
           "change": "Record added from Invest North East England: investment profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/iamss"
+        },
+        {
+          "date": "2024-04-08",
+          "change": "Investment Zone tax site, designated with effect from 8 April 2024.",
+          "source": "https://assets.publishing.service.gov.uk/media/65e9a4ac3649a2001aed642a/Sunderland_tax_site_1250_scale.pdf"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-11-30",
+      "parent": "ne-investment-zone"
     },
     {
       "aliases": [
@@ -9114,7 +9208,7 @@
       ],
       "stage": "delivering",
       "status": "Uses the Industrial Strategy Zone to cover core sectors. Plans to align Freeport, Investment Zone and Enterprise Zone tax incentive sunset dates and reshape tax site boundaries.",
-      "unknowns": "New boundaries and dates. Freeport and Investment Zone sites are not yet on the map.",
+      "unknowns": "New boundaries and dates.",
       "history": [
         {
           "date": "2026-11-30",
@@ -9258,6 +9352,10 @@
         {
           "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
           "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        },
+        {
+          "title": "GOV.UK tax site map: Daresbury",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a3eb3649a20011ed6417/Daresbury_Tax_Site_v2.pdf"
         }
       ],
       "id": "lcr-daresbury-cryogenics",
@@ -9275,6 +9373,574 @@
           "date": "2026-11-30",
           "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
           "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        },
+        {
+          "date": "2024-04-08",
+          "change": "Sci-Tech Daresbury is an Investment Zone tax site, designated with effect from 8 April 2024.",
+          "source": "https://assets.publishing.service.gov.uk/media/65e9a3eb3649a20011ed6417/Daresbury_Tax_Site_v2.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30",
+      "parent": "lcr-investment-zone"
+    },
+    {
+      "aliases": [
+        "LCR Freeport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "region",
+      "id": "lcr-freeport",
+      "region": "lcr",
+      "name": "Liverpool City Region Freeport",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        }
+      ],
+      "status": "Tax sites at 3MG (Halton), Parkside (St Helens) and Wirral Waters designated with effect from 22 March 2022.",
+      "status_date": "2022-03-22",
+      "unknowns": "Customs site details and investment to date. The Investment Strategy (2026) plans to align its tax incentive sunset date with the Investment Zone.",
+      "lat": 53.41,
+      "lng": -2.85,
+      "place": "Liverpool City Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Life Sciences Innovation Zone",
+        "LCR Investment Zone"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "region",
+      "id": "lcr-investment-zone",
+      "region": "lcr",
+      "name": "Liverpool City Region Investment Zone (Life Sciences Innovation Zone)",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        }
+      ],
+      "status": "Health and life sciences Investment Zone. Tax sites at Sci-Tech Daresbury, Maghull Health Park and St Helens designated with effect from 8 April 2024.",
+      "status_date": "2024-04-08",
+      "unknowns": "Funding envelope and spend to date. Plans to create 8,000 jobs were announced at launch.",
+      "lat": 53.41,
+      "lng": -2.85,
+      "place": "Liverpool City Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "3MG",
+        "Mersey Multimodal Gateway"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "lcr-3mg",
+      "region": "lcr",
+      "name": "3MG, Widnes",
+      "parent": "lcr-freeport",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: 3MG, Widnes",
+          "url": "https://assets.publishing.service.gov.uk/media/62135c948fa8f5490e284d31/3MG_Tax_Site.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2022-03-22",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 53.355,
+      "lng": -2.765,
+      "place": "3MG, Ditton, Widnes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Parkside"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "lcr-parkside",
+      "region": "lcr",
+      "name": "Parkside, Newton-le-Willows",
+      "parent": "lcr-freeport",
+      "themes": [
+        "growth"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Parkside, Newton-le-Willows",
+          "url": "https://assets.publishing.service.gov.uk/media/62135eb58fa8f549071fc713/Parkside_Tax_Site.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2022-03-22",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 53.448,
+      "lng": -2.6041,
+      "place": "Parkside, Newton-le-Willows",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "lcr-wirral-waters",
+      "region": "lcr",
+      "name": "Wirral Waters",
+      "parent": "lcr-freeport",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Wirral Waters",
+          "url": "https://assets.publishing.service.gov.uk/media/62135f29e90e0710c30a464a/Wirral_Waters_Tax_Site.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2022-03-22",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 53.4054,
+      "lng": -3.0306,
+      "place": "Wirral Waters, Birkenhead",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Maghull Health Discovery Park"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "lcr-maghull",
+      "region": "lcr",
+      "name": "Maghull Health Park",
+      "parent": "lcr-investment-zone",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Maghull Health Park",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a3f95b65240011f21b73/Maghull_Tax_Site_v2.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 8 April 2024. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2024-04-08",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 53.518,
+      "lng": -2.923,
+      "place": "Maghull, Sefton",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Glass Futures"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "lcr-st-helens-campus",
+      "region": "lcr",
+      "name": "St Helens Manufacturing and Innovation Campus",
+      "parent": "lcr-investment-zone",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Liverpool City Region Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: St Helens Manufacturing and Innovation Campus",
+          "url": "https://assets.publishing.service.gov.uk/media/65e9a4095b6524001af21b5a/St_Helens_Tax_Site_v3__1_.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 8 April 2024. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2024-04-08",
+      "unknowns": "Focus is glass innovation and decarbonisation (Glass Futures). The legal boundary is in the GOV.UK map; the marker is approximate.",
+      "lat": 53.4365,
+      "lng": -2.721,
+      "place": "Glass Futures, St Helens",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-liverpool-city-region-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "EMAGIC",
+        "East Midlands Airport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "em-emagic",
+      "region": "em",
+      "name": "East Midlands Gateway and Industrial Cluster (EMAGIC)",
+      "parent": "em-freeport",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of East Midlands Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-east-midlands-freeport-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: East Midlands Gateway and Industrial Cluster (EMAGIC)",
+          "url": "https://assets.publishing.service.gov.uk/media/621363bdd3bf7f4f0d9e7fd9/East_Midlands_Gateway_and_Industrial_Cluster__EMAGIC__Tax_Site.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2022-03-22",
+      "unknowns": "In North West Leicestershire, outside the EMCCA boundary, but part of the region's Freeport. The marker is approximate.",
+      "lat": 52.8335,
+      "lng": -1.3005,
+      "place": "East Midlands Gateway, Kegworth",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-east-midlands-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "EMIP"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "em-emip",
+      "region": "em",
+      "name": "East Midlands Intermodal Park (EMIP)",
+      "parent": "em-freeport",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of East Midlands Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-east-midlands-freeport-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: East Midlands Intermodal Park (EMIP)",
+          "url": "https://assets.publishing.service.gov.uk/media/621363e3d3bf7f4f0655014c/East_Midlands_Intermodal_Park__EMIP__Tax_Site.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 22 March 2022. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2022-03-22",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 52.879,
+      "lng": -1.577,
+      "place": "Etwall, South Derbyshire",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-east-midlands-freeport-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Infinity Park Derby",
+        "IPD"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "em-infinity-park",
+      "region": "em",
+      "name": "Infinity Park, Derby",
+      "parent": "em-investment-zone",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of East Midlands Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Infinity Park, Derby",
+          "url": "https://assets.publishing.service.gov.uk/media/678902a2976cb51ae157350a/IPD_Tax_Site_051224.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 26 February 2025. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2025-02-26",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 52.876,
+      "lng": -1.4664,
+      "place": "Infinity Park, Derby",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "em-hartington",
+      "region": "em",
+      "name": "Hartington, Staveley",
+      "parent": "em-investment-zone",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of East Midlands Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Hartington, Staveley",
+          "url": "https://assets.publishing.service.gov.uk/media/678902bd93d4eae3088bd2d8/Hartington_Tax_Site_021024.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 26 February 2025. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2025-02-26",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 53.2731,
+      "lng": -1.3491,
+      "place": "Hartington, Staveley, Chesterfield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Centre of Excellence for Modern Construction",
+        "CEMC",
+        "Laing O'Rourke"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Tax site area 40.46ha (GOV.UK map). Laing O'Rourke has invested £250m in its modern construction facility on the park.",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "em-explore-park",
+      "region": "em",
+      "name": "Explore Park, Worksop",
+      "parent": "em-investment-zone",
+      "themes": [
+        "innovation",
+        "growth",
+        "skills"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of East Midlands Investment Zone tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Explore Park, Worksop",
+          "url": "https://assets.publishing.service.gov.uk/media/688c5b6764845fffe80890d4/explore_park_tax_site_map.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 26 February 2025. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2025-02-26",
+      "unknowns": "Site size differs between sources (40ha tax site; 98ha park). The marker is approximate.",
+      "lat": 53.3,
+      "lng": -1.16,
+      "place": "Explore Park, Worksop",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-east-midlands-investment-zone-tax-sites"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "designation",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "id": "tv-wilton",
+      "region": "tv",
+      "name": "Wilton International",
+      "parent": "tv-freeport",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "sources": [
+        {
+          "title": "GOV.UK: Maps of Teesside Freeport tax sites",
+          "url": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
+        },
+        {
+          "title": "GOV.UK tax site map: Wilton International",
+          "url": "https://assets.publishing.service.gov.uk/media/61791d0e8fa8f5297d57df05/Wilton_International_Tax_Site.pdf"
+        }
+      ],
+      "status": "Designated tax site, with effect from 19 November 2021. Businesses on the site can claim the tax reliefs.",
+      "status_date": "2021-11-19",
+      "unknowns": "The legal boundary is in the GOV.UK map; the marker is approximate. Occupiers and investment to date not known.",
+      "lat": 54.5895,
+      "lng": -1.1123,
+      "place": "Wilton International, Redcar",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the GOV.UK tax site maps.",
+          "source": "https://www.gov.uk/government/publications/maps-of-teesside-freeport-tax-sites"
         }
       ],
       "last_checked": "2026-11-30"

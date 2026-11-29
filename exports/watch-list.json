@@ -1047,6 +1047,58 @@
           "type": "transport",
           "stage": "proposed",
           "mapped": false
+        },
+        {
+          "id": "em-emagic",
+          "name": "East Midlands Gateway and Industrial Cluster (EMAGIC)",
+          "aliases": [
+            "EMAGIC",
+            "East Midlands Airport"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-emip",
+          "name": "East Midlands Intermodal Park (EMIP)",
+          "aliases": [
+            "EMIP"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-infinity-park",
+          "name": "Infinity Park, Derby",
+          "aliases": [
+            "Infinity Park Derby",
+            "IPD"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-hartington",
+          "name": "Hartington, Staveley",
+          "aliases": [],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-explore-park",
+          "name": "Explore Park, Worksop",
+          "aliases": [
+            "Centre of Excellence for Modern Construction",
+            "CEMC",
+            "Laing O'Rourke"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },
@@ -1480,7 +1532,7 @@
           "name": "Port of Blyth",
           "aliases": [],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "delivering",
           "mapped": true
         },
         {
@@ -1551,7 +1603,7 @@
             "IAMP"
           ],
           "type": "capital_project",
-          "stage": "pipeline",
+          "stage": "delivering",
           "mapped": true
         },
         {
@@ -2266,6 +2318,14 @@
           "type": "transport",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "tv-wilton",
+          "name": "Wilton International",
+          "aliases": [],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },
@@ -2360,6 +2420,76 @@
           ],
           "type": "capital_project",
           "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-freeport",
+          "name": "Liverpool City Region Freeport",
+          "aliases": [
+            "LCR Freeport"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-investment-zone",
+          "name": "Liverpool City Region Investment Zone (Life Sciences Innovation Zone)",
+          "aliases": [
+            "Life Sciences Innovation Zone",
+            "LCR Investment Zone"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-3mg",
+          "name": "3MG, Widnes",
+          "aliases": [
+            "3MG",
+            "Mersey Multimodal Gateway"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-parkside",
+          "name": "Parkside, Newton-le-Willows",
+          "aliases": [
+            "Parkside"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-wirral-waters",
+          "name": "Wirral Waters",
+          "aliases": [],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-maghull",
+          "name": "Maghull Health Park",
+          "aliases": [
+            "Maghull Health Discovery Park"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-st-helens-campus",
+          "name": "St Helens Manufacturing and Innovation Campus",
+          "aliases": [
+            "Glass Futures"
+          ],
+          "type": "designation",
+          "stage": "delivering",
           "mapped": true
         }
       ]

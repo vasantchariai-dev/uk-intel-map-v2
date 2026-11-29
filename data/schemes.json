@@ -2529,6 +2529,10 @@
         {
           "title": "North East CA: new MDZ aims to be boldest in the country",
           "url": "https://www.northeast-ca.gov.uk/news/housing-and-land/new-mayoral-development-zone-aims-to-be-boldest-and-most-ambitious-in-the-country"
+        },
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/forth-yards"
         }
       ],
       "confidence": "medium",
@@ -2537,15 +2541,22 @@
           "date": "2026-11-15",
           "change": "Place name changed from \"Forth Yards, Newcastle\" to \"Forth Banks, Newcastle upon Tyne\" so it can be geocoded. Coordinates not changed.",
           "source": "https://www.northeast-ca.gov.uk/news/housing-and-land/new-mayoral-development-zone-aims-to-be-boldest-and-most-ambitious-in-the-country"
+        },
+        {
+          "date": "2026-11-19",
+          "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/forth-yards"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "ne-gateshead-quays",
       "region": "ne",
       "name": "Gateshead Quays arena",
-      "aliases": [],
+      "aliases": [
+        "Baltic Quarter"
+      ],
       "type": "capital_project",
       "themes": [
         "culture",
@@ -2566,11 +2577,21 @@
         {
           "title": "North East CA: new arena a step closer",
           "url": "https://www.northeast-ca.gov.uk/news/culture-creative-tourism-and-sport/new-arena-a-step-closer-to-bringing-the-biggest-bands-to-the-north-east"
+        },
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/gateshead-quays-and-baltic-quarter"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-11-19",
+          "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/gateshead-quays-and-baltic-quarter"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "ne-crown-works",
@@ -2604,6 +2625,10 @@
         {
           "title": "CMA: subsidy referral to Sunderland City Council",
           "url": "https://gov.uk/cma-cases/referral-of-the-proposed-subsidy-to-sunderland-city-council-by-the-north-east-mayoral-strategic-authority"
+        },
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/crown-works-studios"
         }
       ],
       "confidence": "medium",
@@ -2612,9 +2637,14 @@
           "date": "2026-11-15",
           "change": "Place name changed from \"Pallion riverside, Sunderland\" to \"Pallion, Sunderland\" so it can be geocoded. Coordinates not changed.",
           "source": "https://uk.news.yahoo.com/crown-works-studios-moves-ahead-145528529.html"
+        },
+        {
+          "date": "2026-11-19",
+          "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/crown-works-studios"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "ne-investment-zone",
@@ -2677,11 +2707,21 @@
         {
           "title": "North East CA: delegated decision, NETPark Phase 3a",
           "url": "https://www.northeast-ca.gov.uk/downloads/3429/250210-delegated-decision-report-ne-investment-zones-netpark-phase-3a.pdf"
+        },
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/netpark"
         }
       ],
       "confidence": "high",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-11-19",
+          "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/netpark"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "ne-leamside",
@@ -2710,6 +2750,10 @@
         {
           "title": "North East CA: delegated decision, Leamside Investment Corridor",
           "url": "https://www.northeast-ca.gov.uk/downloads/3904/250710-delegated-decision-report-leamside-investment-corridor.pdf"
+        },
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/leamside-investment-corridor"
         }
       ],
       "confidence": "high",
@@ -2718,9 +2762,14 @@
           "date": "2026-11-15",
           "change": "Place name changed from \"Leamside corridor\" to \"Leamside, County Durham\" so it can be geocoded. Coordinates not changed.",
           "source": "https://www.northeast-ca.gov.uk/downloads/3904/250710-delegated-decision-report-leamside-investment-corridor.pdf"
+        },
+        {
+          "date": "2026-11-19",
+          "change": "Listed as an Invest North East England investment profile (November 2026).",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/leamside-investment-corridor"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "gcr-empowerment",
@@ -2986,7 +3035,10 @@
       "region": "bel",
       "name": "Belfast Place Based Growth Fund (proposed)",
       "aliases": [
-        "BPBGF"
+        "BPBGF",
+        "City Regeneration Fund",
+        "CRF",
+        "Belfast Place Based Growth Proposition"
       ],
       "type": "fund",
       "themes": [
@@ -2994,7 +3046,7 @@
         "housing"
       ],
       "value_gbp_m": 250,
-      "value_note": "£250m proposed fund; five-case business case prepared.",
+      "value_note": "£250m proposed fund; five-case business case prepared. Described in February 2026 as a £250m City Regeneration Fund, framed as a Barnett bypass.",
       "funding": "Sought from UK Government and NI Executive",
       "stage": "proposed",
       "status": "Council lobbying for housing-led regeneration, remediation, enabling infrastructure and viability gap funding; aligned with a forthcoming innovation proposition.",
@@ -3008,6 +3060,10 @@
         {
           "title": "Belfast City Growth and Regeneration Committee, 11 November 2026",
           "url": "https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=165&MId=12381&Ver=4"
+        },
+        {
+          "title": "Belfast City Council City Growth and Regeneration Committee, 11 February 2026: Place Based Growth Proposition",
+          "url": "https://minutes.belfastcity.gov.uk/mgCommitteeDetails.aspx?ID=165"
         }
       ],
       "confidence": "high",
@@ -3016,9 +3072,14 @@
           "date": "2026-11-15",
           "change": "Moved off the map: this is city-wide, not a site. Now listed under region-wide.",
           "source": "https://minutes.belfastcity.gov.uk/ieListDocuments.aspx?CId=165&MId=12381&Ver=4"
+        },
+        {
+          "date": "2026-02-11",
+          "change": "Five-case business case submitted to UK Government in November 2025; engagement with the Secretary of State and Belfast MPs continuing (February 2026).",
+          "source": "https://minutes.belfastcity.gov.uk/mgCommitteeDetails.aspx?ID=165"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "bel-brcd",
@@ -5291,6 +5352,10 @@
         {
           "title": "The Great North Investment Prospectus (May 2026)",
           "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
         }
       ],
       "history": [
@@ -5298,6 +5363,11 @@
           "date": "2026-11-30",
           "change": "Record added.",
           "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "date": "2026-05-19",
+          "change": "Liverpool Central station designated an early accelerator project for the government's reformed Green Book; blended finance package being sought.",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
         }
       ],
       "last_checked": "2026-11-30"
@@ -7499,6 +7569,1712 @@
           "date": "2026-11-30",
           "change": "Record added from Belfast City Council City Growth and Regeneration Committee, June 2026: Belfast City and Region Place Partnership.",
           "source": "https://minutes.belfastcity.gov.uk/mgCommitteeDetails.aspx?ID=165"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "New Towns",
+        "MK New Towns partnership",
+        "Milton Keynes New Town Partnership"
+      ],
+      "value_gbp_m": null,
+      "value_note": "At least 40,000 new homes. City Plan 2050 ambition: around 60,000 homes and 75,000 jobs by 2050.",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-03-01",
+      "stage": "proposed",
+      "loc_precision": "region",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-new-town",
+      "name": "Milton Keynes New Town programme",
+      "type": "designation",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Shortlisted in March 2026 as one of seven locations being considered as future New Towns. Partnership of the City Council with Berkeley, the Society of Merchant Venturers, Gallagher, Hallam Land, MKDP, Taylor Wimpey and Urban&Civic. Key areas: Central Milton Keynes, East of Milton Keynes and North of Milton Keynes.",
+      "unknowns": "Whether Milton Keynes is confirmed as a New Town, and on what timetable.",
+      "lat": 52.041,
+      "lng": -0.759,
+      "place": "Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-east",
+      "name": "East of Milton Keynes",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Major growth zone in the New Town proposal, planned with homes, jobs, schools and healthcare.",
+      "unknowns": "Homes, value and timetable not given. Marker is approximate (east of the M1).",
+      "lat": 52.07,
+      "lng": -0.7,
+      "place": "East of the M1, Milton Keynes",
+      "parent": "mk-new-town",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-north",
+      "name": "North of Milton Keynes",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Developer-led proposal in the New Town programme: residential growth with employment and workspace, connected to the M1.",
+      "unknowns": "Homes, value and timetable not given. Marker is approximate.",
+      "lat": 52.095,
+      "lng": -0.75,
+      "place": "North of Milton Keynes",
+      "parent": "mk-new-town",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "MK Gateway",
+        "Saxon Court"
+      ],
+      "value_gbp_m": 240,
+      "value_note": "£240m GDV; 240,000 sq ft of grade A office (retrofit), a 34-storey 288-unit build-to-rent tower and 17,000 sq ft of affordable SME space. £30m equity sought.",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "approved",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-gateway",
+      "name": "MK Gateway (Saxon Court)",
+      "type": "private_investment",
+      "themes": [
+        "growth",
+        "housing",
+        "innovation"
+      ],
+      "status": "Fully consented; construction pricing and debt secured; targeting start on site in Q3 2026. Offices c.2028, residential tower c.2029. JV of Patron Capital Partners and First Base with MKCC and MKDP.",
+      "unknowns": "Whether the £30m equity was raised and work started.",
+      "lat": 52.0389,
+      "lng": -0.7558,
+      "place": "Saxon Court, Avebury Boulevard",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Block B4",
+        "Lower Westside"
+      ],
+      "value_gbp_m": 1600,
+      "value_note": "£1.6bn+ GDV (earlier estimate); c.10ha of potential floorspace for education, research, workspace and homes.",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-lower-westside",
+      "name": "Lower Westside (Block B4)",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth",
+        "housing"
+      ],
+      "status": "The only original CMK block yet to be developed, next to Milton Keynes Central station, in single public ownership (MKDP). Masterplanning under way; soft market testing done. Part of the Tech and Innovation Area in the City Plan 2050.",
+      "unknowns": "Development partner, phasing and planning.",
+      "lat": 52.0362,
+      "lng": -0.7705,
+      "place": "Lower Westside, Central Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-city-centre-university",
+      "name": "City centre university",
+      "type": "programme",
+      "themes": [
+        "skills",
+        "innovation"
+      ],
+      "status": "The City Council is working with potential university providers and industry partners on a long-held ambition for a city centre university.",
+      "unknowns": "Provider, site, cost and timetable.",
+      "lat": 52.041,
+      "lng": -0.759,
+      "place": "Central Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Innovation Circuit"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-innovation-quarter",
+      "name": "Innovation Quarter",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "A city centre home for technology focused on connected and autonomous systems. Part of the successful 'Innovation Circuit' bid to the Local Innovation Partnerships Fund.",
+      "unknowns": "Site, value and timetable. Marker is a nominal point in Central Milton Keynes.",
+      "lat": 52.04,
+      "lng": -0.762,
+      "place": "Central Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "c.1,800 homes on a 17ha site.",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-campbell-park-northside",
+      "name": "Campbell Park Northside",
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "status": "Residential-led development with family, affordable, later living and self-build homes and a new local centre.",
+      "unknowns": "Value, developer and timetable. Marker is approximate.",
+      "lat": 52.049,
+      "lng": -0.734,
+      "place": "Campbell Park, Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-womens-childrens-hospital",
+      "name": "Milton Keynes Women's and Children's Hospital",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "status": "New specialist hospital on the Milton Keynes University Hospital site for maternity, neonatal, paediatric and women's health.",
+      "unknowns": "Cost, funding and opening date.",
+      "lat": 52.0263,
+      "lng": -0.7359,
+      "place": "Milton Keynes University Hospital",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Justice Quarter"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-justice-quarter",
+      "name": "Central Milton Keynes Justice Quarter",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "status": "Phased approach to add court capacity in the short term while building the case for a long-term justice hub with legal, mediation, tribunal and training space.",
+      "unknowns": "Site, cost and timetable.",
+      "lat": 52.042,
+      "lng": -0.757,
+      "place": "Central Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "c.4,000 capacity; an estimated 186 FTE jobs.",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-events-venue",
+      "name": "Events venue, Central Milton Keynes",
+      "type": "capital_project",
+      "themes": [
+        "culture",
+        "growth"
+      ],
+      "status": "City centre venue for concerts, exhibitions and conferences, linked to the Lower Westside masterplan near the station.",
+      "unknowns": "Cost, operator and timetable. Marker is approximate.",
+      "lat": 52.0358,
+      "lng": -0.7695,
+      "place": "Lower Westside, Central Milton Keynes",
+      "parent": "mk-lower-westside",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-midsummer-greenway",
+      "name": "Midsummer Boulevard Greenway",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "nature"
+      ],
+      "status": "Turning the central boulevard into a largely traffic-free green corridor for walking and cycling, integrated with mass rapid transit.",
+      "unknowns": "Cost and timetable.",
+      "lat": 52.0448,
+      "lng": -0.7495,
+      "place": "Midsummer Boulevard, Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "MKWRP"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-waste-recovery-park",
+      "name": "Milton Keynes Waste Recovery Park heat opportunity",
+      "type": "capital_project",
+      "themes": [
+        "energy"
+      ],
+      "status": "Council-owned waste and energy recovery facility (2014). The opportunity is to extract its heat, and possibly power, for a wider heat network.",
+      "unknowns": "Cost and partner.",
+      "lat": 52.0675,
+      "lng": -0.817,
+      "place": "Colts Holm Road, Old Wolverton",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 95,
+      "value_note": "£95m heat network.",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "pipeline",
+      "loc_precision": "region",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-energy-network",
+      "name": "Milton Keynes Energy Network",
+      "type": "capital_project",
+      "themes": [
+        "energy"
+      ],
+      "status": "City-wide low-carbon heat network being developed by 1Energy for homes, businesses and public buildings.",
+      "unknowns": "Funding, routes and first connections.",
+      "lat": 52.041,
+      "lng": -0.759,
+      "place": "Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "MRT"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "region",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-mrt",
+      "name": "Milton Keynes Mass Rapid Transit",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "status": "Frequent tram-like vehicles on mostly segregated routes from Central Milton Keynes to Bletchley, Wolverton, Stony Stratford and Newport Pagnell.",
+      "unknowns": "Cost, funding, vehicle choice and timetable.",
+      "lat": 52.041,
+      "lng": -0.759,
+      "place": "Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "EWR",
+        "East West Rail"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-east-west-rail",
+      "name": "East West Rail (Milton Keynes)",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "status": "New direct rail links from Milton Keynes to Oxford (45 minutes) and Cambridge, via Bletchley.",
+      "unknowns": "Opening dates for each section are not given in the prospectus.",
+      "lat": 51.9955,
+      "lng": -0.736,
+      "place": "Bletchley station",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "BLMK",
+        "BLMK Mayoral Strategic Authority"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "proposed",
+      "loc_precision": "region",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-blmk-msa",
+      "name": "Bedfordshire, Luton and Milton Keynes Mayoral Strategic Authority (proposed)",
+      "type": "governance",
+      "themes": [
+        "governance"
+      ],
+      "status": "The City Council is championing a Mayoral Strategic Authority for Bedfordshire, Luton and Milton Keynes to secure enhanced powers and accelerate strategic infrastructure, including East West Rail.",
+      "unknowns": "Government decision and timetable.",
+      "lat": 52.041,
+      "lng": -0.759,
+      "place": "Bedfordshire, Luton and Milton Keynes",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "SCIoT"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "mk",
+      "status_date": "2026-05-13",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "id": "mk-sciot",
+      "name": "South Central Institute of Technology, Bletchley",
+      "type": "programme",
+      "themes": [
+        "skills"
+      ],
+      "status": "Expanding Bletchley's digital offer: a regional training hub for AI, cyber security, computing and engineering skills.",
+      "unknowns": "Expansion cost and timetable. Marker is approximate.",
+      "lat": 51.997,
+      "lng": -0.735,
+      "place": "Bletchley",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
+          "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Riverside Sunderland MDZ"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Urban core and mixed use).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/riverside-sunderland"
+        }
+      ],
+      "id": "ne-riverside-sunderland",
+      "name": "Riverside Sunderland",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "lat": 54.906,
+      "lng": -1.39,
+      "place": "Riverside Sunderland",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/riverside-sunderland"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "region",
+      "status": "Listed as an investment opportunity by Invest North East England (Science and innovation).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/city-gateway-east"
+        }
+      ],
+      "id": "ne-city-gateway-east",
+      "name": "City Gateway East",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "lat": 54.97,
+      "lng": -1.6,
+      "place": "North East",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Location not confirmed: shown as region-wide.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/city-gateway-east"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Aykley Heads"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Science and innovation).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district"
+        }
+      ],
+      "id": "ne-durham-innovation-district",
+      "name": "Durham Innovation District",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "lat": 54.784,
+      "lng": -1.588,
+      "place": "Aykley Heads, Durham",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "HIN"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Science and innovation).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/health-innovation-neighbourhood"
+        }
+      ],
+      "id": "ne-health-innovation-neighbourhood",
+      "name": "Health Innovation Neighbourhood, Newcastle",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "lat": 54.974,
+      "lng": -1.643,
+      "place": "Former Newcastle General Hospital site",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker assumes the former Newcastle General Hospital site.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/health-innovation-neighbourhood"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Copelaw"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Strategic housing).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/copelaw-newton-aycliffe"
+        }
+      ],
+      "id": "ne-copelaw",
+      "name": "Copelaw, Newton Aycliffe",
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "lat": 54.6285,
+      "lng": -1.5449,
+      "place": "Copelaw, Newton Aycliffe",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/copelaw-newton-aycliffe"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Strategic housing).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/metro-riverside"
+        }
+      ],
+      "id": "ne-metro-riverside",
+      "name": "Metro Riverside, Gateshead",
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "lat": 54.9619,
+      "lng": -1.6687,
+      "place": "Metro Riverside, Gateshead",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/metro-riverside"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Strategic housing).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/north-east-industrial-estate-housing-regeneration-peterlee"
+        }
+      ],
+      "id": "ne-peterlee-housing",
+      "name": "North East Industrial Estate housing regeneration, Peterlee",
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "lat": 54.764,
+      "lng": -1.32,
+      "place": "North East Industrial Estate, Peterlee",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/north-east-industrial-estate-housing-regeneration-peterlee"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "region",
+      "status": "Listed as an investment opportunity by Invest North East England (Travel and transport).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/ports-and-airports"
+        }
+      ],
+      "id": "ne-ports-airports",
+      "name": "Ports and airports",
+      "type": "programme",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "lat": 54.97,
+      "lng": -1.6,
+      "place": "North East",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Region-wide listing.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/ports-and-airports"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/ashwood-business-park"
+        }
+      ],
+      "id": "ne-ashwood",
+      "name": "Ashwood Business Park, Ashington",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 55.1682,
+      "lng": -1.5388,
+      "place": "Ashwood Business Park, Ashington",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/ashwood-business-park"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "region",
+      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/northumberland-strategic-investment-site"
+        }
+      ],
+      "id": "ne-northumberland-strategic-site",
+      "name": "Northumberland Strategic Investment Site",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 55.1,
+      "lng": -1.6,
+      "place": "Northumberland",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Location not confirmed: shown as region-wide.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/northumberland-strategic-investment-site"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/port-of-blyth"
+        }
+      ],
+      "id": "ne-port-of-blyth",
+      "name": "Port of Blyth",
+      "type": "capital_project",
+      "themes": [
+        "energy",
+        "growth",
+        "transport"
+      ],
+      "lat": 55.1334,
+      "lng": -1.5147,
+      "place": "Port of Blyth",
+      "parent": "ne-green-energy-corridor",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/port-of-blyth"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/weetslade-business-park"
+        }
+      ],
+      "id": "ne-weetslade",
+      "name": "Weetslade Business Park",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 55.0469,
+      "lng": -1.6044,
+      "place": "Weetslade, North Tyneside",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/weetslade-business-park"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (North Tyneside and Northumberland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/west-hartford-business-park"
+        }
+      ],
+      "id": "ne-west-hartford",
+      "name": "West Hartford Business Park, Cramlington",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 55.099,
+      "lng": -1.604,
+      "place": "West Hartford, Cramlington",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/west-hartford-business-park"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/fossway-road"
+        }
+      ],
+      "id": "ne-fossway-road",
+      "name": "Fossway Road, Newcastle",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 54.9798,
+      "lng": -1.5647,
+      "place": "Fossway, Newcastle",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/fossway-road"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Airlink"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airlink"
+        }
+      ],
+      "id": "ne-airport-airlink",
+      "name": "Newcastle Airport: Airlink",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 55.034,
+      "lng": -1.69,
+      "place": "Newcastle International Airport",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airlink"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Airview Park"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airview-park"
+        }
+      ],
+      "id": "ne-airport-airview-park",
+      "name": "Newcastle Airport: Airview Park",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 55.036,
+      "lng": -1.705,
+      "place": "Newcastle International Airport",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/newcastle-airport-airview-park"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (Newcastle).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/river-tyne-economic-corridor"
+        }
+      ],
+      "id": "ne-river-tyne-corridor",
+      "name": "River Tyne Economic Corridor",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "lat": 54.97,
+      "lng": -1.58,
+      "place": "River Tyne, Newcastle",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Overlaps the Green Energy Corridor and the Mayoral Development Zone. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/river-tyne-economic-corridor"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/forrest-park"
+        }
+      ],
+      "id": "ne-forrest-park",
+      "name": "Forrest Park, Newton Aycliffe",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 54.606,
+      "lng": -1.588,
+      "place": "Forrest Park, Newton Aycliffe",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/forrest-park"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "IAMSS",
+        "IAMP"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/iamss"
+        }
+      ],
+      "id": "ne-iamss",
+      "name": "International Advanced Manufacturing Strategic Site (IAMSS)",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "lat": 54.9256,
+      "lng": -1.4778,
+      "place": "International Advanced Manufacturing Park, Sunderland",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. The acronym is read as International Advanced Manufacturing Strategic Site; check the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/iamss"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Integra 61"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/integra-61"
+        }
+      ],
+      "id": "ne-integra-61",
+      "name": "Integra 61, Bowburn",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 54.7217,
+      "lng": -1.5289,
+      "place": "Integra 61, Bowburn",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/integra-61"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ne",
+      "status_date": "2026-11-19",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status": "Listed as an investment opportunity by Invest North East England (County Durham, South Tyneside and Sunderland).",
+      "sources": [
+        {
+          "title": "Invest North East England: investment profile",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/jade-business-park"
+        }
+      ],
+      "id": "ne-jade",
+      "name": "Jade Business Park, Murton",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "lat": 54.8053,
+      "lng": -1.3901,
+      "place": "Jade Business Park, Murton",
+      "unknowns": "Only the listing has been seen; the profile page could not be read from here. Value, stage and timetable to be added from the profile. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Invest North East England: investment profile.",
+          "source": "https://investnortheastengland.co.uk/investment-opportunities/jade-business-park"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Strategic Investment Fund",
+        "SIF"
+      ],
+      "value_gbp_m": 2000,
+      "value_note": "£2bn fund pooling devolved funding with Merseyside Pension Fund and Northern LGPS investment.",
+      "funding": "",
+      "confidence": "high",
+      "region": "lcr",
+      "status_date": "2026-05-19",
+      "loc_precision": "region",
+      "lat": 53.41,
+      "lng": -2.98,
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "id": "lcr-investment-fund",
+      "name": "LCR Investment Fund",
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "stage": "approved",
+      "status": "Investment Strategy approved 17 April 2026 and published May 2026. Moves from a mainly grant model to finance-led investment through a single LCR Investment Fund, succeeding the Strategic Investment Fund.",
+      "unknowns": "Pension fund commitments and first investments.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "ISZ",
+        "Life Sciences Innovation Zone"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "lcr",
+      "status_date": "2026-05-19",
+      "loc_precision": "region",
+      "lat": 53.41,
+      "lng": -2.98,
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "id": "lcr-industrial-strategy-zone",
+      "name": "LCR Industrial Strategy Zone",
+      "type": "designation",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "stage": "delivering",
+      "status": "Uses the Industrial Strategy Zone to cover core sectors. Plans to align Freeport, Investment Zone and Enterprise Zone tax incentive sunset dates and reshape tax site boundaries.",
+      "unknowns": "New boundaries and dates. Freeport and Investment Zone sites are not yet on the map.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Brownfield Land Fund",
+        "Recyclable Housing Investment Fund"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£60m Brownfield Land Fund (4,500 homes delivered); a further £14m in 2025/26; £700m secured for affordable and social housing. Do not add these together.",
+      "funding": "",
+      "confidence": "high",
+      "region": "lcr",
+      "status_date": "2026-05-19",
+      "loc_precision": "region",
+      "lat": 53.41,
+      "lng": -2.98,
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "id": "lcr-brownfield-housing",
+      "name": "Brownfield Land Fund and affordable housing programme",
+      "type": "fund",
+      "themes": [
+        "housing"
+      ],
+      "stage": "delivering",
+      "status": "Exploring a Recyclable Housing Investment Fund with Homes England and the National Housing Bank.",
+      "unknowns": "Site list for the pipeline.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 1600,
+      "value_note": "£1.6bn.",
+      "funding": "",
+      "confidence": "high",
+      "region": "lcr",
+      "status_date": "2026-05-19",
+      "loc_precision": "region",
+      "lat": 53.41,
+      "lng": -2.98,
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "id": "lcr-transport-fund",
+      "name": "Transport for City Region's Fund",
+      "type": "fund",
+      "themes": [
+        "transport"
+      ],
+      "stage": "delivering",
+      "status": "Supports the integrated transport and housing pipeline.",
+      "unknowns": "Scheme list.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Northern Powerhouse Rail",
+        "NPR"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "lcr",
+      "status_date": "2026-05-19",
+      "loc_precision": "region",
+      "lat": 53.41,
+      "lng": -2.98,
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "id": "lcr-liverpool-manchester-rail",
+      "name": "Liverpool–Manchester rail (Northern Powerhouse Rail)",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "pipeline",
+      "status": "Described as essential alongside Liverpool Central station regeneration; the Combined Authority will work with government on design and delivery.",
+      "unknowns": "Route, stations and timetable.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Sci-Tech Daresbury",
+        "Daresbury Laboratory",
+        "PsiQuantum"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "region": "lcr",
+      "status_date": "2026-05-19",
+      "loc_precision": "site",
+      "lat": 53.3434,
+      "lng": -2.6398,
+      "place": "Sci-Tech Daresbury",
+      "sources": [
+        {
+          "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        }
+      ],
+      "id": "lcr-daresbury-cryogenics",
+      "name": "National Cryogenic Facility, Sci-Tech Daresbury",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "stage": "pipeline",
+      "status": "STFC's Daresbury Laboratory cryogenic cooling facilities are to be scaled up as the National Cryogenic Facility. They attracted PsiQuantum's only non-US R&D lab.",
+      "unknowns": "Cost and timetable.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from LCRCA Investment Strategy 2026 (decision, 17 April 2026).",
+          "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
         }
       ],
       "last_checked": "2026-11-30"

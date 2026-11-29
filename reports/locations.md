@@ -1,6 +1,6 @@
 # Location check
 
-Checked 147 mapped schemes (site and area precision). Region-wide schemes are not on the map and are not checked.
+Checked 180 mapped schemes (site and area precision). Region-wide schemes are not on the map and are not checked.
 
 Rules: flag a site more than 2km from the Nominatim geocode of its `place`; flag any scheme more than 10km outside its region polygon.
 Coordinates in `data/schemes.json` have **not** been changed. A geocode of a town name gives the town centre, so a flag is a prompt to check, not proof of an error.
@@ -12,7 +12,7 @@ Coordinates in `data/schemes.json` have **not** been changed. A geocode of a tow
 | tv-teesworks | site | Redcar | 54.605, -1.12 | 54.6179, -1.0688 | 3.6 | inside | 3.6km from geocode |
 | gcr-amids | site | Inchinnan / Glasgow Airport, Renfrewshire | 55.878, -4.428 | 55.8594, -4.4248 | 2.1 | inside | 2.1km from geocode |
 
-## Place could not be geocoded (7)
+## Place could not be geocoded (12)
 
 - tv-nzt-power: "Teesworks, Redcar"
 - gm-stockport-8: "Stockport town centre (Stockport MDC area)"
@@ -21,6 +21,11 @@ Coordinates in `data/schemes.json` have **not** been changed. A geocode of a tow
 - wm-coventry-city-centre-north: "Coventry city centre north"
 - wy-lindley-moor-east: "M62 Junction 24, Huddersfield"
 - wy-switch-490: "Wakefield Europort, Normanton"
+- mk-east: "East of the M1, Milton Keynes"
+- mk-lower-westside: "Lower Westside, Central Milton Keynes"
+- mk-events-venue: "Lower Westside, Central Milton Keynes"
+- ne-health-innovation-neighbourhood: "Former Newcastle General Hospital site"
+- ne-forrest-park: "Forrest Park, Newton Aycliffe"
 
 ## Outside the region boundary by 10km or less (2)
 
@@ -186,3 +191,36 @@ These markers sit exactly on top of each other on the map. All remain reachable 
 | ccr-seren-studios | area | Cardiff | 51.5, -3.21 | 51.4817, -3.1792 | 3.0 | inside |  |
 | ccr-crown-business-park | area | Tredegar | 51.776, -3.24 | 51.7733, -3.2470 | 0.6 | inside |  |
 | ccr-uskmouth-bess | area | Uskmouth, Newport | 51.551, -2.971 | 51.5529, -2.9668 | 0.4 | inside |  |
+| mk-east | area | East of the M1, Milton Keynes | 52.07, -0.7 | not found | n/a | inside |  |
+| mk-north | area | North of Milton Keynes | 52.095, -0.75 | 52.0590, -0.8496 | 7.9 | inside |  |
+| mk-gateway | site | Saxon Court, Avebury Boulevard | 52.0389, -0.7558 | 52.0389, -0.7558 | 0.0 | inside |  |
+| mk-lower-westside | area | Lower Westside, Central Milton Keynes | 52.0362, -0.7705 | not found | n/a | inside |  |
+| mk-city-centre-university | area | Central Milton Keynes | 52.041, -0.759 | 52.0429, -0.7540 | 0.4 | inside |  |
+| mk-innovation-quarter | area | Central Milton Keynes | 52.04, -0.762 | 52.0429, -0.7540 | 0.6 | inside |  |
+| mk-campbell-park-northside | area | Campbell Park, Milton Keynes | 52.049, -0.734 | 52.0460, -0.7243 | 0.7 | inside |  |
+| mk-womens-childrens-hospital | site | Milton Keynes University Hospital | 52.0263, -0.7359 | 52.0263, -0.7359 | 0.0 | inside |  |
+| mk-justice-quarter | area | Central Milton Keynes | 52.042, -0.757 | 52.0429, -0.7540 | 0.2 | inside |  |
+| mk-events-venue | area | Lower Westside, Central Milton Keynes | 52.0358, -0.7695 | not found | n/a | inside |  |
+| mk-midsummer-greenway | area | Midsummer Boulevard, Milton Keynes | 52.0448, -0.7495 | 52.0426, -0.7547 | 0.4 | inside |  |
+| mk-waste-recovery-park | site | Colts Holm Road, Old Wolverton | 52.0675, -0.817 | 52.0685, -0.8147 | 0.2 | inside |  |
+| mk-east-west-rail | area | Bletchley station | 51.9955, -0.736 | 51.9966, -0.7374 | 0.2 | inside |  |
+| mk-sciot | area | Bletchley | 51.997, -0.735 | 51.9944, -0.7326 | 0.3 | inside |  |
+| ne-riverside-sunderland | area | Riverside Sunderland | 54.906, -1.39 | 51.3929, 0.5447 | 411.4 | inside |  |
+| ne-durham-innovation-district | area | Aykley Heads, Durham | 54.784, -1.588 | 54.7894, -1.5877 | 0.6 | inside |  |
+| ne-health-innovation-neighbourhood | area | Former Newcastle General Hospital site | 54.974, -1.643 | not found | n/a | inside |  |
+| ne-copelaw | area | Copelaw, Newton Aycliffe | 54.6285, -1.5449 | 54.6273, -1.5483 | 0.3 | inside |  |
+| ne-metro-riverside | area | Metro Riverside, Gateshead | 54.9619, -1.6687 | 54.9619, -1.6687 | 0.0 | inside |  |
+| ne-peterlee-housing | area | North East Industrial Estate, Peterlee | 54.764, -1.32 | 54.7728, -1.3685 | 3.3 | inside |  |
+| ne-ashwood | area | Ashwood Business Park, Ashington | 55.1682, -1.5388 | 55.1682, -1.5388 | 0.0 | inside |  |
+| ne-port-of-blyth | area | Port of Blyth | 55.1334, -1.5147 | 55.1330, -1.5139 | 0.1 | inside |  |
+| ne-weetslade | area | Weetslade, North Tyneside | 55.0469, -1.6044 | 55.0469, -1.6044 | 0.0 | inside |  |
+| ne-west-hartford | area | West Hartford, Cramlington | 55.099, -1.604 | 55.1039, -1.5977 | 0.7 | inside |  |
+| ne-fossway-road | area | Fossway, Newcastle | 54.9798, -1.5647 | 54.9798, -1.5647 | 0.0 | inside |  |
+| ne-airport-airlink | area | Newcastle International Airport | 55.034, -1.69 | 55.0384, -1.6964 | 0.6 | inside |  |
+| ne-airport-airview-park | area | Newcastle International Airport | 55.036, -1.705 | 55.0384, -1.6964 | 0.6 | inside |  |
+| ne-river-tyne-corridor | area | River Tyne, Newcastle | 54.97, -1.58 | 54.9603, -1.6330 | 3.6 | inside |  |
+| ne-forrest-park | area | Forrest Park, Newton Aycliffe | 54.606, -1.588 | not found | n/a | inside |  |
+| ne-iamss | area | International Advanced Manufacturing Park, Sunderland | 54.9256, -1.4778 | 54.9256, -1.4778 | 0.0 | inside |  |
+| ne-integra-61 | area | Integra 61, Bowburn | 54.7217, -1.5289 | 54.7217, -1.5289 | 0.0 | inside |  |
+| ne-jade | area | Jade Business Park, Murton | 54.8053, -1.3901 | 54.8053, -1.3901 | 0.0 | inside |  |
+| lcr-daresbury-cryogenics | site | Sci-Tech Daresbury | 53.3434, -2.6398 | 53.3434, -2.6398 | 0.0 | inside |  |

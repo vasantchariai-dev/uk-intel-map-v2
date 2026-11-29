@@ -1160,21 +1160,21 @@
           "note": ""
         },
         {
-          "kind": "prospectus",
-          "title": "Milton Keynes showcases multi-billion-pound investment pipeline",
-          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline",
-          "dated": "2026",
-          "note": "The announcement at UKREiiF, not the prospectus itself."
-        },
-        {
           "kind": "transport_plan",
           "title": "MK City Plan 2050 (Regulation 18 draft), including mobility policies",
           "url": "https://www.milton-keynes.gov.uk/sites/default/files/2024-07/MK%20City%20Plan%202050%20Regulation%2018.pdf",
           "dated": "July 2024",
           "note": "A draft local plan, not a transport plan."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Milton Keynes Investment Prospectus 2026",
+          "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline",
+          "dated": "May 2026",
+          "note": "The council announcement links to the full prospectus. Two investible projects: MK Gateway and Lower Westside."
         }
       ],
-      "documents_gaps": "No current standalone transport plan found. The investment prospectus document itself was not found.",
+      "documents_gaps": "No current standalone transport plan found.",
       "tier": "priority",
       "sectors": {
         "basis": "Milton Keynes Strategy for 2050 (January 2025) and the MK City Plan 2050 economic topic paper (July 2024). There is no growth plan in the combined authority sense.",
@@ -1302,9 +1302,16 @@
           "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
           "dated": "May 2026",
           "note": "Covers the whole North."
+        },
+        {
+          "kind": "prospectus",
+          "title": "Invest North East England: investment opportunities",
+          "url": "https://investnortheastengland.co.uk/investment-opportunities/",
+          "dated": "November 2026",
+          "note": "26 investment profiles."
         }
       ],
-      "documents_gaps": "The North East Investment Prospectus itself was not found, only its announcement.",
+      "documents_gaps": "The North East Investment Prospectus document itself was not found. The investment profile pages could not be read from here, so the new records lack figures.",
       "tier": "watching",
       "sectors": {
         "basis": "North East Local Growth Plan 2025–2035 (updated April 2026): six areas of opportunity.",
@@ -1912,6 +1919,13 @@
           "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
           "dated": "May 2026",
           "note": "Covers the whole North."
+        },
+        {
+          "kind": "growth_plan",
+          "title": "LCRCA Investment Strategy 2026",
+          "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229",
+          "dated": "May 2026",
+          "note": "Decision record; the strategy is attached as Appendix 1."
         }
       ],
       "documents_gaps": "The Local Transport Plan is not yet published: the Growth Plan commits to publishing it.",

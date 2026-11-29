@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Priority regions for the CPC regional intelligence map. One entry per region. Boundary is built by dissolving the listed local authority districts (ONS LAD Dec 2025, names as LAD25NM). For English combined authorities, cross-check against ONS Combined Authorities (Dec 2025) boundaries.",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-11-30"
   },
   "regions": [
     {
@@ -200,6 +200,13 @@
       },
       "documents": [
         {
+          "kind": "growth_plan",
+          "title": "Regional Economic and Industrial Plan 2023–2028",
+          "url": "https://www.cardiffcapitalregion.wales/key_documents/ccr-regional-economic-industrial-plan-2023-2028/",
+          "dated": "March 2023",
+          "note": "Sets five priority clusters."
+        },
+        {
           "kind": "prospectus",
           "title": "Inspire Invest Innovate: Investment Prospectus 2026",
           "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/03/ccr-investment-prospectus-1-1.pdf",
@@ -221,11 +228,15 @@
           "note": ""
         }
       ],
-      "documents_gaps": "The Regional Economic and Industrial Plan was not found as a document.",
+      "documents_gaps": "",
       "tier": "priority",
       "sectors": {
-        "basis": "Cardiff Capital Region Investment Prospectus 2026. The Regional Economic and Industrial Plan was not found.",
+        "basis": "Cardiff Capital Region Regional Economic and Industrial Plan 2023–2028 (five priority clusters) and the Investment Prospectus 2026.",
         "sources": [
+          {
+            "title": "Cardiff Capital Region: Regional Economic and Industrial Plan 2023–2028",
+            "url": "https://www.cardiffcapitalregion.wales/key_documents/ccr-regional-economic-industrial-plan-2023-2028/"
+          },
           {
             "title": "Cardiff Capital Region: Investment Prospectus 2026",
             "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/03/ccr-investment-prospectus-1-1.pdf"
@@ -233,7 +244,7 @@
         ],
         "tiers": [
           {
-            "label": "Priority sectors",
+            "label": "Priority clusters (Regional Economic and Industrial Plan)",
             "sectors": [
               {
                 "name": "Compound semiconductors",
@@ -241,55 +252,72 @@
                   "Compound semiconductor manufacturing (CSconnected cluster, Newport)",
                   "Semiconductor packaging and applications (Semiconductor Catapult)"
                 ],
-                "note": "World's first compound semiconductor cluster. Investment Zone focus."
+                "note": "World's first compound semiconductor cluster; a UKRI Strength in Places award. Investment Zone focus."
               },
               {
-                "name": "Digital, data, AI and cyber",
+                "name": "Fintech",
                 "specialisms": [
-                  "Cyber security",
-                  "Data and AI",
-                  "Digital infrastructure"
+                  "Financial technology (FinTech Wales)"
                 ],
-                "note": "Investment Zone focus."
-              },
-              {
-                "name": "Fintech and financial services",
-                "specialisms": [],
                 "note": "Cardiff named a UK Government Financial Centre of Excellence."
               },
               {
-                "name": "Creative industries and media",
+                "name": "Cyber security",
                 "specialisms": [
-                  "Film and TV studios",
-                  "Creative production",
-                  "Media innovation"
+                  "Cyber Innovation Hub"
                 ],
                 "note": ""
               },
               {
-                "name": "Life sciences and healthcare technology",
-                "specialisms": [],
+                "name": "MedTech",
+                "specialisms": [
+                  "Medical technology",
+                  "Life sciences and healthcare technology"
+                ],
+                "note": "The plan commits to a cluster network and strategy for MedTech."
+              },
+              {
+                "name": "Creative industries",
+                "specialisms": [
+                  "Media innovation (media.cymru)",
+                  "Film and TV studios",
+                  "Creative production"
+                ],
+                "note": "A UKRI Strength in Places award (media.cymru)."
+              }
+            ]
+          },
+          {
+            "label": "Other priorities",
+            "sectors": [
+              {
+                "name": "Zero carbon manufacturing and clean energy",
+                "specialisms": [
+                  "Green hydrogen production",
+                  "Aberthaw Green Energy Park",
+                  "Tidal energy"
+                ],
                 "note": ""
+              },
+              {
+                "name": "Digital, data and AI",
+                "specialisms": [
+                  "Data and AI",
+                  "Digital infrastructure"
+                ],
+                "note": "Investment Zone focus (2026 prospectus)."
               },
               {
                 "name": "Advanced manufacturing",
                 "specialisms": [
                   "Aviation (Vale of Glamorgan Enterprise Zone)"
                 ],
-                "note": "Aviation named as cluster potential."
-              },
-              {
-                "name": "Clean and renewable energy",
-                "specialisms": [
-                  "Tidal energy",
-                  "Green energy at the former Aberthaw power station"
-                ],
-                "note": ""
+                "note": "Aviation named as cluster potential in the 2026 prospectus."
               }
             ]
           }
         ],
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -643,6 +671,13 @@
           "url": "https://www.southyorkshire-ca.gov.uk/getmedia/ea4aadd3-4711-4ae3-ba46-a244c565da2a/South-Yorkshire-Investment-Playbook_Diagnostic_September-2026.pdf",
           "dated": "September 2026",
           "note": "The file name calls it a diagnostic, so it may not be a full prospectus."
+        },
+        {
+          "kind": "prospectus",
+          "title": "The Great North Investment Prospectus",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
+          "dated": "May 2026",
+          "note": "Covers the whole North."
         }
       ],
       "documents_gaps": "No published Local Transport Plan found. October 2026 board papers describe it as emerging.",
@@ -979,13 +1014,13 @@
         },
         {
           "kind": "transport_plan",
-          "title": "Mayor's Local Transport Plan (page)",
-          "url": "https://yorknorthyorks-ca.gov.uk/mayors-local-transport-plan/",
-          "dated": "Not dated",
-          "note": "In development."
+          "title": "The Mayor's Local Transport Plan for York and North Yorkshire: consultation draft",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/09/Mayors-Local-Transport-Plan-030926_compressed.pdf",
+          "dated": "September 2026",
+          "note": "Consultation draft. Consultation page: yorknorthyorks-ca.gov.uk/local-transport-plan-consultation."
         }
       ],
-      "documents_gaps": "No final Local Transport Plan document found.",
+      "documents_gaps": "The Local Transport Plan is a consultation draft, not yet adopted.",
       "tier": "priority",
       "sectors": {
         "basis": "York and North Yorkshire Local Growth Plan (October 2025): competitive advantage sectors and specialisms.",
@@ -1249,9 +1284,16 @@
           "url": "https://www.northeast-ca.gov.uk/downloads/3635/north-east-local-transport-plan-delivery-plan.pdf",
           "dated": "File dated April 2025",
           "note": ""
+        },
+        {
+          "kind": "prospectus",
+          "title": "The Great North Investment Prospectus",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
+          "dated": "May 2026",
+          "note": "Covers the whole North."
         }
       ],
-      "documents_gaps": "The Investment Prospectus document itself was not found, only its announcement.",
+      "documents_gaps": "The North East Investment Prospectus itself was not found, only its announcement.",
       "tier": "watching",
       "sectors": {
         "basis": "North East Local Growth Plan 2025–2035 (updated April 2026): six areas of opportunity.",
@@ -1394,6 +1436,13 @@
           "url": "https://www.westyorks-ca.gov.uk/media/qpmbpsv4/the-mayors-west-yorkshire-local-transport-plan.pdf",
           "dated": "File dated February 2026",
           "note": "128 pages. Replaces Transport Strategy 2040."
+        },
+        {
+          "kind": "prospectus",
+          "title": "The Great North Investment Prospectus",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
+          "dated": "May 2026",
+          "note": "Covers the whole North."
         }
       ],
       "documents_gaps": "The May 2026 investment prospectus was not found on the combined authority site.",
@@ -1549,9 +1598,23 @@
           "url": "https://tfgm.com/strategy",
           "dated": "Not dated",
           "note": "Transport Strategy 2040 is current; a Transport Strategy 2050 and Delivery Plan 2027–2037 are out in draft."
+        },
+        {
+          "kind": "prospectus",
+          "title": "GMCA, 28 November 2025: Good Growth Fund first allocations (Integrated Pipeline)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868",
+          "dated": "November 2025",
+          "note": "Allocations to 18 schemes across six Growth Locations."
+        },
+        {
+          "kind": "prospectus",
+          "title": "The Great North Investment Prospectus",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
+          "dated": "May 2026",
+          "note": "Covers the whole North. Greater Manchester entries: Atom Valley and MIX Manchester."
         }
       ],
-      "documents_gaps": "No investment prospectus found. The transport strategy documents themselves are on a host this environment cannot reach.",
+      "documents_gaps": "The transport strategy documents themselves are on a host this environment cannot reach.",
       "tier": "watching",
       "sectors": {
         "basis": "Greater Manchester's five frontier sectors, from its Sector Development Plans (November 2025) and Innovation Plan 2035.",
@@ -1824,6 +1887,13 @@
           "url": "https://api.liverpoolcityregion-ca.gov.uk/wp-content/uploads/LCR-Growth-Plan-Annex-1.pdf",
           "dated": "October 2025",
           "note": "Not opened. The Growth Plan cites an £11bn investment pipeline."
+        },
+        {
+          "kind": "prospectus",
+          "title": "The Great North Investment Prospectus",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf",
+          "dated": "May 2026",
+          "note": "Covers the whole North."
         }
       ],
       "documents_gaps": "The Local Transport Plan is not yet published: the Growth Plan commits to publishing it.",

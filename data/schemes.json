@@ -2978,7 +2978,9 @@
       "aliases": [
         "AMIDS",
         "Advanced Manufacturing Innovation District Scotland",
-        "Netherton"
+        "Netherton",
+        "Glasgow Airport Investment Area",
+        "GAIA"
       ],
       "type": "designation",
       "themes": [
@@ -3008,6 +3010,10 @@
         {
           "title": "GOV.UK: Maps of Glasgow City Region Investment Zone tax sites",
           "url": "https://www.gov.uk/government/publications/maps-of-glasgow-city-region-investment-zone-tax-sites"
+        },
+        {
+          "title": "Glasgow City Region City Deal: Renfrewshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/renfrewshire-council/"
         }
       ],
       "confidence": "medium",
@@ -3021,6 +3027,11 @@
           "date": "2026-02-26",
           "change": "GOV.UK tax site map published.",
           "source": "https://www.gov.uk/government/publications/maps-of-glasgow-city-region-investment-zone-tax-sites"
+        },
+        {
+          "date": "2026-11-30",
+          "change": "The City Deal Glasgow Airport Investment Area provides the roads, bridge and active travel links for AMIDS.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/renfrewshire-council/"
         }
       ],
       "last_checked": "2026-11-30"
@@ -3059,7 +3070,8 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-14"
+      "last_checked": "2026-11-14",
+      "parent": "gcr-city-deal"
     },
     {
       "id": "gcr-clyde-mission",
@@ -3150,7 +3162,8 @@
           "title": "National Wealth Fund: Regional Project Accelerator launched, 21 October 2025",
           "url": "https://www.nationalwealthfund.org.uk/news/national-wealth-fund-launches-new-regional-project-accelerator-local-government"
         }
-      }
+      },
+      "parent": "gcr-city-deal"
     },
     {
       "id": "bel-pbgf",
@@ -12881,6 +12894,773 @@
           "date": "2026-11-30",
           "change": "Record added from Cardiff Capital Region: project hub.",
           "source": "https://www.cardiffcapitalregion.wales/project-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "id": "gcr-city-deal",
+      "region": "gcr",
+      "name": "Glasgow City Region City Deal",
+      "aliases": [
+        "City Deal",
+        "Glasgow City Region City Deal"
+      ],
+      "type": "fund",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "value_gbp_m": 1130,
+      "value_note": "£1.13bn City Deal. Do not add project values to this figure.",
+      "funding": "UK and Scottish governments and the eight councils",
+      "stage": "delivering",
+      "status": "22 infrastructure projects across the eight councils, including two regional projects (Clyde Metro case for investment and Enabling Commercial Space), plus three completed innovation and business growth projects.",
+      "status_date": "2026-11-30",
+      "unknowns": "Spend to date by project.",
+      "lat": 55.86,
+      "lng": -4.25,
+      "loc_precision": "region",
+      "place": "Glasgow City Region",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: infrastructure projects",
+          "url": "https://glasgowcityregion.co.uk/city-deal/projects/infrastructure/"
+        }
+      ],
+      "confidence": "high",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/city-deal/projects/infrastructure/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Westerhill Development Road",
+        "Bishopbriggs Town Centre Civic Space"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: East Dunbartonshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/east-dunbartonshire/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-place-and-growth",
+      "name": "Place and Growth Programme, East Dunbartonshire",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "status": "Westerhill Development Road and Bishopbriggs town centre civic space, to improve connectivity and unlock strategic development sites.",
+      "lat": 55.903,
+      "lng": -4.224,
+      "place": "Westerhill, Bishopbriggs",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/east-dunbartonshire/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Barrhead station",
+        "Aurs Road",
+        "Dams to Darnley",
+        "Levern Works",
+        "Greenlaw Works"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "programme",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: East Renfrewshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/east-renfrewshire-council/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-m77-corridor",
+      "name": "M77 Strategic Corridor",
+      "themes": [
+        "transport",
+        "growth",
+        "housing"
+      ],
+      "status": "Six sub-projects supporting growth of Newton Mearns and regeneration of Barrhead: a new railway station at Barrhead, Aurs Road realignment, Dams to Darnley visitor facilities, Levern Works and Business Boost (completed workspace at Crossmills and Greenlaw Works).",
+      "lat": 55.8,
+      "lng": -4.392,
+      "place": "Barrhead",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/east-renfrewshire-council/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Sighthill",
+        "Port Dundas",
+        "Spiers Locks",
+        "Cowlairs",
+        "Smart Canal",
+        "Sighthill Bridge"
+      ],
+      "value_gbp_m": null,
+      "value_note": "More than 110ha unlocked in north Glasgow through the Smart Canal project.",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Glasgow City Council projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-canal-north-gateway",
+      "name": "Canal and North Gateway, Glasgow",
+      "themes": [
+        "housing",
+        "growth",
+        "nature"
+      ],
+      "status": "Nine sub-projects regenerating the area around the Forth and Clyde Canal: new communities at Sighthill and Cowlairs, a cultural community at Spiers Locks and a commercial core at Port Dundas. The Sighthill M8 pedestrian bridge is complete.",
+      "lat": 55.871,
+      "lng": -4.24,
+      "place": "Sighthill and Port Dundas, Glasgow",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Meat Market",
+        "Barras"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Glasgow City Council projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-collegelands-calton-barras",
+      "name": "Collegelands Calton Barras",
+      "themes": [
+        "growth",
+        "culture",
+        "housing"
+      ],
+      "status": "Six sub-projects remediating derelict sites (including the former Meat Market) and improving public realm and connections in the east end of the city centre.",
+      "lat": 55.856,
+      "lng": -4.237,
+      "place": "Calton and the Barras, Glasgow",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Avenues programme",
+        "Sauchiehall Street Avenue"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Over 11ha of new and 7ha of enhanced public realm; over 5km of cycle routes and 9km of walkways.",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Glasgow City Council projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-avenues",
+      "name": "The Avenues, Glasgow city centre",
+      "themes": [
+        "transport",
+        "nature"
+      ],
+      "status": "Twelve sub-projects transforming key city centre streets, rebalancing traffic and adding green and smart infrastructure. The largest project of its kind in the UK.",
+      "lat": 55.864,
+      "lng": -4.256,
+      "place": "Glasgow city centre",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "complete",
+      "loc_precision": "site",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Glasgow City Council projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-govan-partick-bridge",
+      "name": "Govan–Partick bridge",
+      "themes": [
+        "transport"
+      ],
+      "status": "City Deal-funded pedestrian and cycle bridge across the Clyde between Govan and Partick, now delivered.",
+      "lat": 55.8645,
+      "lng": -4.3065,
+      "place": "River Clyde, Govan",
+      "unknowns": "Opening date. The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/glasgow-city-council/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Inverclyde projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/ic/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-inchgreen",
+      "name": "Inchgreen, Greenock",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "status": "Two-phase regeneration of the Inchgreen site, quays and dry dock as an onshore marine hub.",
+      "lat": 55.942,
+      "lng": -4.713,
+      "place": "Inchgreen, Greenock",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/ic/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": 20,
+      "value_note": "£20m City Deal. Catalysed a £25m Peel Ports investment in cranes.",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "complete",
+      "loc_precision": "site",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Inverclyde projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/ic/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-ocean-terminal",
+      "name": "Ocean Terminal, Greenock",
+      "themes": [
+        "culture",
+        "transport"
+      ],
+      "status": "New cruise terminal, berthing facility and visitor centre with the George Wyllie gallery; welcomed over 150,000 cruise passengers.",
+      "lat": 55.948,
+      "lng": -4.752,
+      "place": "Ocean Terminal, Greenock",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/ic/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Inverclyde projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/ic/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-inverkip",
+      "name": "Inverkip",
+      "themes": [
+        "housing",
+        "transport"
+      ],
+      "status": "A78 capacity upgrades and a new commercial and residential district on the 20ha former Inverkip Power Station site; Scottish Power committed to develop the site by 2041.",
+      "lat": 55.905,
+      "lng": -4.876,
+      "place": "Inverkip",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/ic/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Orchard Farm Roundabout",
+        "Eurocentral Access Infrastructure"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: North Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/nlc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-a8-m8-corridor",
+      "name": "A8/M8 Corridor Access Improvements",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "status": "A new A8 roundabout at Orchard Farm and 10km of active travel routes linking communities with Maxim, Eurocentral and Newhouse.",
+      "lat": 55.845,
+      "lng": -3.985,
+      "place": "Eurocentral, North Lanarkshire",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/nlc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: North Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/nlc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-gartcosh-glenboig",
+      "name": "Gartcosh / Glenboig Community Growth Area",
+      "themes": [
+        "housing",
+        "transport"
+      ],
+      "status": "Link road from Glenboig to Gartcosh Business Park and M73 Junction 2A, enabling the Community Growth Area in the 2022 Local Development Plan.",
+      "lat": 55.889,
+      "lng": -4.09,
+      "place": "Gartcosh and Glenboig",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/nlc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Ravenscraig Infrastructure Access",
+        "Ravenscraig"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: North Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/nlc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-pan-lanarkshire-orbital",
+      "name": "Pan Lanarkshire Orbital Transport Corridor (Ravenscraig)",
+      "themes": [
+        "transport",
+        "housing",
+        "growth"
+      ],
+      "status": "Five sub-projects linking the M74 and M80 and opening up commercial and housing development at Ravenscraig.",
+      "lat": 55.785,
+      "lng": -3.935,
+      "place": "Ravenscraig, Motherwell",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/nlc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Renfrew Bridge",
+        "CWRR"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "site",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: Renfrewshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/renfrewshire-council/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-clyde-waterfront-renfrew",
+      "name": "Clyde Waterfront and Renfrew Riverside (Renfrew Bridge)",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "status": "The first opening road bridge across the Clyde, connecting Renfrew with Clydebank and Yoker, with new connecting roads and pedestrian and cycle routes.",
+      "lat": 55.88,
+      "lng": -4.388,
+      "place": "Renfrew Bridge",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/renfrewshire-council/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "complete",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: South Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-cathkin-relief-road",
+      "name": "Cathkin Relief Road",
+      "themes": [
+        "transport"
+      ],
+      "status": "New single-carriageway road between Mill Street and Burnside Road, with junction upgrades and cycle and foot routes.",
+      "lat": 55.804,
+      "lng": -4.201,
+      "place": "Cathkin, Rutherglen",
+      "unknowns": "Completion date. The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: South Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-greenhills-road",
+      "name": "Greenhills Road, East Kilbride",
+      "themes": [
+        "transport"
+      ],
+      "status": "Dualling the A726 and Greenhills Road, with junction upgrades and 3.2km each of new walkways and cycle routes.",
+      "lat": 55.748,
+      "lng": -4.205,
+      "place": "Greenhills Road, East Kilbride",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "East Kilbride Civic Hub",
+        "Stewartfield Way"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: South Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-east-kilbride-town-centre",
+      "name": "Stewartfield Way and East Kilbride town centre",
+      "themes": [
+        "transport",
+        "growth",
+        "housing"
+      ],
+      "status": "Capacity and active travel improvements on Stewartfield Way, and a town centre masterplan with a new 'Civic Heart': demolition, a civic hub and housing enabling works.",
+      "lat": 55.764,
+      "lng": -4.177,
+      "place": "East Kilbride town centre",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Newton CGA",
+        "Hamilton CGA",
+        "Larkhall CGA",
+        "East Kilbride CGA"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "programme",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: South Lanarkshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-slc-community-growth-areas",
+      "name": "South Lanarkshire Community Growth Areas",
+      "themes": [
+        "housing",
+        "skills",
+        "transport"
+      ],
+      "status": "Twenty education, transport and community infrastructure sub-projects to support housing growth in Newton, Hamilton, Larkhall and East Kilbride.",
+      "lat": 55.77,
+      "lng": -4.05,
+      "place": "South Lanarkshire",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/slc/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "gcr",
+      "aliases": [
+        "Bowling Strategic Development Site"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "Glasgow City Region City Deal",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-11-30",
+      "sources": [
+        {
+          "title": "Glasgow City Region City Deal: West Dunbartonshire projects",
+          "url": "https://glasgowcityregion.co.uk/our-region/partners/wdc/"
+        }
+      ],
+      "parent": "gcr-city-deal",
+      "id": "gcr-exxon-bowling",
+      "name": "Exxon site, Bowling",
+      "themes": [
+        "growth"
+      ],
+      "status": "Enabling works on the former oil terminal at Bowling for a major industrial, commercial and mixed-use development: roads, junctions, cycle routes, rail works, public realm and flood mitigation.",
+      "lat": 55.93,
+      "lng": -4.48,
+      "place": "Bowling, West Dunbartonshire",
+      "unknowns": "The City Deal page gives no value or dates for this project. Marker is approximate.",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Glasgow City Region City Deal pages.",
+          "source": "https://glasgowcityregion.co.uk/our-region/partners/wdc/"
         }
       ],
       "last_checked": "2026-11-30"

@@ -648,7 +648,9 @@
           "aliases": [
             "AMIDS",
             "Advanced Manufacturing Innovation District Scotland",
-            "Netherton"
+            "Netherton",
+            "Glasgow Airport Investment Area",
+            "GAIA"
           ],
           "type": "designation",
           "stage": "delivering",
@@ -745,6 +747,202 @@
           ],
           "type": "capital_project",
           "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gcr-city-deal",
+          "name": "Glasgow City Region City Deal",
+          "aliases": [
+            "City Deal",
+            "Glasgow City Region City Deal"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "gcr-place-and-growth",
+          "name": "Place and Growth Programme, East Dunbartonshire",
+          "aliases": [
+            "Westerhill Development Road",
+            "Bishopbriggs Town Centre Civic Space"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-m77-corridor",
+          "name": "M77 Strategic Corridor",
+          "aliases": [
+            "Barrhead station",
+            "Aurs Road",
+            "Dams to Darnley",
+            "Levern Works",
+            "Greenlaw Works"
+          ],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-canal-north-gateway",
+          "name": "Canal and North Gateway, Glasgow",
+          "aliases": [
+            "Sighthill",
+            "Port Dundas",
+            "Spiers Locks",
+            "Cowlairs",
+            "Smart Canal",
+            "Sighthill Bridge"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-collegelands-calton-barras",
+          "name": "Collegelands Calton Barras",
+          "aliases": [
+            "Meat Market",
+            "Barras"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-avenues",
+          "name": "The Avenues, Glasgow city centre",
+          "aliases": [
+            "Avenues programme",
+            "Sauchiehall Street Avenue"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-govan-partick-bridge",
+          "name": "Govan–Partick bridge",
+          "aliases": [],
+          "type": "transport",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "gcr-inchgreen",
+          "name": "Inchgreen, Greenock",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-ocean-terminal",
+          "name": "Ocean Terminal, Greenock",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "gcr-inverkip",
+          "name": "Inverkip",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-a8-m8-corridor",
+          "name": "A8/M8 Corridor Access Improvements",
+          "aliases": [
+            "Orchard Farm Roundabout",
+            "Eurocentral Access Infrastructure"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-gartcosh-glenboig",
+          "name": "Gartcosh / Glenboig Community Growth Area",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-pan-lanarkshire-orbital",
+          "name": "Pan Lanarkshire Orbital Transport Corridor (Ravenscraig)",
+          "aliases": [
+            "Ravenscraig Infrastructure Access",
+            "Ravenscraig"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-clyde-waterfront-renfrew",
+          "name": "Clyde Waterfront and Renfrew Riverside (Renfrew Bridge)",
+          "aliases": [
+            "Renfrew Bridge",
+            "CWRR"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-cathkin-relief-road",
+          "name": "Cathkin Relief Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "gcr-greenhills-road",
+          "name": "Greenhills Road, East Kilbride",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-east-kilbride-town-centre",
+          "name": "Stewartfield Way and East Kilbride town centre",
+          "aliases": [
+            "East Kilbride Civic Hub",
+            "Stewartfield Way"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-slc-community-growth-areas",
+          "name": "South Lanarkshire Community Growth Areas",
+          "aliases": [
+            "Newton CGA",
+            "Hamilton CGA",
+            "Larkhall CGA",
+            "East Kilbride CGA"
+          ],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-exxon-bowling",
+          "name": "Exxon site, Bowling",
+          "aliases": [
+            "Bowling Strategic Development Site"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
           "mapped": true
         }
       ]

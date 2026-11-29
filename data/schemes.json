@@ -2445,10 +2445,10 @@
         "growth"
       ],
       "value_gbp_m": 160,
-      "value_note": "£160m",
+      "value_note": "£160m over ten years; first £80m allocated March 2025 (including £29m business support and £11.6m research and innovation). Expected to create over 2,000 jobs and unlock £175m. Do not add the site allocations to this figure.",
       "funding": "Government Investment Zone funding",
       "stage": "delivering",
-      "status": "Backed by Teesside University; supporting Middlesbrough's digital sector.",
+      "status": "Digital and creative Investment Zone with cluster areas in Middlesbrough and Hartlepool. Cabinet accepted it into the Investment Plan with £80m on 28 March 2025.",
       "status_date": "2026-07-27",
       "unknowns": "Sites and sector focus (verify).",
       "lat": 54.574,
@@ -2459,11 +2459,21 @@
         {
           "title": "TVCA: investment vision for Tees Valley",
           "url": "https://teesvalley-ca.gov.uk/news/creative-talent-industrial-strength-and-digital-growth-the-investment-vision-for-tees-valley/"
+        },
+        {
+          "title": "TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025)",
+          "url": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2025-03-28",
+          "change": "First £80m allocated; sector focus digital and creative.",
+          "source": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "tv-transport-plan",
@@ -12116,6 +12126,404 @@
           "date": "2026-11-30",
           "change": "Record added from the South Yorkshire Investment Zone prospectus.",
           "source": "https://invest.southyorkshire-ca.gov.uk/SCRInvest/media/PDF-library/The-South-Yorkshire-Investment-Zone.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [],
+      "value_gbp_m": 10,
+      "value_note": "£10m indicative Investment Zone allocation.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2025-03-28",
+      "sources": [
+        {
+          "title": "TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025)",
+          "url": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "id": "tv-house-of-fraser",
+      "name": "House of Fraser building, Middlesbrough",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "status": "Redevelopment into business and innovation space for the digital sector, on Linthorpe Road.",
+      "unknowns": "Developer and timetable. Marker is approximate.",
+      "lat": 54.5745,
+      "lng": -1.235,
+      "place": "Linthorpe Road, Middlesbrough",
+      "parent": "tv-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025).",
+          "source": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [],
+      "value_gbp_m": 3,
+      "value_note": "£3m indicative Investment Zone allocation.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2025-03-28",
+      "sources": [
+        {
+          "title": "TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025)",
+          "url": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "id": "tv-mands-middlesbrough",
+      "name": "Former Marks & Spencer building, Middlesbrough",
+      "themes": [
+        "innovation",
+        "culture"
+      ],
+      "status": "Redevelopment to support digital and creative sector growth.",
+      "unknowns": "Developer and timetable. Marker is approximate.",
+      "lat": 54.5752,
+      "lng": -1.2355,
+      "place": "Linthorpe Road, Middlesbrough",
+      "parent": "tv-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025).",
+          "source": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [
+        "Northern Studios",
+        "Production Village",
+        "Screen Industries Production Village"
+      ],
+      "value_gbp_m": 15,
+      "value_note": "£15m indicative Investment Zone allocation towards the expansion; the council's Production Village is £18.5m. Do not add these together.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2025-03-28",
+      "sources": [
+        {
+          "title": "TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025)",
+          "url": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "id": "tv-northern-studios",
+      "name": "Northern Studios and Screen Industries Production Village, Hartlepool",
+      "themes": [
+        "culture",
+        "growth"
+      ],
+      "status": "Expansion of the Northern Studios to support film and TV production, creating over 130 jobs.",
+      "unknowns": "Completion date. Marker is approximate.",
+      "lat": 54.686,
+      "lng": -1.213,
+      "place": "Hartlepool town centre",
+      "parent": "tv-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025).",
+          "source": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [
+        "Boho X",
+        "Boho"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Boho X is a £30m office building, taken over by games developer Double Eleven.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2025-03-28",
+      "sources": [
+        {
+          "title": "TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025)",
+          "url": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "id": "tv-boho-zone",
+      "name": "Boho Zone, Middlesbrough",
+      "themes": [
+        "innovation",
+        "culture"
+      ],
+      "status": "Middlesbrough's digital hub and an Investment Zone cluster area.",
+      "unknowns": "Further phases. Marker is approximate.",
+      "lat": 54.577,
+      "lng": -1.228,
+      "place": "Boho Zone, Middlesbrough",
+      "parent": "tv-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from TVCA: £80m to revive town centres and back business in digital and creative zones (March 2025).",
+          "source": "https://teesvalley-ca.gov.uk/news/80m-to-revive-town-centres-and-back-business-in-digital-and-creative-zones/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [
+        "Tees Central",
+        "Tees Marshalling Yards",
+        "Care and Health Innovation Zone"
+      ],
+      "value_gbp_m": null,
+      "value_note": "70ha former marshalling yards: 3,000 homes and 1m sq ft of employment and commercial space. The Care and Health Innovation Zone covers 110ha.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2026-06-01",
+      "sources": [
+        {
+          "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "id": "tv-tees-central",
+      "name": "Tees Central (Tees Marshalling Yards) and Care and Health Innovation Zone",
+      "themes": [
+        "housing",
+        "innovation",
+        "growth"
+      ],
+      "status": "A priority package in the draft Local Growth Plan: a new community between Stockton and Middlesbrough with new clinical facilities and a health innovation cluster.",
+      "unknowns": "Funding, partners and timetable. Marker is approximate.",
+      "lat": 54.56,
+      "lng": -1.27,
+      "place": "Tees Marshalling Yards, Thornaby",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [
+        "Darlington Economic Campus",
+        "DEC"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Includes a 45,000 sq ft STEM centre, grade A offices and a town centre residential quarter.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2026-06-01",
+      "sources": [
+        {
+          "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "id": "tv-darlington-economic-campus",
+      "name": "Darlington station quarter and Economic Campus",
+      "themes": [
+        "growth",
+        "housing",
+        "skills"
+      ],
+      "status": "'Tees Valley's Gateway' priority package: development within a mile of the £140m upgraded Darlington station, linked to the government's Darlington Economic Campus and the Science Park.",
+      "unknowns": "Sites, funding and timetable. Marker is approximate.",
+      "lat": 54.523,
+      "lng": -1.548,
+      "place": "Darlington town centre",
+      "parent": "tv-darlington-station",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-06-01",
+      "sources": [
+        {
+          "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "id": "tv-stockton-waterfront",
+      "name": "Stockton Waterfront Park",
+      "themes": [
+        "nature",
+        "growth"
+      ],
+      "status": "Waterfront park linking Stockton town centre to the Tees and on to North Thornaby, part of the care and health package.",
+      "unknowns": "Completion date and cost. Marker is approximate.",
+      "lat": 54.564,
+      "lng": -1.315,
+      "place": "Stockton town centre",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "pipeline",
+      "loc_precision": "site",
+      "status_date": "2026-06-01",
+      "sources": [
+        {
+          "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "id": "tv-middlesbrough-station",
+      "name": "Middlesbrough Station phase 3",
+      "themes": [
+        "transport"
+      ],
+      "status": "Third phase of the station redevelopment, adding a new platform; the first priority of the 'Digital Core' package.",
+      "unknowns": "Cost and timetable. Marker is approximate.",
+      "lat": 54.579,
+      "lng": -1.234,
+      "place": "Middlesbrough station",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [
+        "Middleton Grange",
+        "Innovation and Skills Quarter",
+        "Hartlepool Development Corporation"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2026-06-01",
+      "sources": [
+        {
+          "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "id": "tv-hartlepool-regeneration",
+      "name": "Hartlepool town centre regeneration (Creative Destination)",
+      "themes": [
+        "culture",
+        "housing",
+        "growth"
+      ],
+      "status": "'Creative Destination' priority package: Middleton Grange shopping centre, the Innovation and Skills Quarter, young professional housing in Gresham and Middlehaven, and an Eastern Gateway of hotels, led with Hartlepool Development Corporation.",
+      "unknowns": "Values and timetable. Marker is approximate.",
+      "lat": 54.685,
+      "lng": -1.21,
+      "place": "Hartlepool",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "tv",
+      "aliases": [
+        "SeAH Wind"
+      ],
+      "value_gbp_m": null,
+      "value_note": "4.5m sq ft offshore wind manufacturing area, served by the Steel River heavy-lift quay (45m quay, permission for a 400m extension).",
+      "funding": "",
+      "confidence": "high",
+      "type": "private_investment",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2026-06-01",
+      "sources": [
+        {
+          "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        }
+      ],
+      "id": "tv-seah-wind",
+      "name": "SeAH Wind monopile factory, Teesworks",
+      "themes": [
+        "energy",
+        "growth"
+      ],
+      "status": "Anchor tenant at Teesworks for offshore wind monopile manufacturing.",
+      "unknowns": "Production status. Marker is approximate.",
+      "lat": 54.598,
+      "lng": -1.13,
+      "place": "Teesworks, Redcar",
+      "parent": "tv-teesworks",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
         }
       ],
       "last_checked": "2026-11-30"

@@ -257,6 +257,22 @@
     ]
   },
   {
+    "slug": "tv-local-growth-plan-draft-2026",
+    "title": "Tees Valley Local Growth Plan, draft brochure",
+    "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf",
+    "dated": "June 2026",
+    "md5": "cb31299fd158e9789cd9e9ae668cbc69",
+    "pages": 82,
+    "used_by": [
+      "tv-tees-central",
+      "tv-darlington-economic-campus",
+      "tv-stockton-waterfront",
+      "tv-middlesbrough-station",
+      "tv-hartlepool-regeneration",
+      "tv-seah-wind"
+    ]
+  },
+  {
     "slug": "wm-growth-plan-2025",
     "title": "West Midlands Growth Plan",
     "url": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf",

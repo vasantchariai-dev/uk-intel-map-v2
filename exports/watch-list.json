@@ -2576,6 +2576,106 @@
           "type": "designation",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "tv-house-of-fraser",
+          "name": "House of Fraser building, Middlesbrough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-mands-middlesbrough",
+          "name": "Former Marks & Spencer building, Middlesbrough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-northern-studios",
+          "name": "Northern Studios and Screen Industries Production Village, Hartlepool",
+          "aliases": [
+            "Northern Studios",
+            "Production Village",
+            "Screen Industries Production Village"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-boho-zone",
+          "name": "Boho Zone, Middlesbrough",
+          "aliases": [
+            "Boho X",
+            "Boho"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-tees-central",
+          "name": "Tees Central (Tees Marshalling Yards) and Care and Health Innovation Zone",
+          "aliases": [
+            "Tees Central",
+            "Tees Marshalling Yards",
+            "Care and Health Innovation Zone"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "tv-darlington-economic-campus",
+          "name": "Darlington station quarter and Economic Campus",
+          "aliases": [
+            "Darlington Economic Campus",
+            "DEC"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "tv-stockton-waterfront",
+          "name": "Stockton Waterfront Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-middlesbrough-station",
+          "name": "Middlesbrough Station phase 3",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-hartlepool-regeneration",
+          "name": "Hartlepool town centre regeneration (Creative Destination)",
+          "aliases": [
+            "Middleton Grange",
+            "Innovation and Skills Quarter",
+            "Hartlepool Development Corporation"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-seah-wind",
+          "name": "SeAH Wind monopile factory, Teesworks",
+          "aliases": [
+            "SeAH Wind"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },

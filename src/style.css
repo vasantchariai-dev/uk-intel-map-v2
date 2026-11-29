@@ -116,6 +116,11 @@ label[for="moved-region"] { font-weight: bold; margin-right: 8px; }
 .swatch { border-color: #00876c; background: rgba(0, 135, 108, 0.2); }
 .swatch-watching { border-color: #e8630a; background: rgba(232, 99, 10, 0.12); }
 .fold { margin: 20px 0; }
+.explain { margin: 4px 0 14px; font-size: 15px; }
+.explain summary { color: #1d70b8; cursor: pointer; text-decoration: underline; }
+.explain ul { margin: 8px 0 0; padding-left: 20px; }
+.explain li { margin-bottom: 4px; }
+.row-region .row-meta + .row-meta { margin-top: 2px; }
 .fold summary { font-weight: bold; font-size: 18px; color: #1d70b8; cursor: pointer; padding: 6px 0; }
 .row-other { border-left: 8px solid #b1b4b6; padding-left: 12px; }
 .panel h2.section { margin-top: 32px; padding-top: 20px; border-top: 2px solid var(--black); }

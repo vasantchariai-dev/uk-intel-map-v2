@@ -161,6 +161,16 @@ test('other regions are listed in grey, zoomable and searchable', async () => {
   await page.close();
 });
 
+test('every region has sector strengths, and search finds a specialism', async () => {
+  const regions = JSON.parse(readFileSync('data/regions.json', 'utf8')).regions;
+  for (const r of regions) assert.ok(r.sectors.tiers.flatMap((t) => t.sectors).length >= 3, `${r.id} has too few sectors`);
+  const { page } = await open(1366, 768, '#region=gcr');
+  assert.match(await page.textContent('#panel-body .sectors'), /Photonics/);
+  await page.goto(url + '#view=list&q=photonics');
+  await page.waitForSelector('#panel-body [data-region="gcr"]');
+  await page.close();
+});
+
 test('on a phone the sheet starts at about a quarter of the screen', async () => {
   const { page } = await open(390, 844);
   const fraction = await page.evaluate(() => document.getElementById('panel').offsetHeight / document.getElementById('main').clientHeight);

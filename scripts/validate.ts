@@ -69,4 +69,4 @@ if (errors.length) {
   for (const e of errors) console.error('  - ' + e);
   process.exit(1);
 }
-console.log(`Valid: ${regions.length} priority regions, ${others.length} other regions, ${schemes.length} schemes, ${assets.length} assets. ${warnings.length} warning(s).`);
+console.log(`Valid: ${regions.filter((r) => r.tier === "priority").length} priority and ${regions.filter((r) => r.tier === "watching").length} watching regions, ${others.length} other regions, ${schemes.length} schemes, ${assets.length} assets. ${warnings.length} warning(s).`);

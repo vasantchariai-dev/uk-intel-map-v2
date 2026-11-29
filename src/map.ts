@@ -1,7 +1,7 @@
 import type * as GeoJSON from 'geojson';
 import maplibregl, { type StyleSpecification } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { assets, isMapped, regions, schemes } from './data';
+import { assets, isMapped, regionById, regions, schemes } from './data';
 import { ICON_PIXEL_RATIO, assetIcon, cpcIcon, schemeIcon, toImageData } from './icons';
 import { GROUP_COLOURS, REGION_COLOURS, STAGE_CLASS, TYPE_GROUP, assetIconName, isCpc, schemeIconName, type StageClass, type TypeGroup } from './labels';
 import { ASSET_KINDS } from './schema';
@@ -189,6 +189,9 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
     firstLabel,
   );
 
+  // Tier comes from the data, so moving a region between priority and watching needs no boundary rebuild.
+  for (const f of features) (f.properties as { tier?: string }).tier = regionById.get(f.properties.id)?.tier ?? 'priority';
+  const watching: maplibregl.ExpressionSpecification = ['==', ['get', 'tier'], 'watching'];
   map.addSource('regions', { type: 'geojson', data: regionData, promoteId: 'id' });
   map.addLayer(
     {
@@ -197,7 +200,7 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
       source: 'regions',
       paint: {
         'fill-color': regionColour,
-        'fill-opacity': ['case', state('selected'), 0.07, state('hover'), 0.36, state('dim'), 0.06, 0.2],
+        'fill-opacity': ['case', state('selected'), 0.07, state('hover'), 0.36, state('dim'), 0.06, watching, 0.09, 0.2],
       },
     },
     firstLabel,
@@ -207,11 +210,28 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
       id: 'region-line',
       type: 'line',
       source: 'regions',
+      filter: ['!', watching],
       layout: { 'line-join': 'round' },
       paint: {
         'line-color': regionColour,
         'line-width': ['case', state('selected'), 3.5, state('hover'), 3, 2],
         'line-opacity': ['case', state('dim'), 0.45, 1],
+      },
+    },
+    firstLabel,
+  );
+  map.addLayer(
+    {
+      id: 'region-line-watching',
+      type: 'line',
+      source: 'regions',
+      filter: watching,
+      layout: { 'line-join': 'round' },
+      paint: {
+        'line-color': regionColour,
+        'line-width': ['case', state('selected'), 3.5, state('hover'), 3, 2],
+        'line-opacity': ['case', state('dim'), 0.45, 1],
+        'line-dasharray': [2, 1.5],
       },
     },
     firstLabel,
@@ -310,7 +330,7 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
   for (const f of features) {
     const el = document.createElement('button');
     el.type = 'button';
-    el.className = 'region-label';
+    el.className = regionById.get(f.properties.id)?.tier === 'watching' ? 'region-label region-label-watching' : 'region-label';
     const count = schemes.filter((s) => s.region === f.properties.id && isMapped(s)).length;
     el.innerHTML = `${names.get(f.properties.id) ?? f.properties.name} <span class="count">${count}<span class="visually-hidden"> sites</span></span>`;
     el.style.setProperty('--region', REGION_COLOURS[f.properties.id]);

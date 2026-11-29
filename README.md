@@ -1,6 +1,6 @@
 # Regional growth intelligence map
 
-An interactive map of Connected Places Catapult's ten priority regions: their investment sites, region-wide programmes, and innovation and R&D assets. The briefs are in `CLAUDE.md` and `IMPROVE.md`.
+An interactive map of Connected Places Catapult's priority regions and the regions it is watching: their investment sites, region-wide programmes, and innovation and R&D assets. The briefs are in `CLAUDE.md` and `IMPROVE.md`.
 
 ## Run it
 
@@ -32,7 +32,7 @@ These files are the source of truth. The app fetches them when the page loads; n
 
 | File | What it holds |
 |---|---|
-| `data/regions.json` | The ten regions, their member councils, boundary source and National Wealth Fund partnership |
+| `data/regions.json` | The regions we track, each with a `tier` (`priority` or `watching`), member councils, boundary source, National Wealth Fund partnership, plans and prospectuses, and sector strengths |
 | `data/other-regions.json` | Non-priority regions shown in grey: other combined authorities, emerging authorities, and deal areas in Scotland, Wales and Northern Ireland. No scheme records. |
 | `data/schemes.json` | Schemes, each with sources, a change history and a last-checked date |
 | `data/assets.json` | Universities, Catapult sites and research centres |
@@ -40,6 +40,12 @@ These files are the source of truth. The app fetches them when the page loads; n
 Run `npm run validate` before every commit. It checks every record against the schemas in `src/schema.ts`, checks IDs are unique, checks every region exists and every record has a source, and warns when a status date is missing or more than 6 months old.
 
 Rules: every record needs a source; never invent figures, dates or locations; never delete a scheme; record every change in the scheme's `history`.
+
+## Priority and watching regions
+
+Each region in `data/regions.json` has a `tier`. Change it from `priority` to `watching` (or back) and rebuild: the map, list and compare view follow. No boundary rebuild is needed. A watching region is drawn with a dashed outline and listed separately.
+
+To add a region that is not yet in `data/regions.json`, add it there with its councils and run `npm run boundaries`.
 
 ## Scripts
 

@@ -39,6 +39,17 @@ export const imageSchema = z.object({
 const historySchema = z.array(z.object({ date: isoDate, change: z.string().min(1), source: z.url() }));
 
 export const DOCUMENT_KINDS = ['growth_plan', 'prospectus', 'transport_plan'] as const;
+/** Priority regions get full coverage; watching regions are tracked more lightly. */
+export const TIERS = ['priority', 'watching'] as const;
+
+const sectorSchema = z.object({ name: z.string().min(1), specialisms: z.array(z.string().min(1)), note: z.string() });
+/** Sectors each region has chosen, with the specialisms inside them, from its growth plan or public statements. */
+export const sectorsSchema = z.object({
+  basis: z.string().min(1),
+  sources: z.array(sourceSchema).min(1),
+  tiers: z.array(z.object({ label: z.string().min(1), sectors: z.array(sectorSchema).min(1) })).min(1),
+  checked: isoDate,
+});
 
 export const regionSchema = z.object({
   id: z.string().regex(/^[a-z]+$/),
@@ -59,6 +70,8 @@ export const regionSchema = z.object({
   ),
   /** What we looked for and could not find. */
   documents_gaps: z.string(),
+  tier: z.enum(TIERS),
+  sectors: sectorsSchema,
 });
 
 export const OTHER_GROUPS = ['established', 'emerging', 'devolved'] as const;

@@ -76,6 +76,14 @@ export function filterSchemes(f: Filters): Scheme[] {
   );
 }
 
+const sectorText = (r: Region) => r.sectors.tiers.flatMap((t) => t.sectors.flatMap((s) => [s.name, ...s.specialisms, s.note]));
+
+/** Priority and watching regions whose name or sector strengths match the search. */
+export function searchRegions(f: Filters): Region[] {
+  if (!f.q || schemeOnlyFilters(f) || f.catapults.length) return [];
+  return regions.filter((r) => (!f.regions.length || f.regions.includes(r.id)) && matches(f.q, [r.name, r.body, ...sectorText(r)]));
+}
+
 /** Other regions only appear in search results, never under filters. */
 export function searchOthers(f: Filters): OtherRegion[] {
   if (!f.q || schemeOnlyFilters(f) || f.catapults.length || f.regions.length) return [];

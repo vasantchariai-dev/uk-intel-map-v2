@@ -74,19 +74,32 @@ export function renderOverview(): string {
   const row = (r: Region) => {
     const inRegion = schemesIn(r.id);
     const sites = inRegion.filter(isMapped).length;
-    const atRisk = inRegion.filter((s) => s.stage === 'at_risk').length;
-    const counts = [plural(sites, 'site'), `${inRegion.length - sites} region-wide`, plural(assetsIn(r.id).length, 'asset')];
-    const chips = [atRisk ? `<span class="chip chip-stage chip-at_risk">${atRisk} at risk</span>` : '', r.nwf_partnership ? nwfChip('NWF partner') : ''].filter(Boolean);
+    const wide = inRegion.length - sites;
+    const counts = [
+      plural(sites, 'investment site'),
+      `${wide} region-wide ${wide === 1 ? 'programme' : 'programmes'}`,
+      plural(assetsIn(r.id).length, 'innovation asset'),
+    ];
+    const topSectors = r.sectors.tiers.flatMap((t) => t.sectors.map((x) => x.name)).slice(0, 3);
     return `<li><button type="button" class="row row-region" data-region="${r.id}" style="--region:${REGION_COLOURS[r.id]}">
       <span class="row-name">${esc(r.name)}</span>
-      <span class="row-meta">${esc(r.nation)} · ${counts.join(' · ')}${chips.length ? ' · ' + chips.join(' ') : ''}</span>
+      <span class="row-meta">${esc(r.type)}, ${esc(r.nation)}${r.nwf_partnership ? ' · ' + nwfChip('NWF partner') : ''}</span>
+      <span class="row-meta">Sectors: ${topSectors.map(esc).join('; ')}</span>
+      <span class="row-meta">${counts.join(' · ')}</span>
     </button></li>`;
   };
   const priority = regions.filter((r) => r.tier === 'priority');
   const watching = regions.filter((r) => r.tier === 'watching');
   return `<h2 tabindex="-1">Priority regions (${priority.length})</h2>
-    <p class="lede">Choose a region on the map or in this list to see its sector strengths, investment sites, region-wide programmes and innovation assets.</p>
-    <p class="hint">${schemes.length} schemes (${mapped} on the map, ${schemes.length - mapped} region-wide) and ${assets.length} universities, Catapult sites and research centres.</p>
+    <p class="lede">Choose a region on the map or in this list to open its full profile: what to watch, sector strengths, plans and the schemes we track.</p>
+    <details class="explain"><summary>What the numbers mean</summary>
+      <ul>
+        <li><strong>Investment sites:</strong> schemes with a location, shown as markers on the map (${mapped} in all).</li>
+        <li><strong>Region-wide programmes:</strong> funds, programmes, strategies and powers that cover the whole area, so have no marker (${schemes.length - mapped} in all).</li>
+        <li><strong>Innovation assets:</strong> universities, Catapult sites and research centres (${assets.length} in all).</li>
+        <li><strong>Sectors:</strong> the first three sectors the region names in its growth plan.</li>
+      </ul>
+    </details>
     ${list(priority.map(row))}
     ${watching.length ? `<h2 class="section">Regions we’re watching (${watching.length})</h2>
     <p class="hint">Tracked more lightly. Shown on the map in orange.</p>
@@ -395,7 +408,7 @@ export function renderCompare(): string {
   return `<h2 tabindex="-1">Compare regions</h2>
     <p class="hint">Counts come from the scheme register. Investment Zone values are headline figures and overlap with the sites inside each zone, so they must not be added up. “Value unresolved” means sources disagree.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table class="compare">
-      <thead><tr><th scope="col">Region</th><th scope="col">Tier</th><th scope="col">Schemes</th><th scope="col">At risk</th><th scope="col">Investment Zone</th><th scope="col">Freeport</th>
+      <thead><tr><th scope="col">Region</th><th scope="col">Tier</th><th scope="col">Schemes</th><th scope="col">Schemes at risk</th><th scope="col">Investment Zone</th><th scope="col">Freeport</th>
       <th scope="col">Mayoral development corporation or zone</th><th scope="col">National Wealth Fund partnership</th><th scope="col">Catapult sites</th><th scope="col">First innovation programme on record</th><th scope="col">Watch notes</th></tr></thead>
       <tbody>${rows.join('')}</tbody>
     </table></div>`;

@@ -279,7 +279,7 @@ function buildLegend() {
     <h3>Stage (shape)</h3><ul>${stages.join('')}
       <li><span class="halo-key" style="--c:${GROUP_COLOURS.policy}"></span>Soft halo: covers an area</li></ul>
     <h3>Innovation and R&amp;D assets</h3><ul>${kinds.join('')}<li>${img(cpcIcon(), 20)}Connected Places Catapult</li></ul>
-    <h3>Regions</h3><ul><li><span class="swatch swatch-priority"></span>Priority region (own colour)</li><li><span class="swatch swatch-other"></span>Other region</li></ul>
+    <h3>Regions</h3><ul><li><span class="swatch swatch-priority"></span>Priority region (green)</li><li><span class="swatch swatch-watching"></span>Region we’re watching (orange)</li><li><span class="swatch swatch-other"></span>Other region</li></ul>
     <h3>Layers</h3>
     <label><input type="checkbox" id="toggle-catapults" checked /> Catapult network</label>
     <label><input type="checkbox" id="toggle-assets" checked /> Universities and research centres</label>

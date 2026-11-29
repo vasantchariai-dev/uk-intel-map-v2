@@ -1,18 +1,11 @@
 import type { Asset, AssetKind, Scheme, SchemeType, Stage } from './schema';
 
 // Colour-blind-safe palette (Paul Tol, muted), one colour per region.
-export const REGION_COLOURS: Record<string, string> = {
-  sy: '#332288',
-  wm: '#882255',
-  em: '#117733',
-  wy: '#aa4499',
-  yny: '#999933',
-  tv: '#cc6677',
-  ne: '#44aa99',
-  gcr: '#0077bb',
-  bel: '#ee7733',
-  ccr: '#661100',
-};
+// One colour per tier, matching the Local Growth team's own map: green for
+// priority regions, orange for regions we are watching.
+export const TIER_COLOURS = { priority: '#00876c', watching: '#e8630a' } as const;
+/** Filled in from the data when it loads, so a tier change needs no code change. */
+export const REGION_COLOURS: Record<string, string> = {};
 
 // Nine scheme types shown in seven colours: the three policy types share one.
 export type TypeGroup = 'designation' | 'capital_project' | 'private_investment' | 'transport' | 'fund' | 'programme' | 'policy';

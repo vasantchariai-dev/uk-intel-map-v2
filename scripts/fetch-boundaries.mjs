@@ -6,6 +6,7 @@ const BASE = 'https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services
 const LAYERS = [
   { service: 'Local_Authority_Districts_DEC_2025_Boundaries_UK_BGC', fields: 'LAD25CD,LAD25NM', out: 'lad25_uk_bgc.geojson' },
   { service: 'Combined_Authorities_December_2025_Boundaries_EN_BGC', fields: 'CAUTH25CD,CAUTH25NM', out: 'cauth25_en_bgc.geojson' },
+  { service: 'Counties_and_Unitary_Authorities_December_2025_Boundaries_UK_BGC', fields: 'CTYUA25CD,CTYUA25NM', out: 'ctyua25_uk_bgc.geojson' },
 ];
 
 async function fetchLayer({ service, fields, out }) {

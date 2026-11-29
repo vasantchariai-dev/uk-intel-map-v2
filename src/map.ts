@@ -1,7 +1,7 @@
 import type * as GeoJSON from 'geojson';
 import maplibregl, { type StyleSpecification } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { assets, isMapped, regions, schemes } from './data';
+import { assets, isMapped, regionById, regions, schemes } from './data';
 import { ICON_PIXEL_RATIO, assetIcon, cpcIcon, schemeIcon, toImageData } from './icons';
 import { GROUP_COLOURS, REGION_COLOURS, STAGE_CLASS, TYPE_GROUP, assetIconName, isCpc, schemeIconName, type StageClass, type TypeGroup } from './labels';
 import { ASSET_KINDS } from './schema';
@@ -62,6 +62,13 @@ function labelPoint(f: RegionFeature): [number, number] {
   const ys = largest.map((p) => p[1]);
   return [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
 }
+
+const LABEL_PLACEMENT: Record<string, { anchor: maplibregl.PositionAnchor; offset: [number, number] }> = {
+  lcr: { anchor: 'top-right', offset: [-6, 8] },
+  gm: { anchor: 'right', offset: [-4, -6] },
+  wy: { anchor: 'bottom', offset: [0, -2] },
+  sy: { anchor: 'left', offset: [18, 8] },
+};
 
 export interface MapHandlers {
   onRegion(id: string): void;
@@ -189,6 +196,9 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
     firstLabel,
   );
 
+  // Tier comes from the data, so moving a region between priority and watching needs no boundary rebuild.
+  for (const f of features) (f.properties as { tier?: string }).tier = regionById.get(f.properties.id)?.tier ?? 'priority';
+  const watching: maplibregl.ExpressionSpecification = ['==', ['get', 'tier'], 'watching'];
   map.addSource('regions', { type: 'geojson', data: regionData, promoteId: 'id' });
   map.addLayer(
     {
@@ -207,6 +217,22 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
       id: 'region-line',
       type: 'line',
       source: 'regions',
+      filter: ['!', watching],
+      layout: { 'line-join': 'round' },
+      paint: {
+        'line-color': regionColour,
+        'line-width': ['case', state('selected'), 3.5, state('hover'), 3, 2],
+        'line-opacity': ['case', state('dim'), 0.45, 1],
+      },
+    },
+    firstLabel,
+  );
+  map.addLayer(
+    {
+      id: 'region-line-watching',
+      type: 'line',
+      source: 'regions',
+      filter: watching,
       layout: { 'line-join': 'round' },
       paint: {
         'line-color': regionColour,
@@ -310,7 +336,7 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
   for (const f of features) {
     const el = document.createElement('button');
     el.type = 'button';
-    el.className = 'region-label';
+    el.className = regionById.get(f.properties.id)?.tier === 'watching' ? 'region-label region-label-watching' : 'region-label';
     const count = schemes.filter((s) => s.region === f.properties.id && isMapped(s)).length;
     el.innerHTML = `${names.get(f.properties.id) ?? f.properties.name} <span class="count">${count}<span class="visually-hidden"> sites</span></span>`;
     el.style.setProperty('--region', REGION_COLOURS[f.properties.id]);
@@ -318,7 +344,9 @@ export async function createMap(container: HTMLElement, handlers: MapHandlers, b
       e.stopPropagation();
       handlers.onRegion(f.properties.id);
     });
-    new maplibregl.Marker({ element: el }).setLngLat(labelPoint(f)).addTo(map);
+    // Labels round the Pennines would sit on top of each other, so a few are anchored to one side.
+    const place = LABEL_PLACEMENT[f.properties.id];
+    new maplibregl.Marker({ element: el, anchor: place?.anchor ?? 'center', offset: place?.offset ?? [0, 0] }).setLngLat(labelPoint(f)).addTo(map);
     // MapLibre labels every marker "Map marker"; the button's own text is the right name.
     el.removeAttribute('aria-label');
   }

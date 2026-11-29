@@ -41,7 +41,7 @@ sameVocab('catapult', assetsFile._meta.vocab.catapult, CATAPULTS);
 const regions = parseAll('region', regionSchema, regionsFile.regions);
 const schemes = parseAll('scheme', schemeSchema, schemesFile.schemes);
 const assets = parseAll('asset', assetSchema, assetsFile.assets);
-const others = parseAll('other region', otherRegionSchema, read('data/other-regions.json').regions);
+const others = parseAll('other region', otherRegionSchema, [...read('data/other-regions.json').regions, ...read('data/fill-councils.json').regions]);
 
 const regionIds = new Set(regions.map((r) => r.id));
 const ids = new Set<string>();
@@ -69,4 +69,4 @@ if (errors.length) {
   for (const e of errors) console.error('  - ' + e);
   process.exit(1);
 }
-console.log(`Valid: ${regions.length} priority regions, ${others.length} other regions, ${schemes.length} schemes, ${assets.length} assets. ${warnings.length} warning(s).`);
+console.log(`Valid: ${regions.filter((r) => r.tier === "priority").length} priority and ${regions.filter((r) => r.tier === "watching").length} watching regions, ${others.length} other regions, ${schemes.length} schemes, ${assets.length} assets. ${warnings.length} warning(s).`);

@@ -105,6 +105,18 @@ label[for="moved-region"] { font-weight: bold; margin-right: 8px; }
 .row-region { border-left: 8px solid var(--region); padding-left: 12px; }
 .row-region .row-name { font-size: 18px; }
 
+.chip.chip-tier { background: #0b0c0c; color: #fff; border-color: #0b0c0c; }
+.chip.chip-tier.chip-watching { background: #fff; color: var(--black); border: 2px dashed var(--black); }
+.sectors { margin: 8px 0 4px; }
+.sector-list { list-style: none; padding: 0; margin: 0 0 8px; }
+.sector-list > li { padding: 8px 0 8px 12px; border-left: 4px solid var(--border); margin-bottom: 8px; }
+.specialisms { margin: 4px 0 2px; padding-left: 20px; }
+.specialisms li { margin-bottom: 2px; }
+.sector-list .hint { margin: 4px 0 0; }
+.swatch { border-color: #00876c; background: rgba(0, 135, 108, 0.2); }
+.swatch-watching { border-color: #e8630a; background: rgba(232, 99, 10, 0.12); }
+.fold { margin: 20px 0; }
+.fold summary { font-weight: bold; font-size: 18px; color: #1d70b8; cursor: pointer; padding: 6px 0; }
 .row-other { border-left: 8px solid #b1b4b6; padding-left: 12px; }
 .panel h2.section { margin-top: 32px; padding-top: 20px; border-top: 2px solid var(--black); }
 .swatch { width: 22px; height: 14px; border: 2px solid #882255; background: rgba(136, 34, 85, 0.2); }

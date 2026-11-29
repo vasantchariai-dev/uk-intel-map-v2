@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Other regions shown on the map in grey: established combined authorities, emerging strategic authorities, and deal areas and joint committees in Scotland, Wales and Northern Ireland. They are not priority regions and carry no scheme records. Boundaries are built from member councils (ONS LAD December 2025). An entry with \"cauth\" is matched to the ONS combined authority of that name and its \"lads\" list is filled in by the boundary build. English areas with no agreed strategic authority are not shown.",
-    "last_checked": "2026-11-15",
+    "last_checked": "2026-11-29",
     "vocab": {
       "group": [
         "established",
@@ -11,60 +11,6 @@
     }
   },
   "regions": [
-    {
-      "id": "gm",
-      "name": "Greater Manchester",
-      "group": "established",
-      "type": "Combined authority",
-      "nation": "England",
-      "cauth": "Greater Manchester",
-      "status_note": "Established combined authority, in the ONS December 2025 boundary file.",
-      "unknowns": "",
-      "sources": [
-        {
-          "title": "ONS: Combined Authorities (December 2025) boundaries",
-          "url": "https://geoportal.statistics.gov.uk/"
-        }
-      ],
-      "confidence": "high",
-      "lads": [
-        "Bolton",
-        "Bury",
-        "Manchester",
-        "Oldham",
-        "Rochdale",
-        "Salford",
-        "Stockport",
-        "Tameside",
-        "Trafford",
-        "Wigan"
-      ]
-    },
-    {
-      "id": "lcr",
-      "name": "Liverpool City Region",
-      "group": "established",
-      "type": "Combined authority",
-      "nation": "England",
-      "cauth": "Liverpool City Region",
-      "status_note": "Established combined authority, in the ONS December 2025 boundary file.",
-      "unknowns": "",
-      "sources": [
-        {
-          "title": "ONS: Combined Authorities (December 2025) boundaries",
-          "url": "https://geoportal.statistics.gov.uk/"
-        }
-      ],
-      "confidence": "high",
-      "lads": [
-        "Halton",
-        "Knowsley",
-        "Liverpool",
-        "Sefton",
-        "St. Helens",
-        "Wirral"
-      ]
-    },
     {
       "id": "woe",
       "name": "West of England",
@@ -253,33 +199,6 @@
         "Wandsworth",
         "Westminster"
       ]
-    },
-    {
-      "id": "mk",
-      "name": "Milton Keynes",
-      "group": "established",
-      "type": "Unitary council",
-      "nation": "England",
-      "lads": [
-        "Milton Keynes"
-      ],
-      "status_note": "Milton Keynes City Council area. Shown because Connected Places Catapult is based here (Unity Place, 200 Grafton Gate, per the Catapult Network map). Budget 2026 (28 October 2026) names Bedford, Central Bedfordshire, Luton and Milton Keynes as places \"where there is broad agreement but not yet local consensus\" on a strategic authority.",
-      "unknowns": "No strategic authority is agreed for this area yet.",
-      "sources": [
-        {
-          "title": "ONS: Local Authority Districts (December 2025) boundaries",
-          "url": "https://geoportal.statistics.gov.uk/"
-        },
-        {
-          "title": "Catapult Network: map of locations",
-          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
-        },
-        {
-          "title": "GOV.UK: Budget 2026 (28 October 2026)",
-          "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html"
-        }
-      ],
-      "confidence": "high"
     },
     {
       "id": "bucks",

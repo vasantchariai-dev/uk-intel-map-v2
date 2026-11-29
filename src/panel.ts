@@ -1,4 +1,4 @@
-import { assets, assetsIn, childrenOf, isMapped, otherRegions, regionById, regions, schemeById, schemeOnlyFilters, schemes, schemesIn, type Filters } from './data';
+import { assets, assetsIn, childrenOf, isMapped, otherRegions, searchRegions, regionById, regions, schemeById, schemeOnlyFilters, schemes, schemesIn, type Filters } from './data';
 import {
   CONFIDENCE_HELP,
   KIND_LABELS,
@@ -71,7 +71,7 @@ function timeline(history: Scheme['history']): string {
 
 export function renderOverview(): string {
   const mapped = schemes.filter(isMapped).length;
-  const rows = regions.map((r) => {
+  const row = (r: Region) => {
     const inRegion = schemesIn(r.id);
     const sites = inRegion.filter(isMapped).length;
     const atRisk = inRegion.filter((s) => s.stage === 'at_risk').length;
@@ -81,16 +81,25 @@ export function renderOverview(): string {
       <span class="row-name">${esc(r.name)}</span>
       <span class="row-meta">${esc(r.nation)} · ${counts.join(' · ')}${chips.length ? ' · ' + chips.join(' ') : ''}</span>
     </button></li>`;
-  });
-  return `<h2 tabindex="-1">Priority regions</h2>
-    <p class="lede">Choose a region on the map or in this list to see its investment sites, region-wide programmes and innovation assets.</p>
+  };
+  const priority = regions.filter((r) => r.tier === 'priority');
+  const watching = regions.filter((r) => r.tier === 'watching');
+  return `<h2 tabindex="-1">Priority regions (${priority.length})</h2>
+    <p class="lede">Choose a region on the map or in this list to see its sector strengths, investment sites, region-wide programmes and innovation assets.</p>
     <p class="hint">${schemes.length} schemes (${mapped} on the map, ${schemes.length - mapped} region-wide) and ${assets.length} universities, Catapult sites and research centres.</p>
-    ${list(rows)}
+    ${list(priority.map(row))}
+    ${watching.length ? `<h2 class="section">Regions we’re watching (${watching.length})</h2>
+    <p class="hint">Tracked more lightly. Shown on the map in orange.</p>
+    ${list(watching.map(row))}` : ''}
     <h2 class="section">Other regions</h2>
-    <p class="hint">Shown in grey. Not priority regions, so they carry no scheme records. Choose one to zoom to it.</p>
+    <p class="hint">Shown in grey. Not priority or watching regions, so they carry no scheme records. Choose one to zoom to it.</p>
     ${OTHER_GROUPS.map((group) => {
       const items = otherRegions.filter((o) => o.group === group);
-      return `<h3>${GROUP_HEADINGS[group]} (${items.length})</h3>${list(items.map(otherRow))}`;
+      const block = `<h3>${GROUP_HEADINGS[group]} (${items.length})</h3>${list(items.map(otherRow))}`;
+      // The gap-fill list is long and carries no information, so it starts folded away.
+      return group === 'councils'
+        ? `<details class="fold"><summary>${GROUP_HEADINGS[group]} (${items.length})</summary><p class="hint">Councils not in any region above, shown in grey to complete the map.</p>${list(items.map(otherRow))}</details>`
+        : block;
     }).join('')}`;
 }
 
@@ -98,6 +107,7 @@ const GROUP_HEADINGS: Record<(typeof OTHER_GROUPS)[number], string> = {
   established: 'Established authorities in England',
   emerging: 'Emerging and proposed authorities in England',
   devolved: 'Deal areas and joint committees in Scotland, Wales and Northern Ireland',
+  councils: 'Other councils and counties',
 };
 
 function otherRow(o: OtherRegion): string {
@@ -134,9 +144,20 @@ function checks(legend: string, name: string, options: readonly (readonly [strin
 export const activeFilterCount = (f: Filters) =>
   f.regions.length + f.themes.length + f.types.length + f.stages.length + f.confidence.length + f.catapults.length + Number(f.unknowns) + Number(f.nwf);
 
+/** The sector lines that matched a search, so the row shows why the region came up. */
+function sectorHits(r: Region, q: string): string {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const hits: string[] = [];
+  for (const t of r.sectors.tiers)
+    for (const s of t.sectors)
+      for (const line of [s.name, ...s.specialisms]) if (words.some((w) => line.toLowerCase().includes(w))) hits.push(line);
+  return hits.length ? [...new Set(hits)].slice(0, 3).join('; ') : r.sectors.tiers.flatMap((t) => t.sectors.map((s) => s.name)).slice(0, 3).join('; ');
+}
+
 export function renderList(f: Filters, found: { schemes: Scheme[]; assets: Asset[] }, filtersOpen: boolean, others: OtherRegion[] = []): string {
   const active = activeFilterCount(f);
-  const total = found.schemes.length + found.assets.length + others.length;
+  const matchedRegions = searchRegions(f);
+  const total = found.schemes.length + found.assets.length + others.length + matchedRegions.length;
   const note = f.catapults.length
     ? 'Schemes are hidden while a Catapult filter is on.'
     : schemeOnlyFilters(f)
@@ -162,6 +183,7 @@ export function renderList(f: Filters, found: { schemes: Scheme[]; assets: Asset
     ${note ? `<p class="hint">${note}</p>` : ''}
     ${found.schemes.length ? `<h3>Schemes (${found.schemes.length})</h3>${list(found.schemes.map((s) => schemeRow(s, true)))}` : ''}
     ${found.assets.length ? `<h3>Innovation and R&amp;D assets (${found.assets.length})</h3>${list(found.assets.map((a) => assetRow(a, true)))}` : ''}
+    ${matchedRegions.length ? `<h3>Regions (${matchedRegions.length})</h3><p class="hint">Matched on name or sector strengths.</p>${list(matchedRegions.map((r) => `<li><button type="button" class="row row-region" data-region="${r.id}" style="--region:${REGION_COLOURS[r.id]}"><span class="row-name">${esc(r.name)}</span><span class="row-meta">${r.tier === 'priority' ? 'Priority region' : 'Watching'} · ${esc(sectorHits(r, f.q))}</span></button></li>`))}` : ''}
     ${others.length ? `<h3>Other regions (${others.length})</h3>${list(others.map(otherRow))}` : ''}
     ${total ? '' : '<p>Nothing matches. Search covers names, other names, places and status text.</p>'}`;
 }
@@ -181,6 +203,30 @@ export function toCsv(found: { schemes: Scheme[]; assets: Asset[] }): string {
 }
 
 // ---------- Region panel ----------
+
+const tierChip = (r: Region) =>
+  r.tier === 'priority' ? '<span class="chip chip-tier">Priority region</span>' : '<span class="chip chip-tier chip-watching">Watching</span>';
+
+function renderSectors(r: Region): string {
+  const s = r.sectors;
+  return `<section class="sectors" aria-labelledby="sectors-${r.id}">
+    <h3 id="sectors-${r.id}">Sector strengths</h3>
+    <p class="hint">${esc(s.basis)}</p>
+    ${s.tiers
+      .map(
+        (t) => `<h4>${esc(t.label)}</h4>
+      <ul class="sector-list">${t.sectors
+        .map(
+          (x) => `<li><strong>${esc(x.name)}</strong>${
+            x.specialisms.length ? `<ul class="specialisms">${x.specialisms.map((sp) => `<li>${esc(sp)}</li>`).join('')}</ul>` : ''
+          }${x.note ? `<p class="hint">${esc(x.note)}</p>` : ''}</li>`,
+        )
+        .join('')}</ul>`,
+      )
+      .join('')}
+    <p class="hint">Sources: ${s.sources.map((x) => external(x.url, x.title)).join('; ')}. Checked ${formatDate(s.checked)}.</p>
+  </section>`;
+}
 
 const DOCUMENT_HEADINGS: Record<(typeof DOCUMENT_KINDS)[number], string> = {
   growth_plan: 'Growth plans and economic strategies',
@@ -207,7 +253,7 @@ export function renderRegion(r: Region): string {
     <h2 tabindex="-1" class="region-heading" style="--region:${REGION_COLOURS[r.id]}">${esc(r.name)}</h2>
     <p class="lede">${esc(r.body)}</p>
     <p class="hint">${esc(r.type)} · ${esc(r.nation)} · ${plural(r.lads.length, 'council')}</p>
-    <p class="chips">${nwf ? nwfChip(`National Wealth Fund partner (wave ${nwf.wave})`) : '<span class="chip">No National Wealth Fund partnership</span>'}</p>
+    <p class="chips">${tierChip(r)} ${nwf ? nwfChip(`National Wealth Fund partner (wave ${nwf.wave})`) : '<span class="chip">No National Wealth Fund partnership</span>'}</p>
     ${nwf ? `<p class="hint">Strategic partnership ${nwf.wave === 1 ? 'launched' : 'agreed'} ${formatDate(nwf.agreed)}. ${external(nwf.source.url, 'Source')}</p>` : ''}
     <div class="inset">
       <h3>Boundary</h3>
@@ -215,6 +261,7 @@ export function renderRegion(r: Region): string {
       <p class="hint">${r.lads.map(esc).join(', ')}. Source: ${external(r.boundary_source.url, r.boundary_source.title)}</p>
     </div>
     ${r.watch_notes ? `<div class="inset"><h3>What to watch</h3><p>${esc(r.watch_notes)}</p></div>` : ''}
+    ${renderSectors(r)}
     <h3>Schemes by stage</h3>
     <p class="chips">${stageCounts.map(([stage, n]) => `<span class="chip chip-stage chip-${stage}">${STAGE_LABELS[stage]} ${n}</span>`).join(' ')}</p>
     <p class="hint">Main themes: ${topThemes.map(([t, n]) => `${t} (${n})`).join(', ')}.</p>
@@ -323,7 +370,7 @@ export function renderAsset(a: Asset, backLabel: string): string {
 
 export function renderCompare(): string {
   const yes = (label: string) => `<strong>Yes</strong><br /><span class="hint">${esc(label)}</span>`;
-  const rows = regions.map((r) => {
+  const rows = [...regions].sort((a, b) => (a.tier === b.tier ? 0 : a.tier === 'priority' ? -1 : 1)).map((r) => {
     const all = schemesIn(r.id);
     const zone = all.find((s) => /investment zone/i.test(s.name) && s.id.endsWith('investment-zone'));
     const freeport = all.find((s) => /freeport/i.test(s.name));
@@ -333,6 +380,7 @@ export function renderCompare(): string {
     const zoneValue = zone ? (zone.value_gbp_m != null ? formatValue(zone.value_gbp_m) : 'Value unresolved') : '';
     return `<tr>
       <th scope="row"><button type="button" class="link" data-region="${r.id}">${esc(r.name)}</button></th>
+      <td>${r.tier === 'priority' ? 'Priority' : 'Watching'}</td>
       <td class="num">${all.length}</td>
       <td class="num">${all.filter((s) => s.stage === 'at_risk').length}</td>
       <td>${zone ? yes(zoneValue) : 'No'}</td>
@@ -347,7 +395,7 @@ export function renderCompare(): string {
   return `<h2 tabindex="-1">Compare regions</h2>
     <p class="hint">Counts come from the scheme register. Investment Zone values are headline figures and overlap with the sites inside each zone, so they must not be added up. “Value unresolved” means sources disagree.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table class="compare">
-      <thead><tr><th scope="col">Region</th><th scope="col">Schemes</th><th scope="col">At risk</th><th scope="col">Investment Zone</th><th scope="col">Freeport</th>
+      <thead><tr><th scope="col">Region</th><th scope="col">Tier</th><th scope="col">Schemes</th><th scope="col">At risk</th><th scope="col">Investment Zone</th><th scope="col">Freeport</th>
       <th scope="col">Mayoral development corporation or zone</th><th scope="col">National Wealth Fund partnership</th><th scope="col">Catapult sites</th><th scope="col">First innovation programme on record</th><th scope="col">Watch notes</th></tr></thead>
       <tbody>${rows.join('')}</tbody>
     </table></div>`;

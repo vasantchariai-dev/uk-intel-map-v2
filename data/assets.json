@@ -53,7 +53,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "bel-asset-catalyst",
@@ -203,7 +203,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ccr-asset-catapult-satellite-applications-catapult-space-enterprise-lab-newport",
@@ -232,7 +232,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ccr-asset-catapult-semiconductor-catapult-newport",
@@ -261,7 +261,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ccr-asset-cardiff-metropolitan-university",
@@ -383,7 +383,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "em-asset-catapult-satellite-applications-catapult-leicester",
@@ -412,7 +412,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "em-asset-biocity-nottingham",
@@ -582,7 +582,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-catapult-nmis-advanced-forming-research-centre",
@@ -611,7 +611,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-catapult-nmis-digital-process-manufacturing-centre",
@@ -640,7 +640,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-catapult-nmis-scotland",
@@ -669,7 +669,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-catapult-offshore-renewable-energy-catapult-glasgow",
@@ -698,7 +698,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-catapult-satellite-applications-catapult-space-enterprise-lab-glasgow",
@@ -727,7 +727,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-catapult-semiconductor-catapult-glasgow",
@@ -756,7 +756,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "gcr-asset-technology-and-innovation-centre-university-of-strathclyde",
@@ -938,6 +938,396 @@
       "last_checked": "2026-11-14"
     },
     {
+      "id": "gm-asset-catapult-cpi-manchester",
+      "region": "gm",
+      "name": "CPI Manchester",
+      "kind": "catapult",
+      "catapult": "High Value Manufacturing",
+      "centre": "CPI",
+      "summary": "CPI Manchester heads up the Sustainable Materials Translational Research Centre, a partnership between the University of Manchester, High Value Manufacturing Catapult, and Rochdale Development Agency.",
+      "address": "No. 1 Circle Square 3 Symphony Park, Oxford Rd, Manchester, M1 7FS",
+      "nearby": false,
+      "nearby_note": "",
+      "established": null,
+      "students": null,
+      "website": "https://hvm.catapult.org.uk/",
+      "lat": 53.47288,
+      "lng": -2.23896,
+      "loc_source": "postcodes.io (centre of postcode M1 7FS)",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Catapult Network: map of locations",
+          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
+        }
+      ],
+      "confidence": "high",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "gm-asset-catapult-medicines-discovery-catapult-manchester",
+      "region": "gm",
+      "name": "Medicines Discovery Catapult, Manchester",
+      "kind": "catapult",
+      "catapult": "Medicines Discovery",
+      "centre": "",
+      "summary": "Medicines Discovery Catapult recently relaunched radiochemistry at the Wolfson Molecular Imaging Centre in Manchester, reopening a facility which was closed in 2020.",
+      "address": "Wolfson Molecular Imaging Centre 27 Palatine Rd, Withington, Manchester, M20 3LJ",
+      "nearby": false,
+      "nearby_note": "",
+      "established": null,
+      "students": null,
+      "website": "https://md.catapult.org.uk/",
+      "lat": 53.42822,
+      "lng": -2.23329,
+      "loc_source": "postcodes.io (centre of postcode M20 3LJ)",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Catapult Network: map of locations",
+          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
+        }
+      ],
+      "confidence": "high",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "gm-asset-manchester-metropolitan-university",
+      "region": "gm",
+      "name": "Manchester Metropolitan University",
+      "kind": "university",
+      "summary": "",
+      "established": 1842,
+      "students": null,
+      "website": "https://www.mmu.ac.uk/",
+      "lat": 53.47,
+      "lng": -2.24,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1888771"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "gm-asset-university-of-greater-manchester",
+      "region": "gm",
+      "name": "University of Greater Manchester",
+      "kind": "university",
+      "summary": "",
+      "established": 1982,
+      "students": 8740,
+      "website": "https://www.bolton.ac.uk/",
+      "lat": 53.57361,
+      "lng": -2.43583,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1683230"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "gm-asset-university-of-manchester",
+      "region": "gm",
+      "name": "University of Manchester",
+      "kind": "university",
+      "summary": "",
+      "established": 1824,
+      "students": null,
+      "website": "https://manchester.ac.uk",
+      "lat": 53.46611,
+      "lng": -2.23194,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q230899"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "gm-asset-university-of-salford",
+      "region": "gm",
+      "name": "University of Salford",
+      "kind": "university",
+      "summary": "",
+      "established": 1896,
+      "students": null,
+      "website": "http://www.salford.ac.uk/",
+      "lat": 53.48444,
+      "lng": -2.27139,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2738622"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-catapult-cpi-liverpool",
+      "region": "lcr",
+      "name": "CPI Liverpool",
+      "kind": "catapult",
+      "catapult": "High Value Manufacturing",
+      "centre": "CPI",
+      "summary": "CPI’s base at Liverpool Science Park, sits within the heart of Liverpool’s Knowledge Quarter.",
+      "address": "Liverpool Science Park Mount Pleasant, Great Orford St, Liverpool, L3 5TF",
+      "nearby": false,
+      "nearby_note": "",
+      "established": null,
+      "students": null,
+      "website": "https://hvm.catapult.org.uk/",
+      "lat": 53.40393,
+      "lng": -2.97123,
+      "loc_source": "postcodes.io (centre of postcode L3 5TF)",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Catapult Network: map of locations",
+          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
+        }
+      ],
+      "confidence": "high",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-catapult-mtc-liverpool",
+      "region": "lcr",
+      "name": "MTC Liverpool",
+      "kind": "catapult",
+      "catapult": "High Value Manufacturing",
+      "centre": "MTC",
+      "summary": "MTC facilities in Liverpool have access to some of the most advanced manufacturing equipment in the world, specialising in measuring human physical and emotional responses and behaviour when working with technology and advanced manufacturing processes.",
+      "address": "MTC Liverpool ic1, Liverpool Science Park, 131 Mount Pleasant, Liverpool, L3 5TF",
+      "nearby": false,
+      "nearby_note": "",
+      "established": null,
+      "students": null,
+      "website": "https://hvm.catapult.org.uk/",
+      "lat": 53.40393,
+      "lng": -2.97123,
+      "loc_source": "postcodes.io (centre of postcode L3 5TF)",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Catapult Network: map of locations",
+          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
+        }
+      ],
+      "confidence": "high",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-catapult-satellite-applications-catapult-space-enterprise-lab-daresbury",
+      "region": "lcr",
+      "name": "Satellite Applications Catapult: Space Enterprise Lab Daresbury",
+      "kind": "catapult",
+      "catapult": "Satellite Applications",
+      "centre": "Space Enterprise Lab",
+      "summary": "The Satellite Applications Catapult’s Space Enterprise Labs are local places for space innovation that are digitally inclusive.",
+      "address": "STFC, Daresbury Laboratory, Keckwick Lane, Daresbury, Warrington, WA4 4AD",
+      "nearby": false,
+      "nearby_note": "",
+      "established": null,
+      "students": null,
+      "website": "https://sa.catapult.org.uk/",
+      "lat": 53.34342,
+      "lng": -2.64121,
+      "loc_source": "postcodes.io (centre of postcode WA4 4AD)",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Catapult Network: map of locations",
+          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
+        }
+      ],
+      "confidence": "high",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-liverpool-hope-university",
+      "region": "lcr",
+      "name": "Liverpool Hope University",
+      "kind": "university",
+      "summary": "",
+      "established": 1844,
+      "students": 7885,
+      "website": "http://www.hope.ac.uk/",
+      "lat": 53.39146,
+      "lng": -2.89193,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1818020"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-liverpool-institute-for-performing-arts",
+      "region": "lcr",
+      "name": "Liverpool Institute for Performing Arts",
+      "kind": "university",
+      "summary": "",
+      "established": 1996,
+      "students": null,
+      "website": "http://www.lipa.ac.uk/",
+      "lat": 53.39957,
+      "lng": -2.97231,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1668871"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-liverpool-john-moores-university",
+      "region": "lcr",
+      "name": "Liverpool John Moores University",
+      "kind": "university",
+      "summary": "",
+      "established": 1823,
+      "students": null,
+      "website": "http://www.ljmu.ac.uk/",
+      "lat": 53.403,
+      "lng": -2.97,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1627967"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "lcr-asset-university-of-liverpool",
+      "region": "lcr",
+      "name": "University of Liverpool",
+      "kind": "university",
+      "summary": "",
+      "established": 1903,
+      "students": 28693,
+      "website": "https://liverpool.ac.uk/",
+      "lat": 53.406,
+      "lng": -2.967,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q499510"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "mk-asset-catapult-connected-places-catapult-milton-keynes",
+      "region": "mk",
+      "name": "Connected Places Catapult, Milton Keynes",
+      "kind": "catapult",
+      "catapult": "Connected Places",
+      "centre": "",
+      "summary": "The Pinnacle, a facility dedicated to spurring innovation in cities, is based in the heart of Milton Keynes with specialisms in 5G, green recovery and local resilience.",
+      "address": "Unity Place, 200 Grafton Gate, Milton Keynes MK9 1UP",
+      "nearby": false,
+      "nearby_note": "",
+      "established": null,
+      "students": null,
+      "website": "https://cp.catapult.org.uk/",
+      "lat": 52.03631,
+      "lng": -0.77254,
+      "loc_source": "postcodes.io (centre of postcode MK9 1UP)",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Catapult Network: map of locations",
+          "url": "https://catapult.org.uk/about-us/why-the-catapult-network/"
+        }
+      ],
+      "confidence": "high",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
+      "id": "mk-asset-the-open-university",
+      "region": "mk",
+      "name": "The Open University",
+      "kind": "university",
+      "summary": "",
+      "established": 1969,
+      "students": null,
+      "website": "http://www.open.ac.uk/",
+      "lat": 52.025,
+      "lng": -0.70556,
+      "loc_source": "Wikidata",
+      "loc_precision": "site",
+      "image": null,
+      "sources": [
+        {
+          "title": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2413375"
+        }
+      ],
+      "confidence": "medium",
+      "history": [],
+      "last_checked": "2026-11-29"
+    },
+    {
       "id": "ne-asset-catapult-cpi-national-formulation-centre",
       "region": "ne",
       "name": "CPI (National Formulation Centre)",
@@ -964,7 +1354,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-catapult-cpi-newcastle",
@@ -993,7 +1383,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-catapult-cpi-newton-aycliffe",
@@ -1022,7 +1412,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-catapult-cpi-sedgefield",
@@ -1051,7 +1441,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-catapult-digital-catapult-gateshead",
@@ -1080,7 +1470,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-catapult-offshore-renewable-energy-catapult-blyth",
@@ -1109,7 +1499,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-catapult-semiconductor-catapult-durham",
@@ -1138,7 +1528,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "ne-asset-netpark",
@@ -1356,7 +1746,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "sy-asset-catapult-amrc-sheffield",
@@ -1385,7 +1775,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "sy-asset-catapult-nmis-sheffield",
@@ -1414,7 +1804,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "sy-asset-catapult-nuclear-amrc-rotherham",
@@ -1443,7 +1833,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "sy-asset-advanced-wellbeing-research-centre",
@@ -1582,7 +1972,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "tv-asset-catapult-cpi-wilton",
@@ -1611,7 +2001,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "tv-asset-materials-processing-institute",
@@ -1719,7 +2109,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "wm-asset-catapult-energy-systems-catapult-birmingham",
@@ -1748,7 +2138,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "wm-asset-catapult-high-value-manufacturing-catapult-birmingham",
@@ -1777,7 +2167,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "wm-asset-catapult-mtc-coventry",
@@ -1806,7 +2196,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "wm-asset-catapult-wmg-coventry",
@@ -1835,7 +2225,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "wm-asset-birmingham-health-innovation-campus",
@@ -2122,7 +2512,7 @@
       ],
       "confidence": "high",
       "history": [],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-29"
     },
     {
       "id": "wy-asset-leeds-beckett-university",

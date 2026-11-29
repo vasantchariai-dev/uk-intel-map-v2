@@ -1703,6 +1703,95 @@
           "type": "fund",
           "stage": "delivering",
           "mapped": false
+        },
+        {
+          "id": "yny-olympia-park",
+          "name": "Olympia Park, Selby",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "yny-selby-station-gateway",
+          "name": "Selby Station Gateway",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-eggborough",
+          "name": "Former Eggborough Power Station",
+          "aliases": [
+            "Eggborough"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-gascoigne-wood",
+          "name": "Gascoigne Wood",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-maltkiln",
+          "name": "Maltkiln new settlement",
+          "aliases": [
+            "Maltkiln"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-middle-deepdale",
+          "name": "Middle Deepdale, Scarborough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-scarborough-business-park",
+          "name": "Scarborough Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-york-station-gateway",
+          "name": "York Station Gateway and capacity upgrades",
+          "aliases": [
+            "York Station Gateway"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-rail-innovation-hub",
+          "name": "Rail Innovation Hub, York Central",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-woodsmith",
+          "name": "Woodsmith polyhalite mine (Anglo American)",
+          "aliases": [
+            "Woodsmith Project",
+            "Woodsmith mine"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },

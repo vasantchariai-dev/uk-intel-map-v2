@@ -24,6 +24,15 @@
     ]
   },
   {
+    "slug": "brcd-annual-report-2023-24",
+    "title": "Belfast Region City Deal Annual Report 2023–24",
+    "url": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2023-24.pdf",
+    "dated": "2024",
+    "md5": "aabd2da8feb389df9c3c7a0ee9b28f68",
+    "pages": 22,
+    "used_by": []
+  },
+  {
     "slug": "brcd-annual-report-2024-25",
     "title": "Belfast Region City Deal Annual Report 2024–25",
     "url": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf",
@@ -365,6 +374,35 @@
       "wy-axiom",
       "wy-switch-490",
       "wy-castlegate"
+    ]
+  },
+  {
+    "slug": "yny-investment-strategy-2025",
+    "title": "York and North Yorkshire Combined Authority Investment Strategy",
+    "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/12/YNCYA-Investment-Strategy.pdf",
+    "dated": "December 2025",
+    "md5": "210e4b984b329e00175f07d01f806d76",
+    "pages": 20,
+    "used_by": []
+  },
+  {
+    "slug": "yny-local-growth-plan-2025",
+    "title": "York and North Yorkshire Local Growth Plan",
+    "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf",
+    "dated": "October 2025",
+    "md5": "96e175d464fbb249f99da9ac50ce6016",
+    "pages": 109,
+    "used_by": [
+      "yny-olympia-park",
+      "yny-selby-station-gateway",
+      "yny-eggborough",
+      "yny-gascoigne-wood",
+      "yny-maltkiln",
+      "yny-middle-deepdale",
+      "yny-scarborough-business-park",
+      "yny-york-station-gateway",
+      "yny-rail-innovation-hub",
+      "yny-woodsmith"
     ]
   },
   {

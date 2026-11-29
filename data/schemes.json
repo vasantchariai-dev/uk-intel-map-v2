@@ -13664,6 +13664,385 @@
         }
       ],
       "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "33ha.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-olympia-park",
+      "name": "Olympia Park, Selby",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "status": "Industrial and renewable energy development site in Selby.",
+      "unknowns": "Developer, value and timetable. Marker is approximate.",
+      "lat": 53.785,
+      "lng": -1.055,
+      "place": "Olympia Park, Barlby Road, Selby",
+      "parent": "yny-selby-growth-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "site",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-selby-station-gateway",
+      "name": "Selby Station Gateway",
+      "themes": [
+        "transport"
+      ],
+      "status": "Led by North Yorkshire Council: better walking and cycling around the station, junction improvements and an improved bus station.",
+      "unknowns": "Cost and completion date. Marker is approximate.",
+      "lat": 53.7826,
+      "lng": -1.0647,
+      "place": "Selby station",
+      "parent": "yny-selby-growth-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [
+        "Eggborough"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-eggborough",
+      "name": "Former Eggborough Power Station",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "status": "Brownfield redevelopment opportunity south of Selby named in the Local Growth Plan.",
+      "unknowns": "Owner plans, value and timetable. Marker is approximate.",
+      "lat": 53.712,
+      "lng": -1.129,
+      "place": "Eggborough, Selby",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-gascoigne-wood",
+      "name": "Gascoigne Wood",
+      "themes": [
+        "growth"
+      ],
+      "status": "Former mine site near Sherburn in Elmet, named as a brownfield growth opportunity in the Selby area.",
+      "unknowns": "Value and timetable. Marker is approximate.",
+      "lat": 53.778,
+      "lng": -1.239,
+      "place": "Gascoigne Wood, Sherburn in Elmet",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [
+        "Maltkiln"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-maltkiln",
+      "name": "Maltkiln new settlement",
+      "themes": [
+        "housing",
+        "transport"
+      ],
+      "status": "New settlement close to the Harrogate–York railway, supporting both economies.",
+      "unknowns": "Homes, value and timetable are not given in the Growth Plan. Marker is approximate.",
+      "lat": 53.985,
+      "lng": -1.335,
+      "place": "Near Cattal, between Harrogate and York",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Over 1,350 homes.",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-middle-deepdale",
+      "name": "Middle Deepdale, Scarborough",
+      "themes": [
+        "housing"
+      ],
+      "status": "Sustainable urban extension to Scarborough.",
+      "unknowns": "Phasing. Marker is approximate.",
+      "lat": 54.258,
+      "lng": -0.43,
+      "place": "Eastfield, Scarborough",
+      "parent": "yny-scarborough-mdz",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "delivering",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-scarborough-business-park",
+      "name": "Scarborough Business Park",
+      "themes": [
+        "growth"
+      ],
+      "status": "Employment location named in the Local Growth Plan; the plan notes a £59m site expansion in Scarborough.",
+      "unknowns": "Whether the £59m expansion is on this site. Marker is approximate.",
+      "lat": 54.255,
+      "lng": -0.415,
+      "place": "Scarborough Business Park, Eastfield",
+      "parent": "yny-scarborough-mdz",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [
+        "York Station Gateway"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "transport",
+      "stage": "delivering",
+      "loc_precision": "site",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-york-station-gateway",
+      "name": "York Station Gateway and capacity upgrades",
+      "themes": [
+        "transport"
+      ],
+      "status": "Station gateway works and capacity upgrades at York Station, with better rail connectivity to Scarborough and the coast (Local Growth Plan and Investment Strategy).",
+      "unknowns": "Network Rail scope and dates for the capacity upgrades. Marker is approximate.",
+      "lat": 53.958,
+      "lng": -1.093,
+      "place": "York station",
+      "parent": "yny-york-central",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "region": "yny",
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "high",
+      "type": "capital_project",
+      "stage": "proposed",
+      "loc_precision": "area",
+      "status_date": "2025-10-01",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "id": "yny-rail-innovation-hub",
+      "name": "Rail Innovation Hub, York Central",
+      "themes": [
+        "innovation"
+      ],
+      "status": "Exploring rail innovation, R&D and implementation with train operators, alongside a York Central Innovation Hub in a hub-and-spoke model.",
+      "unknowns": "Funding and partners. Marker is approximate.",
+      "lat": 53.962,
+      "lng": -1.1,
+      "place": "York Central",
+      "parent": "yny-york-central",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "id": "yny-woodsmith",
+      "region": "yny",
+      "name": "Woodsmith polyhalite mine (Anglo American)",
+      "aliases": [
+        "Woodsmith Project",
+        "Woodsmith mine"
+      ],
+      "type": "private_investment",
+      "themes": [
+        "growth",
+        "nature"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Over 1,000 high-value jobs (Local Growth Plan).",
+      "funding": "Anglo American",
+      "stage": "delivering",
+      "status": "Mine for the world's largest polyhalite resource, for low-carbon fertiliser. Anglo American is exploring opportunities for the product.",
+      "status_date": "2025-10-01",
+      "unknowns": "Current construction pace and production date are not given. Marker is approximate.",
+      "lat": 54.438,
+      "lng": -0.6,
+      "loc_precision": "site",
+      "place": "Woodsmith mine, near Whitby",
+      "sources": [
+        {
+          "title": "York and North Yorkshire Local Growth Plan (October 2025)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "confidence": "high",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from the Local Growth Plan.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2025/10/York-and-North-Yorkshire-Local-Growth-Plan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
     }
   ]
 }

@@ -24,6 +24,36 @@
     ]
   },
   {
+    "slug": "brcd-annual-report-2024-25",
+    "title": "Belfast Region City Deal Annual Report 2024–25",
+    "url": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf",
+    "dated": "September 2025",
+    "md5": "8a3e98f3daf5d8cae9f4e1ebd13b8344",
+    "pages": 33,
+    "used_by": [
+      "bel-brcd",
+      "bel-gii",
+      "bel-amic",
+      "bel-ireach",
+      "bel-belfast-stories",
+      "bel-cdht",
+      "bel-studio-ulster",
+      "bel-digital-twin",
+      "bel-andbc-hub",
+      "bel-i4c",
+      "bel-bangor-waterfront",
+      "bel-carrickfergus",
+      "bel-newry-city-centre",
+      "bel-royal-hillsborough",
+      "bel-gobbins",
+      "bel-mourne-gateway",
+      "bel-lagan-bridge",
+      "bel-newry-relief-road",
+      "bel-brt2",
+      "bel-challenge-fund"
+    ]
+  },
+  {
     "slug": "ccr-investment-vision-2025-10",
     "title": "Cardiff Capital Region Investment Vision",
     "url": "https://www.cardiffcapitalregion.wales/investment-hub/",

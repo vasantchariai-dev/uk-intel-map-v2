@@ -696,10 +696,12 @@
         },
         {
           "id": "bel-gii",
-          "name": "Global Innovation Institute (QUB)",
+          "name": "Momentum One Zero (Global Innovation Institute, QUB)",
           "aliases": [
             "GII",
-            "ECIT"
+            "ECIT",
+            "Momentum One Zero",
+            "M1.0"
           ],
           "type": "capital_project",
           "stage": "delivering",
@@ -764,6 +766,141 @@
             "BCRPP"
           ],
           "type": "governance",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "bel-cdht",
+          "name": "Centre for Digital Healthcare Technology (CDHT)",
+          "aliases": [
+            "CDHT"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-studio-ulster",
+          "name": "Studio Ulster",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "bel-digital-twin",
+          "name": "UK Digital Twin Centre",
+          "aliases": [
+            "Digital Twin Centre"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "bel-andbc-hub",
+          "name": "Ards and North Down Innovation Hub, Holywood",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "bel-i4c",
+          "name": "i4C Innovation and Cleantech Centre, Ballymena",
+          "aliases": [
+            "i4C"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-bangor-waterfront",
+          "name": "Bangor Waterfront",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-carrickfergus",
+          "name": "Carrickfergus Regeneration",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-newry-city-centre",
+          "name": "Newry City Centre Regeneration",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-royal-hillsborough",
+          "name": "Destination Royal Hillsborough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-gobbins",
+          "name": "The Gobbins Phase 2",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-mourne-gateway",
+          "name": "Mourne Mountains Gateway",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "bel-lagan-bridge",
+          "name": "Lagan Pedestrian and Cycle Bridge",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "bel-newry-relief-road",
+          "name": "Newry Southern Relief Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "bel-brt2",
+          "name": "Belfast Rapid Transit Phase 2",
+          "aliases": [
+            "BRT2",
+            "Glider extension"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": false
+        },
+        {
+          "id": "bel-challenge-fund",
+          "name": "City Deal digital Challenge Fund and Enabling Infrastructure",
+          "aliases": [
+            "Challenge Fund Programme",
+            "Augment the City",
+            "Enabling Infrastructure",
+            "5G Innovation Region",
+            "Digital Venture Fund"
+          ],
+          "type": "programme",
           "stage": "delivering",
           "mapped": false
         }

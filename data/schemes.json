@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Scheme register for the CPC regional intelligence map. One record per scheme. First compiled 14 November 2026 from board papers (read directly) and public sources (web).",
-    "last_checked": "2026-11-15",
+    "last_checked": "2026-11-30",
     "vocab": {
       "type": [
         "fund",
@@ -1896,12 +1896,12 @@
         "housing"
       ],
       "value_gbp_m": null,
-      "value_note": "2,500+ homes and a new central business district anchored by the Government Hub.",
+      "value_note": "£1.5bn GDV; 2,500 homes; 1m sq ft of commercial space on a 45ha brownfield site next to York station (Great North prospectus, May 2026). Earlier sources: 2,500+ homes and a central business district anchored by the Government Hub.",
       "funding": "Enterprise Zone business rates (to 2052); Homes England",
       "stage": "delivering",
       "status": "Approved in principle as a Mayoral Development Zone (non-statutory) by YNYCA Cabinet, July 2026.",
       "status_date": "2026-07-02",
-      "unknowns": "MDZ governance and funding.",
+      "unknowns": "MDZ governance and funding. Phase 1 reserved matters application submitted May 2026; decision not known.",
       "lat": 53.96,
       "lng": -1.096,
       "loc_precision": "site",
@@ -1914,11 +1914,21 @@
         {
           "title": "YNYCA: partners welcome three MDZs",
           "url": "https://yorknorthyorks-ca.gov.uk/partners-welcome-creation-of-three-mayoral-development-zones-to-drive-regeneration-across-region/"
+        },
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-05-07",
+          "change": "Added GDV and planning position from the Great North Investment Prospectus.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "yny-scarborough-mdz",
@@ -4047,10 +4057,10 @@
       "aliases": [
         "South Bank new town"
       ],
-      "value_gbp_m": null,
-      "value_note": "35,000 jobs and up to 13,000 homes. No investment value stated.",
+      "value_gbp_m": 1100,
+      "value_note": "£1.1bn GDV; 20,000 new homes; 3m sq ft of commercial space (Great North prospectus, May 2026). The West Yorkshire pipeline (March 2026) gave up to 13,000 homes and 35,000 jobs.",
       "funding": "",
-      "unknowns": "New Town decision; investment value. Marker is a geocode of Leeds Dock, inside the South Bank.",
+      "unknowns": "Homes figure differs between sources (13,000 in March 2026, 20,000 in May 2026). Outline Business Case outcome.",
       "confidence": "high",
       "id": "wy-leeds-south-bank",
       "region": "wy",
@@ -4061,8 +4071,8 @@
         "housing"
       ],
       "stage": "pipeline",
-      "status": "One of six nationally significant projects in the West Yorkshire pipeline. If selected as a \"New Town\", the project will continue to double the size of the city centre.",
-      "status_date": "2026-03-13",
+      "status": "Promoted in the Great North Investment Prospectus (May 2026): 258 hectares with capacity for over 20,000 homes and 3m sq ft of commercial space, potentially served by mass transit and a £500m station campus. New Town designation; Outline Business Case expected in autumn 2026. Planning approval granted for South Village.",
+      "status_date": "2026-05-07",
       "lat": 53.7912,
       "lng": -1.5332,
       "loc_precision": "area",
@@ -4071,6 +4081,10 @@
         {
           "title": "West Yorkshire Combined Authority: Infrastructure pipeline, March 2026",
           "url": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
         }
       ],
       "corridor": "Nationally significant projects (West Yorkshire pipeline)",
@@ -4079,9 +4093,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "date": "2026-05-07",
+          "change": "Updated from the Great North Investment Prospectus: New Town designation, 258ha, £1.1bn GDV.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
@@ -4249,6 +4268,936 @@
         }
       ],
       "last_checked": "2026-11-15"
+    },
+    {
+      "aliases": [
+        "Good Growth Fund",
+        "GM Integrated Pipeline",
+        "Integrated Pipeline"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Initial capacity of more than £1bn, including up to £150m of GMCA borrowing against future retained business rates. First allocation c.£400m, expected to unlock a further £1.3bn of investment, 2,945 homes and over 2 million sq ft of employment space. Do not add the site allocations to this figure: they come out of it.",
+      "funding": "GMCA, including borrowing against retained business rates; £300m ring-fenced by the Greater Manchester Pension Fund",
+      "unknowns": "Whether every recommendation was approved as written (the report is the recommendation, not the minutes). Final terms for each allocation follow due diligence. Outcome of the March 2026 allocations.",
+      "confidence": "high",
+      "id": "gm-good-growth-fund",
+      "region": "gm",
+      "name": "Greater Manchester Good Growth Fund",
+      "type": "fund",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "stage": "approved",
+      "status": "On 28 November 2025 the Combined Authority was asked to approve borrowing of up to £150m and indicative allocations to nine housing and nine employment schemes (£222.2m and £147.5m), subject to due diligence. Funding for Wythenshawe town centre, Stretford town centre phase 2, Prestwich Village housing and Rochdale Station Gardens was to be considered in March 2026. The Integrated Pipeline is organised around six Growth Locations.",
+      "status_date": "2025-11-28",
+      "lat": 53.48,
+      "lng": -2.24,
+      "loc_precision": "region",
+      "place": "Greater Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£34.1m indicative Good Growth Fund allocation (GMCA, November 2025); 622 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "The report says Victoria North is being considered as a nationally significant housing project. Total cost and timetable not given.",
+      "confidence": "high",
+      "id": "gm-victoria-north",
+      "name": "Victoria North",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £34.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Far East Consortium.",
+      "status_date": "2025-11-28",
+      "lat": 53.4889,
+      "lng": -2.2319,
+      "loc_precision": "area",
+      "place": "Victoria North, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£17m indicative Good Growth Fund allocation (GMCA, November 2025); 364 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-whitworth-street-west",
+      "name": "Whitworth Street West",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £17m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Glenbrook.",
+      "status_date": "2025-11-28",
+      "lat": 53.4743,
+      "lng": -2.2428,
+      "loc_precision": "site",
+      "place": "Whitworth Street West, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£16.3m indicative Good Growth Fund allocation (GMCA, November 2025); 126 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-postal-street",
+      "name": "Postal Street",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £16.3m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: This City.",
+      "status_date": "2025-11-28",
+      "lat": 53.4827,
+      "lng": -2.2314,
+      "loc_precision": "site",
+      "place": "Postal Street, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Prince's Gate"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£35.1m indicative Good Growth Fund allocation (GMCA, November 2025); 256 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Marker is a geocode of Oldham town centre. Total cost and timetable not given.",
+      "confidence": "high",
+      "id": "gm-princes-gate",
+      "name": "Prince's Gate phase 2, Oldham",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £35.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Muse.",
+      "status_date": "2025-11-28",
+      "lat": 53.5426,
+      "lng": -2.1114,
+      "loc_precision": "area",
+      "place": "Oldham town centre",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Adelphi Village",
+        "Salford Crescent"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£23.4m indicative Good Growth Fund allocation (GMCA, November 2025); 336 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-adelphi-village",
+      "name": "Adelphi Village build-to-rent, Salford Crescent",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £23.4m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: English Cities Fund.",
+      "status_date": "2025-11-28",
+      "lat": 53.484,
+      "lng": -2.2648,
+      "loc_precision": "site",
+      "place": "Adelphi Street, Salford",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£15m indicative Good Growth Fund allocation (GMCA, November 2025); 245 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-fletcher-street",
+      "name": "Fletcher Street, Stockport",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £15m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Progressive Living / Picture This.",
+      "status_date": "2025-11-28",
+      "lat": 53.4094,
+      "lng": -2.1583,
+      "loc_precision": "site",
+      "place": "Fletcher Street, Stockport",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£41.3m indicative Good Growth Fund allocation (GMCA, November 2025); 435 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Within the Stockport Mayoral Development Corporation boundary. Marker is a geocode of Stockport station. Total cost and timetable not given.",
+      "confidence": "high",
+      "id": "gm-stockport-8",
+      "name": "Stockport 8",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £41.3m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Muse.",
+      "status_date": "2025-11-28",
+      "lat": 53.4057,
+      "lng": -2.1624,
+      "loc_precision": "area",
+      "place": "Stockport town centre (Stockport MDC area)",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£26m indicative Good Growth Fund allocation (GMCA, November 2025); 382 homes. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-trafford-wharf",
+      "name": "Trafford Wharf",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £26m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Cole Waterhouse / Heim Global.",
+      "status_date": "2025-11-28",
+      "lat": 53.4711,
+      "lng": -2.3071,
+      "loc_precision": "site",
+      "place": "Trafford Wharf Road, Trafford",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Cottonworks",
+        "Cotton Works"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£14m indicative Good Growth Fund allocation (GMCA, November 2025); 179 homes; plus a separate £9.9m employment allocation for Cotton Works (80,000 sq ft). The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "The report lists two allocations to Heaton Group in Wigan: £14.0m for Cottonworks Block A (housing) and £9.9m for Cotton Works (employment). Marker is a geocode of Wigan North Western station.",
+      "confidence": "high",
+      "id": "gm-cottonworks-wigan",
+      "name": "Cottonworks Block A and Cotton Works, Wigan",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative housing allocation of £14m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Heaton Group.",
+      "status_date": "2025-11-28",
+      "lat": 53.5434,
+      "lng": -2.633,
+      "loc_precision": "area",
+      "place": "Wigan town centre",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£17.1m indicative Good Growth Fund allocation (GMCA, November 2025); 800,000 sq ft of employment space. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-wingates",
+      "name": "Wingates, Westhoughton",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £17.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Harworth Group.",
+      "status_date": "2025-11-28",
+      "lat": 53.558,
+      "lng": -2.5323,
+      "loc_precision": "site",
+      "place": "Wingates Industrial Estate, Westhoughton",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "corridor": "Northfold",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£6.8m indicative Good Growth Fund allocation (GMCA, November 2025); 34,455 sq ft of employment space; a separate £15m allocation towards a new travel hub. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-prestwich",
+      "name": "Prestwich Village",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £6.8m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Muse.",
+      "status_date": "2025-11-28",
+      "lat": 53.5304,
+      "lng": -2.296,
+      "loc_precision": "area",
+      "place": "Prestwich, Bury",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£22.1m indicative Good Growth Fund allocation (GMCA, November 2025); 81,354 sq ft of innovation and commercial space. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-upper-brook-street",
+      "name": "Upper Brook Street",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £22.1m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Property Alliance Group.",
+      "status_date": "2025-11-28",
+      "lat": 53.4699,
+      "lng": -2.2327,
+      "loc_precision": "site",
+      "place": "Upper Brook Street, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "corridor": "Central Growth Cluster (Oxford Road Corridor)",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Kendals",
+        "Kendal Milne"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£44m indicative Good Growth Fund allocation (GMCA, November 2025); 450,000 sq ft of employment space. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-kendals",
+      "name": "Kendals building",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £44m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Kendals Regeneration Ltd.",
+      "status_date": "2025-11-28",
+      "lat": 53.4817,
+      "lng": -2.2471,
+      "loc_precision": "site",
+      "place": "Kendal Milne building, Deansgate, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£13m indicative Good Growth Fund allocation (GMCA, November 2025); 92,000 sq ft of employment space. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-mayfield",
+      "name": "Mayfield",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £13m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Mayfield Partnership.",
+      "status_date": "2025-11-28",
+      "lat": 53.4748,
+      "lng": -2.2255,
+      "loc_precision": "area",
+      "place": "Mayfield Park, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Sister",
+        "ID Manchester"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£20m indicative Good Growth Fund allocation (GMCA, November 2025); 225,000 sq ft of innovation and commercial space. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Part of an Industrial Strategy Zone. Marker is a geocode of Sackville Street. Total cost and timetable not given.",
+      "confidence": "high",
+      "id": "gm-sister",
+      "name": "Sister (Manchester Innovation District)",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "commercialisation",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £20m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Bruntwood SciTech / University of Manchester.",
+      "status_date": "2025-11-28",
+      "lat": 53.4776,
+      "lng": -2.2381,
+      "loc_precision": "area",
+      "place": "Sackville Street, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "corridor": "Central Growth Cluster (Oxford Road Corridor)",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£7m indicative Good Growth Fund allocation (GMCA, November 2025); 121,000 sq ft in this allocation. The Great North prospectus gives c.£1bn GDV and 2m sq ft of advanced manufacturing, R&D, laboratory and office space. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "A science, innovation and manufacturing campus next to Manchester Airport. Marker is a geocode of Airport City. Total cost and timetable not given.",
+      "confidence": "high",
+      "id": "gm-mix-manchester",
+      "name": "MIX Manchester",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £7m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Mix Mcr JV.",
+      "status_date": "2025-11-28",
+      "lat": 53.359,
+      "lng": -2.2934,
+      "loc_precision": "area",
+      "place": "Manchester Airport",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        },
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "corridor": "Central Cluster",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Ashton-under-Lyne"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£7.6m indicative Good Growth Fund allocation (GMCA, November 2025); 197,000 sq ft. The allocation is GMCA's contribution, not the scheme's total value.",
+      "funding": "Greater Manchester Good Growth Fund (indicative, subject to due diligence)",
+      "unknowns": "Scheme stage, total cost and timetable are not given in the report. Final funding terms follow due diligence.",
+      "confidence": "high",
+      "id": "gm-ashton",
+      "name": "Ashton town centre strategic acquisitions",
+      "region": "gm",
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "Recommended for an indicative employment allocation of £7.6m from the Good Growth Fund on 28 November 2025, subject to due diligence. Developer: Tameside Council.",
+      "status_date": "2025-11-28",
+      "lat": 53.4865,
+      "lng": -2.0987,
+      "loc_precision": "area",
+      "place": "Ashton-under-Lyne",
+      "sources": [
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "parent": "gm-good-growth-fund",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Northern Gateway",
+        "Kingsway Business Park",
+        "Sustainable Materials and Manufacturing Centre",
+        "SMMC"
+      ],
+      "value_gbp_m": null,
+      "value_note": "GDV in excess of £1bn; 17m sq ft of employment space; 7,000 homes; 20,000 jobs (Great North Investment Prospectus, May 2026).",
+      "funding": "",
+      "unknowns": "Phasing and occupiers. Highway funding for the Northern Gateway is still being sought from government. Marker is a geocode of Kingsway Business Park.",
+      "confidence": "high",
+      "id": "gm-atom-valley",
+      "region": "gm",
+      "name": "Atom Valley",
+      "type": "designation",
+      "themes": [
+        "innovation",
+        "growth",
+        "housing"
+      ],
+      "stage": "delivering",
+      "status": "Advanced materials and manufacturing mega-cluster across sites including Kingsway and the Northern Gateway (Bury and Rochdale), with Mayoral Development Zone status. GMCA reports approval of the Northern Gateway Mayoral Development Corporation and work on highways, the Western Access scheme and a tram-train pathfinder linking Bury, Heywood, Rochdale and Oldham. Includes the Sustainable Materials and Manufacturing Centre.",
+      "status_date": "2026-05-07",
+      "lat": 53.6012,
+      "lng": -2.1256,
+      "loc_precision": "area",
+      "place": "Kingsway Business Park, Rochdale",
+      "sources": [
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "title": "GMCA, 28 November 2025: Greater Manchester Good Growth Fund (first allocations)",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/ieListDocuments.aspx?CId=136&MId=5868"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Runway Park",
+        "Rotherham Gateway",
+        "Sheffield Innovation Spine",
+        "Olympic Legacy Park",
+        "Bassingthorpe",
+        "Moorfoot",
+        "Attercliffe"
+      ],
+      "value_gbp_m": 1500,
+      "value_note": "£1.5bn GDV across six investment opportunities; nearly 20,000 jobs and a GVA uplift of more than £1.3bn (Great North prospectus, May 2026).",
+      "funding": "",
+      "unknowns": "Phasing and partners. Overlaps the South Yorkshire Investment Zone: do not add values together. Marker is a geocode of Attercliffe.",
+      "confidence": "high",
+      "id": "sy-don-valley-corridor",
+      "region": "sy",
+      "name": "Don Valley Corridor",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "innovation",
+        "housing"
+      ],
+      "stage": "pipeline",
+      "status": "Six opportunities linking Sheffield and Rotherham: R&D and lab space at the Sheffield Innovation Spine and Olympic Legacy Park; advanced manufacturing and defence at Runway Park (AMRC); mixed use at Rotherham Gateway next to the station; and housing at Bassingthorpe, Moorfoot and Attercliffe. Outline consent at Runway Park, the Olympic Legacy Park, the Innovation Spine and the housing sites.",
+      "status_date": "2026-05-07",
+      "lat": 53.3945,
+      "lng": -1.4315,
+      "loc_precision": "area",
+      "place": "Attercliffe, Sheffield",
+      "sources": [
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Liverpool Central",
+        "Knowledge Quarter Liverpool",
+        "KQ Liverpool",
+        "King's, Liverpool North Docks",
+        "Hemisphere"
+      ],
+      "value_gbp_m": 5000,
+      "value_note": "£5bn GDV; c.20,000 homes, alongside the 450-acre Knowledge Quarter innovation district (Great North prospectus, May 2026).",
+      "funding": "",
+      "unknowns": "Phasing and partners for Liverpool Central. Marker is a geocode of Liverpool Central station.",
+      "confidence": "high",
+      "id": "lcr-liverpool-central-kq",
+      "region": "lcr",
+      "name": "Liverpool Central, Knowledge Quarter and Mayoral Development Corporation",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "housing",
+        "innovation"
+      ],
+      "stage": "pipeline",
+      "status": "City centre regeneration around Liverpool Central station, gateway to Knowledge Quarter Liverpool (health, science and education), with housing-led development at Liverpool North Docks in a Mayoral Development Corporation area. Liverpool Central is at masterplanning stage; Hemisphere has planning consent and a main contractor; the first phase at King's is consented.",
+      "status_date": "2026-05-07",
+      "lat": 53.4042,
+      "lng": -2.9795,
+      "loc_precision": "area",
+      "place": "Liverpool Central station",
+      "sources": [
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "HIL"
+      ],
+      "value_gbp_m": 550,
+      "value_note": "£550m development; over 2,200 jobs and more than £1bn of economic benefits (Liverpool City Region Growth Plan).",
+      "funding": "",
+      "unknowns": "Funding and timetable. Status date is the file date of the Growth Plan. Marker is a geocode of the Knowledge Quarter.",
+      "confidence": "high",
+      "id": "lcr-health-innovation-liverpool",
+      "region": "lcr",
+      "name": "Health Innovation Liverpool",
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "commercialisation",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "status": "A cluster of clinicians, scientists and facilities within the Knowledge Quarter, building on strengths in infectious disease, diagnostics, clinical trials and public health.",
+      "status_date": "2025-10-13",
+      "lat": 53.4056,
+      "lng": -2.9692,
+      "loc_precision": "area",
+      "place": "Knowledge Quarter, Liverpool",
+      "sources": [
+        {
+          "title": "Liverpool City Region Growth Plan 2025–2035",
+          "url": "https://api.liverpoolcityregion-ca.gov.uk/wp-content/uploads/LCR-Growth-Plan-Full-Version.pdf"
+        }
+      ],
+      "parent": "lcr-liverpool-central-kq",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://api.liverpoolcityregion-ca.gov.uk/wp-content/uploads/LCR-Growth-Plan-Full-Version.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Tyne Clean Energy Park",
+        "Swans Energy Park",
+        "Neptune Energy Park",
+        "Battleship Wharf",
+        "Port of Sunderland"
+      ],
+      "value_gbp_m": 3000,
+      "value_note": "£3bn GDV (Great North prospectus, May 2026).",
+      "funding": "",
+      "unknowns": "Occupiers. Marker is a geocode of Walker Riverside on the Tyne.",
+      "confidence": "high",
+      "id": "ne-green-energy-corridor",
+      "region": "ne",
+      "name": "Green Energy Corridor",
+      "type": "capital_project",
+      "themes": [
+        "energy",
+        "growth"
+      ],
+      "stage": "delivering",
+      "status": "Offshore wind sites with deep-water quaysides inside the Investment Zone on the River Tyne and at Blyth: the 230-acre Tyne Clean Energy Park (consented), the 60-acre Swans and Neptune Energy Parks (progressing through planning and delivery) and 54 acres at Battleship Wharf. The Port of Sunderland adds 20+ acres for clean energy and circular economy uses.",
+      "status_date": "2026-05-07",
+      "lat": 54.977,
+      "lng": -1.5369,
+      "loc_precision": "area",
+      "place": "River Tyne",
+      "sources": [
+        {
+          "title": "The Great North Investment Prospectus (May 2026)",
+          "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "parent": "ne-investment-zone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added.",
+          "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
     }
   ]
 }

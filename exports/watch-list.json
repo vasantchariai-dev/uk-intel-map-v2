@@ -671,6 +671,22 @@
           "type": "strategy",
           "stage": "adopted",
           "mapped": false
+        },
+        {
+          "id": "sy-don-valley-corridor",
+          "name": "Don Valley Corridor",
+          "aliases": [
+            "Runway Park",
+            "Rotherham Gateway",
+            "Sheffield Innovation Spine",
+            "Olympic Legacy Park",
+            "Bassingthorpe",
+            "Moorfoot",
+            "Attercliffe"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
         }
       ]
     },
@@ -981,6 +997,20 @@
           "type": "programme",
           "stage": "business_case",
           "mapped": true
+        },
+        {
+          "id": "ne-green-energy-corridor",
+          "name": "Green Energy Corridor",
+          "aliases": [
+            "Tyne Clean Energy Park",
+            "Swans Energy Park",
+            "Neptune Energy Park",
+            "Battleship Wharf",
+            "Port of Sunderland"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },
@@ -1130,7 +1160,185 @@
       "id": "gm",
       "name": "Greater Manchester",
       "tier": "watching",
-      "schemes": []
+      "schemes": [
+        {
+          "id": "gm-good-growth-fund",
+          "name": "Greater Manchester Good Growth Fund",
+          "aliases": [
+            "Good Growth Fund",
+            "GM Integrated Pipeline",
+            "Integrated Pipeline"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "gm-victoria-north",
+          "name": "Victoria North",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-whitworth-street-west",
+          "name": "Whitworth Street West",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-postal-street",
+          "name": "Postal Street",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-princes-gate",
+          "name": "Prince's Gate phase 2, Oldham",
+          "aliases": [
+            "Prince's Gate"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-adelphi-village",
+          "name": "Adelphi Village build-to-rent, Salford Crescent",
+          "aliases": [
+            "Adelphi Village",
+            "Salford Crescent"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-fletcher-street",
+          "name": "Fletcher Street, Stockport",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-stockport-8",
+          "name": "Stockport 8",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-trafford-wharf",
+          "name": "Trafford Wharf",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-cottonworks-wigan",
+          "name": "Cottonworks Block A and Cotton Works, Wigan",
+          "aliases": [
+            "Cottonworks",
+            "Cotton Works"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-wingates",
+          "name": "Wingates, Westhoughton",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-prestwich",
+          "name": "Prestwich Village",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-upper-brook-street",
+          "name": "Upper Brook Street",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-kendals",
+          "name": "Kendals building",
+          "aliases": [
+            "Kendals",
+            "Kendal Milne"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-mayfield",
+          "name": "Mayfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-sister",
+          "name": "Sister (Manchester Innovation District)",
+          "aliases": [
+            "Sister",
+            "ID Manchester"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-mix-manchester",
+          "name": "MIX Manchester",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-ashton",
+          "name": "Ashton town centre strategic acquisitions",
+          "aliases": [
+            "Ashton-under-Lyne"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-atom-valley",
+          "name": "Atom Valley",
+          "aliases": [
+            "Northern Gateway",
+            "Kingsway Business Park",
+            "Sustainable Materials and Manufacturing Centre",
+            "SMMC"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        }
+      ]
     },
     {
       "id": "tv",
@@ -1208,7 +1416,32 @@
       "id": "lcr",
       "name": "Liverpool City Region",
       "tier": "watching",
-      "schemes": []
+      "schemes": [
+        {
+          "id": "lcr-liverpool-central-kq",
+          "name": "Liverpool Central, Knowledge Quarter and Mayoral Development Corporation",
+          "aliases": [
+            "Liverpool Central",
+            "Knowledge Quarter Liverpool",
+            "KQ Liverpool",
+            "King's, Liverpool North Docks",
+            "Hemisphere"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-health-innovation-liverpool",
+          "name": "Health Innovation Liverpool",
+          "aliases": [
+            "HIL"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Location check
 
-Checked 73 mapped schemes (site and area precision). Region-wide schemes are not on the map and are not checked.
+Checked 147 mapped schemes (site and area precision). Region-wide schemes are not on the map and are not checked.
 
 Rules: flag a site more than 2km from the Nominatim geocode of its `place`; flag any scheme more than 10km outside its region polygon.
 Coordinates in `data/schemes.json` have **not** been changed. A geocode of a town name gives the town centre, so a flag is a prompt to check, not proof of an error.
@@ -12,9 +12,15 @@ Coordinates in `data/schemes.json` have **not** been changed. A geocode of a tow
 | tv-teesworks | site | Redcar | 54.605, -1.12 | 54.6179, -1.0688 | 3.6 | inside | 3.6km from geocode |
 | gcr-amids | site | Inchinnan / Glasgow Airport, Renfrewshire | 55.878, -4.428 | 55.8594, -4.4248 | 2.1 | inside | 2.1km from geocode |
 
-## Place could not be geocoded (1)
+## Place could not be geocoded (7)
 
 - tv-nzt-power: "Teesworks, Redcar"
+- gm-stockport-8: "Stockport town centre (Stockport MDC area)"
+- gm-kendals: "Kendal Milne building, Deansgate, Manchester"
+- wm-coventry-cultural-gateway: "Former IKEA, Croft Road, Coventry"
+- wm-coventry-city-centre-north: "Coventry city centre north"
+- wy-lindley-moor-east: "M62 Junction 24, Huddersfield"
+- wy-switch-490: "Wakefield Europort, Normanton"
 
 ## Outside the region boundary by 10km or less (2)
 
@@ -23,11 +29,11 @@ Expected for some schemes, such as the Gigapark and the East Midlands Freeport a
 - wm-gigapark: 0.5km outside West Midlands
 - em-freeport: 3.3km outside East Midlands
 
-## Identical coordinates (0 groups)
+## Identical coordinates (1 group)
 
 These markers sit exactly on top of each other on the map. All remain reachable from the list.
 
-None.
+- wy-national-poetry-centre, wy-campus-reimagined
 
 ## All mapped schemes
 
@@ -106,3 +112,77 @@ None.
 | wy-bradford-city-village | area | Oastler Shopping Centre, Bradford | 53.7964, -1.7577 | 53.7964, -1.7577 | 0.0 | inside |  |
 | wy-wakefield-city-centre | area | Wakefield Cathedral | 53.683, -1.4968 | 53.6830, -1.4968 | 0.0 | inside |  |
 | wy-calderdale-garden-communities | area | Clifton, Brighouse | 53.7122, -1.7777 | 53.7122, -1.7777 | 0.0 | inside |  |
+| gm-victoria-north | area | Victoria North, Manchester | 53.4889, -2.2319 | 53.4889, -2.2319 | 0.0 | inside |  |
+| gm-whitworth-street-west | site | Whitworth Street West, Manchester | 53.4743, -2.2428 | 53.4743, -2.2428 | 0.0 | inside |  |
+| gm-postal-street | site | Postal Street, Manchester | 53.4827, -2.2314 | 53.4827, -2.2314 | 0.0 | inside |  |
+| gm-princes-gate | area | Oldham town centre | 53.5426, -2.1114 | 53.5420, -2.1137 | 0.2 | inside |  |
+| gm-adelphi-village | site | Adelphi Street, Salford | 53.484, -2.2648 | 53.4840, -2.2648 | 0.0 | inside |  |
+| gm-fletcher-street | site | Fletcher Street, Stockport | 53.4094, -2.1583 | 53.4094, -2.1583 | 0.0 | inside |  |
+| gm-stockport-8 | area | Stockport town centre (Stockport MDC area) | 53.4057, -2.1624 | not found | n/a | inside |  |
+| gm-trafford-wharf | site | Trafford Wharf Road, Trafford | 53.4711, -2.3071 | 53.4711, -2.3071 | 0.0 | inside |  |
+| gm-cottonworks-wigan | area | Wigan town centre | 53.5434, -2.633 | 53.5479, -2.7888 | 10.3 | inside |  |
+| gm-wingates | site | Wingates Industrial Estate, Westhoughton | 53.558, -2.5323 | 53.5580, -2.5323 | 0.0 | inside |  |
+| gm-prestwich | area | Prestwich, Bury | 53.5304, -2.296 | 53.5304, -2.2960 | 0.0 | inside |  |
+| gm-upper-brook-street | site | Upper Brook Street, Manchester | 53.4699, -2.2327 | 53.4699, -2.2327 | 0.0 | inside |  |
+| gm-kendals | site | Kendal Milne building, Deansgate, Manchester | 53.4817, -2.2471 | not found | n/a | inside |  |
+| gm-mayfield | area | Mayfield Park, Manchester | 53.4748, -2.2255 | 53.4748, -2.2255 | 0.0 | inside |  |
+| gm-sister | area | Sackville Street, Manchester | 53.4776, -2.2381 | 53.4764, -2.2362 | 0.2 | inside |  |
+| gm-mix-manchester | area | Manchester Airport | 53.359, -2.2934 | 53.3503, -2.2804 | 1.3 | inside |  |
+| gm-ashton | area | Ashton-under-Lyne | 53.4865, -2.0987 | 53.4865, -2.0987 | 0.0 | inside |  |
+| gm-atom-valley | area | Kingsway Business Park, Rochdale | 53.6012, -2.1256 | 53.6012, -2.1256 | 0.0 | inside |  |
+| sy-don-valley-corridor | area | Attercliffe, Sheffield | 53.3945, -1.4315 | 53.3945, -1.4315 | 0.0 | inside |  |
+| lcr-liverpool-central-kq | area | Liverpool Central station | 53.4042, -2.9795 | 53.4042, -2.9795 | 0.0 | inside |  |
+| lcr-health-innovation-liverpool | area | Knowledge Quarter, Liverpool | 53.4056, -2.9692 | 53.4056, -2.9692 | 0.0 | inside |  |
+| ne-green-energy-corridor | area | River Tyne | 54.977, -1.5369 | 54.9817, -1.7759 | 15.3 | inside |  |
+| wm-uk-central-gateway | area | East Birmingham | 52.48, -1.83 | 52.4781, -1.8288 | 0.2 | inside |  |
+| wm-friargate | site | Friargate, Coventry | 52.4018, -1.5137 | 52.4024, -1.5132 | 0.1 | inside |  |
+| wm-coventry-cultural-gateway | site | Former IKEA, Croft Road, Coventry | 52.411, -1.509 | not found | n/a | inside |  |
+| wm-coventry-city-centre-north | area | Coventry city centre north | 52.4135, -1.508 | not found | n/a | inside |  |
+| wm-coventry-vlr | area | Coventry | 52.408, -1.51 | 52.4082, -1.5105 | 0.0 | inside |  |
+| wm-metro-brierley-hill | area | Dudley town centre | 52.512, -2.081 | 52.4482, -2.0479 | 7.4 | inside |  |
+| wm-port-loop | site | Port Loop, Ladywood, Birmingham | 52.479, -1.925 | 52.4819, -1.9308 | 0.5 | inside |  |
+| wm-walsall-gateway | area | Walsall town centre | 52.586, -1.982 | 52.6303, -1.9689 | 5.0 | inside |  |
+| wy-one-city-park | site | One City Park, Bradford | 53.7955, -1.752 | 53.7917, -1.7553 | 0.5 | inside |  |
+| wy-esholt | area | Esholt, Bradford | 53.853, -1.724 | 53.8586, -1.7244 | 0.6 | inside |  |
+| wy-dean-clough | site | Dean Clough, Halifax | 53.7284, -1.8643 | 53.7284, -1.8643 | 0.0 | inside |  |
+| wy-copley-data-centre | area | Copley, Halifax | 53.7, -1.8711 | 53.7128, -1.8875 | 1.8 | inside |  |
+| wy-minster-view | area | Halifax Minster | 53.7232, -1.8538 | 53.7232, -1.8538 | 0.0 | inside |  |
+| wy-toothill-lane | area | Toothill, Rastrick | 53.6868, -1.7827 | 53.6868, -1.7827 | 0.0 | inside |  |
+| wy-kershaw-drive | area | Luddendenfoot | 53.7232, -1.9447 | 53.7232, -1.9447 | 0.0 | inside |  |
+| wy-new-waterfront | area | Huddersfield Narrow Canal, Huddersfield | 53.641, -1.786 | 53.6410, -1.7860 | 0.0 | inside |  |
+| wy-trinity-west | area | Trinity Street, Huddersfield | 53.6499, -1.793 | 53.6487, -1.7924 | 0.1 | inside |  |
+| wy-syngenta | area | Leeds Road, Huddersfield | 53.664, -1.76 | 53.6589, -1.7670 | 0.7 | inside |  |
+| wy-chidswell | area | Chidswell, Dewsbury | 53.7039, -1.5976 | 53.7039, -1.5976 | 0.0 | inside |  |
+| wy-lindley-moor-east | area | M62 Junction 24, Huddersfield | 53.663, -1.837 | not found | n/a | inside |  |
+| wy-whitehall-road | area | Whitehall Road, Cleckheaton | 53.7366, -1.7236 | 53.7366, -1.7236 | 0.0 | inside |  |
+| wy-bradley-park | area | Bradley, Huddersfield | 53.6818, -1.7846 | 53.6806, -1.7438 | 2.7 | inside |  |
+| wy-leeds-innovation-arc | area | Leeds city centre (north) | 53.804, -1.554 | 53.4110, -2.9951 | 104.6 | inside |  |
+| wy-elland-road | area | Elland Road, Leeds | 53.7779, -1.5722 | 53.7788, -1.5678 | 0.3 | inside |  |
+| wy-british-library-north | site | Temple Works, Leeds | 53.7897, -1.5534 | 53.7897, -1.5534 | 0.0 | inside |  |
+| wy-royal-armouries | site | Royal Armouries, Leeds | 53.7918, -1.5323 | 53.7918, -1.5323 | 0.0 | inside |  |
+| wy-national-poetry-centre | area | University of Leeds | 53.8067, -1.555 | 53.8066, -1.5558 | 0.1 | inside |  |
+| wy-east-of-otley | area | Otley | 53.9055, -1.68 | 53.9055, -1.6939 | 0.9 | inside |  |
+| wy-campus-reimagined | area | University of Leeds | 53.8067, -1.555 | 53.8066, -1.5558 | 0.1 | inside |  |
+| wy-capitol-park | area | Capitol Park, Tingley | 53.7375, -1.5763 | 53.7375, -1.5763 | 0.0 | inside |  |
+| wy-white-rose | area | White Rose Office Park, Leeds | 53.762, -1.5769 | 53.7620, -1.5769 | 0.0 | inside |  |
+| wy-skelton-grange | area | Skelton Grange, Leeds | 53.7682, -1.456 | 53.7682, -1.4560 | 0.0 | inside |  |
+| wy-nw-leeds-employment-hub | area | Leeds Bradford Airport | 53.86, -1.65 | 53.8667, -1.6568 | 0.9 | inside |  |
+| wy-east-leeds-extension | area | Whinmoor, Leeds | 53.83, -1.46 | 53.8361, -1.4560 | 0.7 | inside |  |
+| wy-thorpe-park | area | Thorpe Park, Leeds | 53.7949, -1.4248 | 53.7967, -1.4287 | 0.3 | inside |  |
+| wy-kirkgate-gateway | area | Kirkgate, Wakefield | 53.68, -1.492 | 53.6793, -1.4921 | 0.1 | inside |  |
+| wy-old-westgate-station | site | Westgate, Wakefield | 53.6826, -1.5045 | 53.6825, -1.4986 | 0.4 | inside |  |
+| wy-city-fields | area | City Fields, Wakefield | 53.6977, -1.4738 | 53.6977, -1.4738 | 0.0 | inside |  |
+| wy-havertop-lane | area | Havertop Lane, Featherstone | 53.6991, -1.3895 | 53.6978, -1.3860 | 0.3 | inside |  |
+| wy-langthwaite | area | Langthwaite Business Park, South Kirkby | 53.5934, -1.3089 | 53.5934, -1.3089 | 0.0 | inside |  |
+| wy-knottingley-park | area | Knottingley | 53.7092, -1.2383 | 53.7092, -1.2383 | 0.0 | inside |  |
+| wy-mountpark-ferrybridge | area | Ferrybridge | 53.717, -1.283 | 53.7107, -1.2752 | 0.9 | inside |  |
+| wy-axiom | area | M62 Junction 32, Glasshoughton | 53.71, -1.34 | 53.7128, -1.3390 | 0.3 | inside |  |
+| wy-switch-490 | area | Wakefield Europort, Normanton | 53.708, -1.4 | not found | n/a | inside |  |
+| wy-castlegate | area | M62 Junction 30 | 53.729, -1.472 | 53.7239, -1.4312 | 2.7 | inside |  |
+| gcr-skyrora | area | Cumbernauld, North Lanarkshire | 55.94, -3.95 | 55.9478, -3.9883 | 2.5 | inside |  |
+| gcr-sensor-semiconductors | area | University of Glasgow | 55.8721, -4.2882 | 55.8727, -4.2920 | 0.2 | inside |  |
+| gcr-laser-packaging | area | University of Glasgow | 55.873, -4.287 | 55.8727, -4.2920 | 0.3 | inside |  |
+| gcr-smtp | area | Old Kilpatrick, West Dunbartonshire | 55.924, -4.456 | 55.9261, -4.4617 | 0.4 | inside |  |
+| ccr-seren-studios | area | Cardiff | 51.5, -3.21 | 51.4817, -3.1792 | 3.0 | inside |  |
+| ccr-crown-business-park | area | Tredegar | 51.776, -3.24 | 51.7733, -3.2470 | 0.6 | inside |  |
+| ccr-uskmouth-bess | area | Uskmouth, Newport | 51.551, -2.971 | 51.5529, -2.9668 | 0.4 | inside |  |

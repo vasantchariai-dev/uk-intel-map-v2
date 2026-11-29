@@ -492,6 +492,44 @@
           "type": "governance",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "ccr-seren-studios",
+          "name": "Great Point Seren Studios",
+          "aliases": [
+            "Seren Studios"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-crown-business-park",
+          "name": "Crown Business Park, Tredegar",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-strategic-premises-fund",
+          "name": "Strategic Sites and Premises Fund",
+          "aliases": [
+            "Strategic Premises Fund"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ccr-uskmouth-bess",
+          "name": "Uskmouth battery energy storage",
+          "aliases": [
+            "Uskmouth"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
         }
       ]
     },
@@ -562,6 +600,69 @@
           "type": "transport",
           "stage": "business_case",
           "mapped": false
+        },
+        {
+          "id": "gcr-skyrora",
+          "name": "Spacecraft Manufacturing and Testing Centre (Skyrora)",
+          "aliases": [
+            "Skyrora"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "gcr-prism",
+          "name": "PRISM: Platform for Scaling Responsive Space Systems",
+          "aliases": [
+            "PRISM",
+            "Project PRISM"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": false
+        },
+        {
+          "id": "gcr-sensor-semiconductors",
+          "name": "Strategic investment in Glasgow's semiconductor sector for sensor technology",
+          "aliases": [
+            "Neuranics",
+            "Kelvin Nanotechnology",
+            "JWNC",
+            "James Watt Nanofabrication Centre"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gcr-laser-packaging",
+          "name": "Laser supply chain and advanced packaging",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gcr-ncasp",
+          "name": "National Centre for Advanced Semiconductor Packaging",
+          "aliases": [
+            "NCASP"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": false
+        },
+        {
+          "id": "gcr-smtp",
+          "name": "Maritime supply chain innovation at the Scottish Marine Technology Park",
+          "aliases": [
+            "Scottish Marine Technology Park",
+            "SMTP"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
         }
       ]
     },
@@ -652,6 +753,16 @@
           "type": "strategy",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "bel-place-partnership",
+          "name": "Belfast City and Region Place Partnership",
+          "aliases": [
+            "BCRPP"
+          ],
+          "type": "governance",
+          "stage": "delivering",
+          "mapped": false
         }
       ]
     },
@@ -1132,7 +1243,6 @@
           "id": "wy-leeds-innovation-village",
           "name": "Leeds Innovation Village and Old Medical School",
           "aliases": [
-            "Innovation Arc",
             "Old Medical School",
             "LGI"
           ],
@@ -1238,6 +1348,304 @@
             "Thornhills",
             "A641"
           ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-one-city-park",
+          "name": "One City Park, Bradford",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "wy-esholt",
+          "name": "Esholt, Bradford",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-dean-clough",
+          "name": "Dean Clough, Halifax",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-copley-data-centre",
+          "name": "Copley Data Centre, Calderdale",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "wy-minster-view",
+          "name": "Minster View, Halifax",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-toothill-lane",
+          "name": "Toothill Lane, Brighouse",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-kershaw-drive",
+          "name": "Kershaw Drive, Luddendenfoot",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-new-waterfront",
+          "name": "New Waterfront, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-trinity-west",
+          "name": "Trinity West plot 2, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-syngenta",
+          "name": "Syngenta campus land, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-chidswell",
+          "name": "Chidswell, Kirklees",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-lindley-moor-east",
+          "name": "Lindley Moor East, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-whitehall-road",
+          "name": "Whitehall Road, Cleckheaton",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-bradley-park",
+          "name": "Bradley Park, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-leeds-innovation-arc",
+          "name": "Leeds Innovation Arc",
+          "aliases": [],
+          "type": "designation",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-elland-road",
+          "name": "Elland Road, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-british-library-north",
+          "name": "British Library North, Temple Works, Leeds",
+          "aliases": [
+            "Temple Works"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-royal-armouries",
+          "name": "Royal Armouries Tiltyard, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-national-poetry-centre",
+          "name": "National Poetry Centre, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-east-of-otley",
+          "name": "East of Otley, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-campus-reimagined",
+          "name": "Campus Reimagined, University of Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "wy-capitol-park",
+          "name": "Capitol Park expansion, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-white-rose",
+          "name": "White Rose Office Park, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-skelton-grange",
+          "name": "Skelton Grange, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-nw-leeds-employment-hub",
+          "name": "North West Leeds Employment Hub",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-east-leeds-extension",
+          "name": "East Leeds Extension",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-thorpe-park",
+          "name": "Thorpe Park, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-kirkgate-gateway",
+          "name": "Kirkgate Neighbourhood Gateway, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-old-westgate-station",
+          "name": "Old Westgate Station, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-city-fields",
+          "name": "City Fields, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-havertop-lane",
+          "name": "Havertop Lane, Five Towns, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-langthwaite",
+          "name": "Langthwaite Grange extension, South Kirkby",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-knottingley-park",
+          "name": "Knottingley Park, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-mountpark-ferrybridge",
+          "name": "Mountpark Ferrybridge",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-axiom",
+          "name": "Axiom, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-switch-490",
+          "name": "Switch 490, Wakefield Europort",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-castlegate",
+          "name": "Castlegate, Wakefield",
+          "aliases": [],
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true

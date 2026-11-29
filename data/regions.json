@@ -230,6 +230,13 @@
           "url": "https://www.cardiffcapitalregion.wales/about-ccr/transport/",
           "dated": "Not dated",
           "note": ""
+        },
+        {
+          "kind": "prospectus",
+          "title": "Investment Vision",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/",
+          "dated": "October 2025",
+          "note": "Investment pipeline: Aberthaw, Investment Zone, Strategic Sites and Premises Fund. Direct PDF link not confirmed."
         }
       ],
       "documents_gaps": "",
@@ -392,7 +399,7 @@
           "note": ""
         }
       ],
-      "documents_gaps": "No current investment prospectus found.",
+      "documents_gaps": "No current investment prospectus found. The two Regional Projects of Scale are still unnamed.",
       "tier": "priority",
       "sectors": {
         "basis": "Glasgow City Region Economic Strategy (2021) and the Glasgow City Region Investment Zone.",
@@ -547,7 +554,7 @@
           "note": "In preparation. Replaces the Belfast Metropolitan Transport Plan 2015. Covers five councils, not Newry, Mourne and Down."
         }
       ],
-      "documents_gaps": "No region-wide growth plan or current investment guide found. The transport plan is still in preparation.",
+      "documents_gaps": "No region-wide growth plan found. A digital Belfast Region investment guide is being developed by the Place Partnership. The transport plan is still in preparation.",
       "tier": "priority",
       "sectors": {
         "basis": "Belfast Region City Deal growth sectors and Invest in Belfast key sector pages. There is no single region-wide growth plan.",
@@ -1421,6 +1428,13 @@
       },
       "documents": [
         {
+          "kind": "prospectus",
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf",
+          "dated": "May 2026",
+          "note": "Eight nationally significant opportunities and 40 investment-ready sites."
+        },
+        {
           "kind": "growth_plan",
           "title": "West Yorkshire Local Growth Plan (page)",
           "url": "https://www.westyorks-ca.gov.uk/about-us/our-vision-and-mission/local-growth-plan/",
@@ -1449,7 +1463,7 @@
           "note": "Covers the whole North."
         }
       ],
-      "documents_gaps": "The May 2026 investment prospectus was not found on the combined authority site.",
+      "documents_gaps": "",
       "tier": "watching",
       "sectors": {
         "basis": "West Yorkshire Local Growth Plan, priority one: regional specialisms and high-growth clusters.",

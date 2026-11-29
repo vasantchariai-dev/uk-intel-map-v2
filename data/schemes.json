@@ -1676,7 +1676,6 @@
       "region": "wy",
       "name": "Leeds Innovation Village and Old Medical School",
       "aliases": [
-        "Innovation Arc",
         "Old Medical School",
         "LGI"
       ],
@@ -1687,7 +1686,7 @@
         "growth"
       ],
       "value_gbp_m": null,
-      "value_note": "Old Medical School: 75,000 sq ft of innovation space by 2027. Wider Innovation Village 2.2m sq ft, part of £2bn Leeds Innovation Arc.",
+      "value_note": "Old Medical School: 75,000 sq ft of innovation space by 2027. Wider Innovation Village 2.2m sq ft, part of £2bn Leeds Innovation Arc. 5ha; 2.2m sq ft, including a 75,000 sq ft HealthTech hub at the Old Medical School (prospectus, May 2026).",
       "funding": "Investment Zone; HiVE Places / Scarborough Group International",
       "stage": "delivering",
       "status": "Old Medical School is the first scheme into delivery. New hospital delayed (national funding pushed to 2030); trust pursuing alternative delivery models.",
@@ -1705,6 +1704,10 @@
         {
           "title": "Leeds Teaching Hospitals: Innovation Village update",
           "url": "https://www.leedsth.nhs.uk/?p=57239"
+        },
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
       "confidence": "medium",
@@ -1716,8 +1719,15 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Leeds_General_Infirmary_2013-09-30_15-52-05.jpg",
         "date": "2013"
       },
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-05-13",
+          "change": "Linked to the Leeds Innovation Arc; site figures from the prospectus.",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30",
+      "parent": "wy-leeds-innovation-arc"
     },
     {
       "id": "wy-nhic-huddersfield",
@@ -1733,7 +1743,7 @@
         "commercialisation"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "NHIC: seven-acre site with permission for seven buildings (160,000 sq ft), two built. Gasworks Street: 6.8 acres. Station to Stadium: up to 30 acres of employment land (prospectus, May 2026).",
       "funding": "Investment Zone",
       "stage": "delivering",
       "status": "Kirklees Cabinet (24 March 2026) took forward land at Gasworks Street for health and life sciences employment within the Investment Zone.",
@@ -1751,6 +1761,10 @@
         {
           "title": "West Yorkshire Combined Authority: Infrastructure pipeline, March 2026",
           "url": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
       "confidence": "medium",
@@ -1759,9 +1773,14 @@
           "date": "2026-11-15",
           "change": "Listed as one of six nationally significant projects in the March 2026 pipeline.",
           "source": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "date": "2026-05-13",
+          "change": "Added site figures from the West Yorkshire Investment Prospectus.",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
-      "last_checked": "2026-11-15",
+      "last_checked": "2026-11-30",
       "corridor": "Nationally significant projects (West Yorkshire pipeline)"
     },
     {
@@ -1847,7 +1866,7 @@
         "commercialisation"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "Yorkshire Employment Hub: 4m sq ft, single units up to 2m sq ft (prospectus, May 2026).",
       "funding": "",
       "stage": "pipeline",
       "status": "Prime development sites at the A1(M)/M62 interchange, listed in the investment prospectus.",
@@ -1864,8 +1883,14 @@
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-05-13",
+          "change": "Added site figures from the West Yorkshire Investment Prospectus.",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "wy-lba-parkway",
@@ -2745,7 +2770,7 @@
         "growth"
       ],
       "value_gbp_m": null,
-      "value_note": "Figures conflict. £160m: the standard ten-year Investment Zone envelope, noted in our first compilation; no source page was re-read for it. £190m over ten years from the UK and Scottish governments (Renfrewshire Council). \"£500 million Investment Zone\" on Glasgow City Region's own partners page; our reading, not confirmed, is that this adds retained rates and leveraged investment. Up to £25m extra from Scottish Enterprise proposed; non-domestic rates retention worth up to £162m over 25 years.",
+      "value_note": "Figures conflict. £160m: the standard ten-year Investment Zone envelope, noted in our first compilation; no source page was re-read for it. £190m over ten years from the UK and Scottish governments (Renfrewshire Council). \"£500 million Investment Zone\" on Glasgow City Region's own partners page; our reading, not confirmed, is that this adds retained rates and leveraged investment. Up to £25m extra from Scottish Enterprise proposed; non-domestic rates retention worth up to £162m over 25 years. Reported as £190m over ten years in August 2026.",
       "funding": "UK and Scottish governments; Scottish Enterprise; retained non-domestic rates",
       "stage": "delivering",
       "status": "Advanced manufacturing: space, semiconductors, maritime. Six projects. Grant agreements to be executed Q3 2026/27. NDR retention sites at AMIDS/Airport, Glasgow Clyde and Eurocentral.",
@@ -2775,9 +2800,14 @@
           "date": "2026-11-15",
           "change": "Value set to unknown: sources give £160m, £190m and £500m.",
           "source": "https://glasgowcityregion.co.uk/who-we-are/partners/"
+        },
+        {
+          "date": "2026-08-01",
+          "change": "Six projects added as child records. Value reported as £190m (August 2026).",
+          "source": "https://www.renfrewshire.gov.uk/news/2026/tax-incentives-now-available-new-businesses-locating-amids-and-glasgow-airport"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "gcr-amids",
@@ -2797,8 +2827,8 @@
       "value_note": "112ha tax site; full AMIDS masterplan c.£100–150m.",
       "funding": "Tax reliefs; retained rates",
       "stage": "delivering",
-      "status": "Tax site designated from 26 February 2026.",
-      "status_date": "2026-03-16",
+      "status": "Investment Zone tax sites at AMIDS and Glasgow Airport (Renfrewshire) designated with effect from 26 February 2026; tax incentives now available to new businesses.",
+      "status_date": "2026-02-26",
       "unknowns": "",
       "lat": 55.878,
       "lng": -4.428,
@@ -2808,11 +2838,21 @@
         {
           "title": "Invest Glasgow: designation of Investment Zone tax site",
           "url": "https://www.investglasgow.com/resources/news/432-glasgow-city-region-welcomes-designation-of-investment-zone-tax-site"
+        },
+        {
+          "title": "Renfrewshire Council: tax incentives available at AMIDS and Glasgow Airport (2026)",
+          "url": "https://www.renfrewshire.gov.uk/news/2026/tax-incentives-now-available-new-businesses-locating-amids-and-glasgow-airport"
         }
       ],
       "confidence": "medium",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-02-26",
+          "change": "Tax sites designated from 26 February 2026.",
+          "source": "https://www.renfrewshire.gov.uk/news/2026/tax-incentives-now-available-new-businesses-locating-amids-and-glasgow-airport"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "gcr-lgf",
@@ -3370,7 +3410,7 @@
         "transport"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "CCR funding of £40m towards a wider £139m Cardiff Central investment (Investment Vision, October 2025).",
       "funding": "City Deal",
       "stage": "at_risk",
       "status": "Anticipated payment deferred pending resolution of outstanding financial matters.",
@@ -3384,6 +3424,10 @@
         {
           "title": "CCR CJC, 12 October 2026: Q1 performance report",
           "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/10/item-6-cardiff-capital-region-city-deal-202627-quarter-1-performance-report.pdf"
+        },
+        {
+          "title": "Cardiff Capital Region Investment Vision (October 2025)",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/"
         }
       ],
       "confidence": "high",
@@ -3395,8 +3439,14 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Cardiff_Central_station_(26526139271).jpg",
         "date": "2016"
       },
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2025-10-17",
+          "change": "Added funding from the Investment Vision.",
+          "source": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "ccr-northern-valleys",
@@ -3443,7 +3493,7 @@
         "energy"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "£36.4m initial CCR investment; ambition for a 500-acre green energy park with offshore wind, green hydrogen and storage (Investment Vision, October 2025).",
       "funding": "",
       "stage": "delivering",
       "status": "Action plan following an independent review of procurement; CJC inherited litigation liability from Cardiff Council.",
@@ -3457,11 +3507,21 @@
         {
           "title": "CCR CJC, 12 October 2026: Aberthaw action plan review",
           "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/10/item-10-aberthaw-procurement-action-plan-review.pdf"
+        },
+        {
+          "title": "Cardiff Capital Region Investment Vision (October 2025)",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/"
         }
       ],
       "confidence": "high",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2025-10-17",
+          "change": "Added figures from the Investment Vision.",
+          "source": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
@@ -4186,6 +4246,10 @@
         {
           "title": "The Great North Investment Prospectus (May 2026)",
           "url": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
       "corridor": "Nationally significant projects (West Yorkshire pipeline)",
@@ -4199,6 +4263,11 @@
           "date": "2026-05-07",
           "change": "Updated from the Great North Investment Prospectus: New Town designation, 258ha, £1.1bn GDV.",
           "source": "https://yorknorthyorks-ca.gov.uk/wp-content/uploads/2026/05/TGN-investment-prospectus.pdf"
+        },
+        {
+          "date": "2026-05-13",
+          "change": "Prospectus (May 2026) describes 200,000 sq m of offices and up to 13,000 homes, delivered 2026 to 2050.",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
       "last_checked": "2026-11-30"
@@ -4210,7 +4279,7 @@
         "Bradford new station"
       ],
       "value_gbp_m": null,
-      "value_note": "Up to 1,000 homes at City Village. No investment value stated.",
+      "value_note": "Up to 1,000 homes at City Village. No investment value stated. City Village: 25ha, up to 1,000 homes, developer English Cities Fund. Southern Gateway: 126ha, over 5,000 homes, around a new city centre station (prospectus, May 2026).",
       "funding": "",
       "unknowns": "Station location and timetable; investment value. Marker is a geocode of the Oastler Shopping Centre, in the City Village area.",
       "confidence": "high",
@@ -4234,6 +4303,10 @@
         {
           "title": "West Yorkshire Combined Authority: Infrastructure pipeline, March 2026",
           "url": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
       "corridor": "Nationally significant projects (West Yorkshire pipeline)",
@@ -4242,9 +4315,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "date": "2026-05-13",
+          "change": "Added site figures from the West Yorkshire Investment Prospectus.",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [],
@@ -4293,7 +4371,7 @@
         "A641"
       ],
       "value_gbp_m": null,
-      "value_note": "3,000 homes; 46,000 sq m of commercial floorspace; 1,300 jobs at Clifton Business Park. The A641 scheme is given as £75m on one page and £68m on another.",
+      "value_note": "3,000 homes; 46,000 sq m of commercial floorspace; 1,300 jobs at Clifton Business Park. The A641 scheme is given as £75m on one page and £68m on another. Clifton Business Park: 25ha, outline permission for up to 52,000 sq m, c.1,300 jobs. Garden communities: Woodhouse 1,200 homes, Thornhills 1,900 homes (prospectus, May 2026).",
       "funding": "",
       "unknowns": "A641 cost (£68m or £75m in the same document).",
       "confidence": "high",
@@ -4317,6 +4395,10 @@
         {
           "title": "West Yorkshire Combined Authority: Infrastructure pipeline, March 2026",
           "url": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
       "corridor": "Nationally significant projects (West Yorkshire pipeline)",
@@ -4325,9 +4407,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://www.westyorks-ca.gov.uk/media/2w2c5u0i/infrastructure-pipeline-march-2026.pdf"
+        },
+        {
+          "date": "2026-05-13",
+          "change": "Added site figures from the West Yorkshire Investment Prospectus.",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "id": "wm-lipf",
@@ -5614,6 +5701,1804 @@
           "date": "2026-11-30",
           "change": "Record added from the West Midlands Growth Plan.",
           "source": "https://growth.wmca.org.uk/assets/WestMidlandsGrowthPlan.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "56,403 sq ft of grade A offices; £22 per sq ft.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "complete",
+      "status_date": "2026-05-13",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-one-city-park",
+      "name": "One City Park, Bradford",
+      "themes": [
+        "growth"
+      ],
+      "status": "Built and available now: grade A offices over five floors with 859 sq m of ground floor retail or leisure space.",
+      "unknowns": "Occupancy not given. Marker is approximate.",
+      "lat": 53.7955,
+      "lng": -1.752,
+      "place": "One City Park, Bradford",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "73ha; c.100,000 sq m of employment floorspace (up to 1m sq ft) and 150 homes.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-esholt",
+      "name": "Esholt, Bradford",
+      "themes": [
+        "growth",
+        "innovation",
+        "nature"
+      ],
+      "status": "Former Yorkshire Water wastewater site with hybrid planning approval. Focus on environmental science and technology, R&D and circular economy, with the Universities of Bradford and Leeds. Developer: Keyland Developments.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.853,
+      "lng": -1.724,
+      "place": "Esholt, Bradford",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Plans for c.129,000 sq ft residential, 65,000 sq ft retail, 81,000 sq ft hotel and 27,000 sq ft office.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-dean-clough",
+      "name": "Dean Clough, Halifax",
+      "themes": [
+        "growth",
+        "housing",
+        "culture"
+      ],
+      "status": "Grade II listed mill complex already home to over 4,000 employees. Pre-application discussions with Calderdale Council and Historic England.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7284,
+      "lng": -1.8643,
+      "place": "Dean Clough, Halifax",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "275,000 sq ft on a 55-acre site, including 9.8 acres of expansion land.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "complete",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-copley-data-centre",
+      "name": "Copley Data Centre, Calderdale",
+      "themes": [
+        "growth"
+      ],
+      "status": "Operational campus of offices, data halls, warehousing and an energy centre, marketed for sale on behalf of Lloyds Banking Group.",
+      "unknowns": "Price and buyer not known. Marker is approximate.",
+      "lat": 53.7,
+      "lng": -1.8711,
+      "place": "Copley, Halifax",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "6.32 acres.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-minster-view",
+      "name": "Minster View, Halifax",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Residential and commercial site near Halifax Minster and the Piece Hall, due to go to market in May 2026, with phased delivery over 1 to 15 years.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7232,
+      "lng": -1.8538,
+      "place": "Halifax Minster",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "18.26 acres; units up to 162,000 sq ft.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-toothill-lane",
+      "name": "Toothill Lane, Brighouse",
+      "themes": [
+        "growth"
+      ],
+      "status": "Manufacturing and warehousing site near the M62, designated for employment in the Local Plan.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.6868,
+      "lng": -1.7827,
+      "place": "Toothill, Rastrick",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "3.23ha.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-kershaw-drive",
+      "name": "Kershaw Drive, Luddendenfoot",
+      "themes": [
+        "housing"
+      ],
+      "status": "Greenfield residential site five miles from Halifax.",
+      "unknowns": "Homes, value and timetable not given. Marker is approximate.",
+      "lat": 53.7232,
+      "lng": -1.9447,
+      "place": "Luddendenfoot",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "2.5 acres; previous outline approval for 190,000 sq ft of grade A offices.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-new-waterfront",
+      "name": "New Waterfront, Huddersfield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Available from summer 2027. Outline permission has expired.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.641,
+      "lng": -1.786,
+      "place": "Huddersfield Narrow Canal, Huddersfield",
+      "parent": "wy-nhic-huddersfield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "1.54 acres; outline permission for up to 197 apartments (or offices).",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-trinity-west",
+      "name": "Trinity West plot 2, Huddersfield",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Cleared gateway site with outline planning permission.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.6499,
+      "lng": -1.793,
+      "place": "Trinity Street, Huddersfield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Up to 20 acres of undeveloped land.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-syngenta",
+      "name": "Syngenta campus land, Huddersfield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Development-ready land inside Syngenta's secure manufacturing campus near M62 Junction 25, with utilities, CHP steam, laboratories and an Upper Tier COMAH rating.",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.664,
+      "lng": -1.76,
+      "place": "Leeds Road, Huddersfield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "1,535 homes and 1.3m sq ft of employment space; over 1,900 jobs.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-chidswell",
+      "name": "Chidswell, Kirklees",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Mixed-use site between the M1 and M62 with a resolution to approve outline planning permission, a local centre and a primary school.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7039,
+      "lng": -1.5976,
+      "place": "Chidswell, Dewsbury",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "15.6 acres; over 160,000 sq ft across 11 units.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-lindley-moor-east",
+      "name": "Lindley Moor East, Huddersfield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Enterprise Zone site by M62 Junction 24. Development due to start in 2026 with first units in 2027; the planning position is described both as secured and pending.",
+      "unknowns": "Planning status unclear in the prospectus. Marker is approximate.",
+      "lat": 53.663,
+      "lng": -1.837,
+      "place": "M62 Junction 24, Huddersfield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "58 acres; c.860,000 sq ft of employment space.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-whitehall-road",
+      "name": "Whitehall Road, Cleckheaton",
+      "themes": [
+        "growth"
+      ],
+      "status": "Greenfield site by M62 Junction 26, allocated in the Local Plan for precision engineering and advanced manufacturing.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7366,
+      "lng": -1.7236,
+      "place": "Whitehall Road, Cleckheaton",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "169 acres; c.1,958 homes.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-bradley-park",
+      "name": "Bradley Park, Huddersfield",
+      "themes": [
+        "housing"
+      ],
+      "status": "One of the largest housing allocations in the Kirklees Local Plan, mostly Council-owned. Planning and masterplanning under way.",
+      "unknowns": "Timeline to be confirmed. Marker is approximate.",
+      "lat": 53.6818,
+      "lng": -1.7846,
+      "place": "Bradley, Huddersfield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 2000,
+      "value_note": "£2bn development pipeline; 132ha; 200,000 sq m of innovation space and 3,000 homes.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "designation",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-leeds-innovation-arc",
+      "name": "Leeds Innovation Arc",
+      "themes": [
+        "innovation",
+        "growth",
+        "housing"
+      ],
+      "status": "A series of innovation neighbourhoods across the city centre around the universities, the planned hospitals and Nexus. Supplementary planning document adopted.",
+      "unknowns": "Phasing. Contains Leeds Innovation Village: do not add their values. Marker is approximate.",
+      "lat": 53.804,
+      "lng": -1.554,
+      "place": "Leeds city centre (north)",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "30+ acres of Council-owned land around the stadium.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-elland-road",
+      "name": "Elland Road, Leeds",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "status": "Stadium expansion has planning consent; a planning statement for the wider site has been published. Anchored by Leeds United.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7779,
+      "lng": -1.5722,
+      "place": "Elland Road, Leeds",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Temple Works"
+      ],
+      "value_gbp_m": null,
+      "value_note": "80,000 sq ft grade I listed building.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-british-library-north",
+      "name": "British Library North, Temple Works, Leeds",
+      "themes": [
+        "culture",
+        "innovation"
+      ],
+      "status": "Homes England in discussions to acquire Temple Works for a new British Library in the North, with wider mixed-use regeneration on Council land around it. Pre-planning.",
+      "unknowns": "Acquisition, cost and timetable not known.",
+      "lat": 53.7897,
+      "lng": -1.5534,
+      "place": "Temple Works, Leeds",
+      "parent": "wy-leeds-south-bank",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "3,500 sq m exhibition space and a 150-bed hotel.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-royal-armouries",
+      "name": "Royal Armouries Tiltyard, Leeds",
+      "themes": [
+        "culture",
+        "growth"
+      ],
+      "status": "Riverside conference and events facility at the Royal Armouries, opening 2031; pre-planning. Described as a catalyst for 6,000 homes.",
+      "unknowns": "Cost and funding not given.",
+      "lat": 53.7918,
+      "lng": -1.5323,
+      "place": "Royal Armouries, Leeds",
+      "parent": "wy-leeds-south-bank",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "250-seat auditorium plus workshops and conferencing.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-national-poetry-centre",
+      "name": "National Poetry Centre, Leeds",
+      "themes": [
+        "culture"
+      ],
+      "status": "Led by Simon Armitage with the University of Leeds, reusing a grade II listed building. Due 2028.",
+      "unknowns": "The prospectus does not name the building. Marker is a geocode of the university.",
+      "lat": 53.8067,
+      "lng": -1.555,
+      "place": "University of Leeds",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "30ha; 550 homes and 5ha of employment land for 450 jobs.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-east-of-otley",
+      "name": "East of Otley, Leeds",
+      "themes": [
+        "housing",
+        "transport"
+      ],
+      "status": "Mixed-use allocation including the East of Otley Relief Road and a primary school. Due 2030.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.9055,
+      "lng": -1.68,
+      "place": "Otley",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "41.5ha.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "proposed",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-campus-reimagined",
+      "name": "Campus Reimagined, University of Leeds",
+      "themes": [
+        "innovation",
+        "housing"
+      ],
+      "status": "The University's emerging masterplan framework, with the Council considering new public spaces and innovation space linking the campus to the city centre. Delivery over 5 to 20 years.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.8067,
+      "lng": -1.555,
+      "place": "University of Leeds",
+      "parent": "wy-leeds-innovation-arc",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "95 acres; 1.11m sq ft of storage and distribution; c.1,890 jobs.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-capitol-park",
+      "name": "Capitol Park expansion, Leeds",
+      "themes": [
+        "growth"
+      ],
+      "status": "Planning permission granted July 2022, next to M62 Junction 28.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7375,
+      "lng": -1.5763,
+      "place": "Capitol Park, Tingley",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "525,000 sq ft; ambition for over 100,000 sq m including 12,077 sq m of new offices at Station Square.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-white-rose",
+      "name": "White Rose Office Park, Leeds",
+      "themes": [
+        "growth"
+      ],
+      "status": "Plans to double the footprint of the office park and shopping centre and reach carbon neutral status by 2030.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.762,
+      "lng": -1.5769,
+      "place": "White Rose Office Park, Leeds",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "48 acres; 250,000 sq ft industrial, a hyperscale data centre and a 100MW battery.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-skelton-grange",
+      "name": "Skelton Grange, Leeds",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "status": "Part of Microsoft's UK AI investment and a planned AI Opportunity Zone. Harworth has remediated 165 acres. Data centre construction to start 2027.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7682,
+      "lng": -1.456,
+      "place": "Skelton Grange, Leeds",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "36ha; at least 65,000 sq m of floorspace.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-nw-leeds-employment-hub",
+      "name": "North West Leeds Employment Hub",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "status": "Next to Leeds Bradford Airport, for advanced manufacturing in green and aviation technologies. Phased 10-year build assumed from 2028.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.86,
+      "lng": -1.65,
+      "place": "Leeds Bradford Airport",
+      "parent": "wy-lba-parkway",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "More than 4,000 homes over four quadrants.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "delivering",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-east-leeds-extension",
+      "name": "East Leeds Extension",
+      "themes": [
+        "housing"
+      ],
+      "status": "Red Hall: full application submitted. Whinmoor Fields: outline approved. Morwick Green: reserved matters approved, on site. Pendas Beck: outline submitted.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.83,
+      "lng": -1.46,
+      "place": "Whinmoor, Leeds",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Up to 1m sq ft including a 555,000 sq ft logistics hub; up to 450 homes.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "delivering",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-thorpe-park",
+      "name": "Thorpe Park, Leeds",
+      "themes": [
+        "growth",
+        "housing",
+        "transport"
+      ],
+      "status": "Latest phase announced by Scarborough Group; phased development under way. A new station with park and ride is proposed.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7949,
+      "lng": -1.4248,
+      "place": "Thorpe Park, Leeds",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "2.97 acres; 80 homes and 296 sq m of commercial space.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-kirkgate-gateway",
+      "name": "Kirkgate Neighbourhood Gateway, Wakefield",
+      "themes": [
+        "housing"
+      ],
+      "status": "Buildings acquired and demolished. Planning not yet submitted; 2026 to 2029.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.68,
+      "lng": -1.492,
+      "place": "Kirkgate, Wakefield",
+      "parent": "wy-wakefield-city-centre",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "43,055 sq ft; 110-room hotel and offices.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "site",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-old-westgate-station",
+      "name": "Old Westgate Station, Wakefield",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "status": "Led by ION Developments with Wakefield Council. Planning application not yet submitted; 2026 to 2029.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.6826,
+      "lng": -1.5045,
+      "place": "Westgate, Wakefield",
+      "parent": "wy-wakefield-city-centre",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "2.745m sq ft; 2,500 homes plus industrial units of 20,000 to 150,000 sq ft.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-city-fields",
+      "name": "City Fields, Wakefield",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "status": "Mixed-use development near M1 Junction 41, unlocked by the Wakefield Eastern Relief Road. Planning in process.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.6977,
+      "lng": -1.4738,
+      "place": "City Fields, Wakefield",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "15.8ha; 11 units totalling 49,200 sq m.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-havertop-lane",
+      "name": "Havertop Lane, Five Towns, Wakefield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Outline application for B2 and B8 uses awaiting decision. Developer: Marshalls.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.6991,
+      "lng": -1.3895,
+      "place": "Havertop Lane, Featherstone",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "9.7ha; outline permission for up to 27,000 sq m.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-langthwaite",
+      "name": "Langthwaite Grange extension, South Kirkby",
+      "themes": [
+        "growth"
+      ],
+      "status": "Combined Authority-owned former Enterprise Zone site, for advanced manufacturing, creative industries and supply chains.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.5934,
+      "lng": -1.3089,
+      "place": "Langthwaite Business Park, South Kirkby",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Three units of 39,900 to 45,700 sq ft.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-knottingley-park",
+      "name": "Knottingley Park, Wakefield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Detailed planning consent secured. Developer: Caddick.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.7092,
+      "lng": -1.2383,
+      "place": "Knottingley",
+      "parent": "wy-ferrybridge",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "5.24m sq ft site; units up to 620,000 sq ft; a 206,543 sq m data centre approved January 2025.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-mountpark-ferrybridge",
+      "name": "Mountpark Ferrybridge",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "status": "Outline permission for B2 and B8 uses on the former power station site, with power and rail freight access.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.717,
+      "lng": -1.283,
+      "place": "Ferrybridge",
+      "parent": "wy-ferrybridge",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "c.43ha; 5.14m sq ft site; units up to 220,000 sq ft; £15m Junction 32 upgrade.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-axiom",
+      "name": "Axiom, Wakefield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Hybrid planning permission granted (22/02485/HYB).",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.71,
+      "lng": -1.34,
+      "place": "M62 Junction 32, Glasshoughton",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "990,279 sq ft plot with a 490,118 sq ft cross-dock unit.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "delivering",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-switch-490",
+      "name": "Switch 490, Wakefield Europort",
+      "themes": [
+        "growth"
+      ],
+      "status": "Full planning consent for B8; site preparation under way, delivery within 12 months. Access to an inter-modal rail freight terminal.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.708,
+      "lng": -1.4,
+      "place": "Wakefield Europort, Normanton",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "2.1m sq ft site; units of 55,000 to 600,000 sq ft.",
+      "funding": "",
+      "confidence": "high",
+      "region": "wy",
+      "type": "capital_project",
+      "stage": "pipeline",
+      "status_date": "2026-05-13",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
+          "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "id": "wy-castlegate",
+      "name": "Castlegate, Wakefield",
+      "themes": [
+        "growth"
+      ],
+      "status": "Hybrid planning application validated for the employment site at M62 Junction 30.",
+      "unknowns": "Value and timetable not given in the prospectus. Marker is approximate.",
+      "lat": 53.729,
+      "lng": -1.472,
+      "place": "M62 Junction 30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
+          "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Skyrora"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "gcr",
+      "type": "capital_project",
+      "stage": "approved",
+      "status_date": "2026-08-19",
+      "parent": "gcr-investment-zone",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Glasgow City Region: Investment Zone gathers pace (projects)",
+          "url": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "id": "gcr-skyrora",
+      "name": "Spacecraft Manufacturing and Testing Centre (Skyrora)",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "status": "Investment Zone space project led by Skyrora in Cumbernauld. Reported as approved on 19 August 2026 (North Lanarkshire Council news).",
+      "unknowns": "Funding amount. The council news item was given in your list but not found online, so the approval is unverified. Marker is approximate (Drum Mains Park).",
+      "lat": 55.94,
+      "lng": -3.95,
+      "place": "Cumbernauld, North Lanarkshire",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Glasgow City Region: Investment Zone gathers pace (projects).",
+          "source": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "PRISM",
+        "Project PRISM"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "gcr",
+      "type": "capital_project",
+      "stage": "business_case",
+      "status_date": "2025-06-01",
+      "parent": "gcr-investment-zone",
+      "loc_precision": "region",
+      "sources": [
+        {
+          "title": "Glasgow City Region: Investment Zone gathers pace (projects)",
+          "url": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "id": "gcr-prism",
+      "name": "PRISM: Platform for Scaling Responsive Space Systems",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Shortlisted Investment Zone space project led by the University of Strathclyde from the Glasgow City Innovation District. Business case in development.",
+      "unknowns": "Funding amount and final approval. Location not stated: shown as region-wide.",
+      "lat": 55.86,
+      "lng": -4.25,
+      "place": "Glasgow City Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Glasgow City Region: Investment Zone gathers pace (projects).",
+          "source": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Neuranics",
+        "Kelvin Nanotechnology",
+        "JWNC",
+        "James Watt Nanofabrication Centre"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "gcr",
+      "type": "capital_project",
+      "stage": "business_case",
+      "status_date": "2025-06-01",
+      "parent": "gcr-investment-zone",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Glasgow City Region: Investment Zone gathers pace (projects)",
+          "url": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "id": "gcr-sensor-semiconductors",
+      "name": "Strategic investment in Glasgow's semiconductor sector for sensor technology",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Shortlisted Investment Zone semiconductor project led by Neuranics, Kelvin Nanotechnology and the University of Glasgow (James Watt Nanofabrication Centre). Business case in development.",
+      "unknowns": "Funding amount and final approval. Marker is a geocode of the University of Glasgow.",
+      "lat": 55.8721,
+      "lng": -4.2882,
+      "place": "University of Glasgow",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Glasgow City Region: Investment Zone gathers pace (projects).",
+          "source": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "gcr",
+      "type": "capital_project",
+      "stage": "business_case",
+      "status_date": "2025-06-01",
+      "parent": "gcr-investment-zone",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Glasgow City Region: Investment Zone gathers pace (projects)",
+          "url": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "id": "gcr-laser-packaging",
+      "name": "Laser supply chain and advanced packaging",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Shortlisted Investment Zone semiconductor project led by the University of Glasgow. Business case in development.",
+      "unknowns": "Funding amount and final approval. Marker is a geocode of the University of Glasgow.",
+      "lat": 55.873,
+      "lng": -4.287,
+      "place": "University of Glasgow",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Glasgow City Region: Investment Zone gathers pace (projects).",
+          "source": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "NCASP"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "gcr",
+      "type": "capital_project",
+      "stage": "business_case",
+      "status_date": "2025-06-01",
+      "parent": "gcr-investment-zone",
+      "loc_precision": "region",
+      "sources": [
+        {
+          "title": "Glasgow City Region: Investment Zone gathers pace (projects)",
+          "url": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "id": "gcr-ncasp",
+      "name": "National Centre for Advanced Semiconductor Packaging",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "status": "Shortlisted Investment Zone semiconductor project led by NMIS, the Compound Semiconductor Applications Catapult, Sivers Photonics and Alter Technology: a national scale-up centre with open-access equipment for photonics and power electronics. Business case in development.",
+      "unknowns": "Funding amount, final approval and location (not stated: shown as region-wide).",
+      "lat": 55.86,
+      "lng": -4.25,
+      "place": "Glasgow City Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Glasgow City Region: Investment Zone gathers pace (projects).",
+          "source": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Scottish Marine Technology Park",
+        "SMTP"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "gcr",
+      "type": "capital_project",
+      "stage": "business_case",
+      "status_date": "2025-06-01",
+      "parent": "gcr-investment-zone",
+      "loc_precision": "area",
+      "sources": [
+        {
+          "title": "Glasgow City Region: Investment Zone gathers pace (projects)",
+          "url": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "id": "gcr-smtp",
+      "name": "Maritime supply chain innovation at the Scottish Marine Technology Park",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "status": "Shortlisted Investment Zone maritime project led by the University of Strathclyde, Malin Group and West Dunbartonshire Council. Business case in development.",
+      "unknowns": "Funding amount and final approval. Marker is approximate.",
+      "lat": 55.924,
+      "lng": -4.456,
+      "place": "Old Kilpatrick, West Dunbartonshire",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Glasgow City Region: Investment Zone gathers pace (projects).",
+          "source": "https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Seren Studios"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£12m CCR senior loan; 257,000 sq ft studio complex; 400 to 750 jobs.",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ccr",
+      "status_date": "2025-10-17",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region Investment Vision (October 2025)",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "id": "ccr-seren-studios",
+      "name": "Great Point Seren Studios",
+      "type": "private_investment",
+      "themes": [
+        "culture",
+        "growth"
+      ],
+      "stage": "delivering",
+      "status": "Redevelopment of a production studio complex with offices, financed through the Strategic Premises Fund.",
+      "unknowns": "Completion date. Marker is approximate.",
+      "lat": 51.5,
+      "lng": -3.21,
+      "loc_precision": "area",
+      "place": "Cardiff",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region Investment Vision (October 2025).",
+          "source": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£5.5m CCR senior loan; 168,000 sq ft industrial unit.",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ccr",
+      "status_date": "2025-10-17",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region Investment Vision (October 2025)",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "id": "ccr-crown-business-park",
+      "name": "Crown Business Park, Tredegar",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "stage": "delivering",
+      "status": "Acquisition and green retrofit with rooftop solar and a 250kW wind turbine, financed through the Strategic Premises Fund.",
+      "unknowns": "Occupier. Marker is approximate.",
+      "lat": 51.776,
+      "lng": -3.24,
+      "loc_precision": "area",
+      "place": "Tredegar",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region Investment Vision (October 2025).",
+          "source": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Strategic Premises Fund"
+      ],
+      "value_gbp_m": 50,
+      "value_note": "£50m senior debt fund. Previous loans include Seren Studios (£12m), Tŷ Newport hotel (£9.7m) and Crown Business Park (£5.5m).",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ccr",
+      "status_date": "2025-10-17",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region Investment Vision (October 2025)",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "id": "ccr-strategic-premises-fund",
+      "name": "Strategic Sites and Premises Fund",
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "stage": "delivering",
+      "status": "Reported as fully deployed in 2025.",
+      "unknowns": "Whether a successor fund is planned.",
+      "lat": 51.55,
+      "lng": -3.2,
+      "loc_precision": "region",
+      "place": "Cardiff Capital Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region Investment Vision (October 2025).",
+          "source": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Uskmouth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "ccr",
+      "status_date": "2025-10-17",
+      "sources": [
+        {
+          "title": "Cardiff Capital Region Investment Vision (October 2025)",
+          "url": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "id": "ccr-uskmouth-bess",
+      "name": "Uskmouth battery energy storage",
+      "type": "capital_project",
+      "themes": [
+        "energy"
+      ],
+      "stage": "proposed",
+      "status": "Named in the Investment Vision alongside Aberthaw as a planned CCR energy investment.",
+      "unknowns": "Value, partner and timetable. Marker is approximate (former Uskmouth power station).",
+      "lat": 51.551,
+      "lng": -2.971,
+      "loc_precision": "area",
+      "place": "Uskmouth, Newport",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Cardiff Capital Region Investment Vision (October 2025).",
+          "source": "https://www.cardiffcapitalregion.wales/investment-hub/"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "BCRPP"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "confidence": "medium",
+      "region": "bel",
+      "sources": [
+        {
+          "title": "Belfast City Council City Growth and Regeneration Committee, June 2026: Belfast City and Region Place Partnership",
+          "url": "https://minutes.belfastcity.gov.uk/mgCommitteeDetails.aspx?ID=165"
+        }
+      ],
+      "id": "bel-place-partnership",
+      "name": "Belfast City and Region Place Partnership",
+      "type": "governance",
+      "themes": [
+        "governance",
+        "growth"
+      ],
+      "stage": "delivering",
+      "status": "Public-private partnership chaired by Deloitte to market the city region and support City Deal delivery. Plans for 2026–27 include a digital Belfast Region investment guide and showcases at MIPIM and UKREiiF 2027. Opportunities promoted: housing-led and transport-led regeneration, tourism, advanced manufacturing, GreenTech and the Dublin Belfast Economic Corridor.",
+      "status_date": "2026-06-01",
+      "unknowns": "Budget. The investment guide is not yet published. Link is to the committee page, not the slides.",
+      "lat": 54.597,
+      "lng": -5.93,
+      "loc_precision": "region",
+      "place": "Belfast Region",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "change": "Record added from Belfast City Council City Growth and Regeneration Committee, June 2026: Belfast City and Region Place Partnership.",
+          "source": "https://minutes.belfastcity.gov.uk/mgCommitteeDetails.aspx?ID=165"
         }
       ],
       "last_checked": "2026-11-30"

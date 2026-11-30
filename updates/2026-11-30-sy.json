@@ -1,0 +1,138 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "sy",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-11-30"
+  },
+  "patches": [
+    {
+      "id": "sy-airport-city",
+      "changes": {
+        "status": "Approved purchase of the airport site and surrounding land on the terms in Appendix 2.1, with delegated authority to the Chief Executive to complete. Also approved a controlling shareholder position in FDL, a revolving credit facility to FDL, conversion of Local Growth pillar capital to revenue for up to four years, Treasury Management Strategy revisions, and agreements with CDC.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: South Yorkshire Airport City",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23201#page=6"
+      },
+      "evidence": {
+        "quote": "Approve the purchase by the MCA of the airport site and surrounding land as marked by the red line plan",
+        "page": 6,
+        "summary": "The Board approved the MCA's purchase of the freehold of Doncaster Sheffield Airport and adjacent Gateway East development land, subject to legal due diligence and final valuation, to support reopening the airport and an advanced industries hub. It also approved a controlling shareholding in FDL, a revolving credit facility to FDL, and converting Integrated Settlement Local Growth pillar capital to revenue for up to four years, with £121.62m of CDC's Gainshare retained to fund the borrowing.",
+        "finding_id": "dd546abe38c5"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "sy-tcr",
+      "changes": {
+        "status": "Endorsed the proposed Transport for City Regions Programme and thematic investment approach, subject to completion of detailed programme development work before submission to Government.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: Transport for City Regions Programme",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23201#page=3"
+      },
+      "evidence": {
+        "quote": "the programme set out how £1.455bn of Government funding would be invested across South Yorkshire to improve connectivity",
+        "page": 3,
+        "summary": "The Board endorsed the proposed Transport for City Regions Programme, which sets out how £1.455bn of Government funding will be invested across South Yorkshire in public transport, rail, road safety, active travel, highway maintenance and airport connectivity. The programme includes some over-programming for flexibility and will be submitted to Government after further development work.",
+        "finding_id": "ea34fa28f680"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-programme-approvals-oct26",
+      "changes": {
+        "status": "Resolutions covered: progression of Active Travel Bridges to post-OBC in-principle approval; full approval of the CRSTS and TCR Five-Year Revenue Programme and Highways Capital Maintenance; the tram life extension additional costs change request; acceptance of the Skills Bootcamps Grant; endorsement of funding bids; and delegation to enter into legal agreements.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: Programme Approvals",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23201#page=8"
+      },
+      "evidence": {
+        "quote": "investment in active travel infrastructure, transport programme delivery, highway maintenance and the Supertram Vehicle Life Extension Programme",
+        "page": 8,
+        "summary": "The Board considered approvals for active travel bridges in Barnsley (£3.54m), the CRSTS and TCR Five-Year Revenue Programme (£77.64m), Highways Capital Maintenance (£68.1m) and a tram life extension change request. It also covered accepting a £0.65m Skills Bootcamps grant and endorsing bids for the Housing Accelerator Fund and a Made Smarter additional grant.",
+        "finding_id": "5d5dd1e62328"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-krn",
+      "changes": {
+        "status": "Approved designation of the roads in Appendices B and C as the SYKRN. Noted the roles of the Local Highway Authorities and SYMCA, supported a five-yearly review approach, and noted the Mayoral Power of Direction as a last resort.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: South Yorkshire Key Route Network and Mayoral Power of Direction",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23201#page=4"
+      },
+      "evidence": {
+        "quote": "Approve the designation of the roads set out in Appendices B and C as the South Yorkshire Key Route Network.",
+        "page": 4,
+        "summary": "The Board approved the designation of the South Yorkshire Key Route Network, a statutory requirement under the English Devolution and Community Empowerment Act 2026, covering the most strategically significant local highway corridors. The Mayoral Power of Direction is to be used only as a last resort, and the network will have a full evidence-based review every five years.",
+        "finding_id": "0744d61f62f3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-bus-franchising",
+      "changes": {
+        "status": "Recommended: approve the Strategy (Option 1) and delegate authority to the Executive Director of Transport, in consultation with the Mayor, to oversee delivery planning and implementation. The paper sets out the recommendation; it does not record the Board's decision.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: Fares, Ticketing, & Retail Strategy 2027-2032",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23209#page=2"
+      },
+      "evidence": {
+        "quote": "Key initiatives include the introduction of multi-modal fare products, account-based ticketing, contactless Pay-As-You-Go (PAYG) with fare capping",
+        "page": 2,
+        "summary": "The MCA Board is asked to approve the Fares, Ticketing & Retail Strategy 2027–2032, which sets a vision of 'One System, One App, One Fair Price' to simplify and integrate fares across bus, tram and rail. Key initiatives include multi-modal fare products, account-based ticketing, contactless Pay-As-You-Go with fare capping and enhanced digital retailing.",
+        "finding_id": "d6c9b46e748a"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "sy-don-valley-corridor",
+      "changes": {
+        "status": "The City Densification Fund comprises £85m of grant over the Integrated Settlement period, with three schemes profiled so far. Moorfoot is forecast to spend £2.4m and Rotherham Gateway £10.5m in 2026/27 (including a significant land purchase), while Sheffield Station Campus is not forecast to start until 2027/28.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: Quarter 2 Budget 2026/27 Update & Budget Development 2027/28",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23217#page=6"
+      },
+      "evidence": {
+        "quote": "City Densification Fund: this comprises £85m of grant over the Integrated Settlement period.",
+        "page": 6,
+        "summary": "The City Densification Fund comprises £85m of grant over the Integrated Settlement period, with three schemes profiled so far. Moorfoot is forecast to spend £2.4m and Rotherham Gateway £10.5m in 2026/27 (including a significant land purchase), while Sheffield Station Campus is not forecast to start until 2027/28.",
+        "finding_id": "d356b8e759a3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "sy-investment-zone",
+      "changes": {
+        "status": "The assurance summary recommends approving the Full Business Case for Project Caerus, a UKAEA proposal under the Investment Zone programme to build two experimental test rigs (the HALO high heat flux laser and the FORT robotics rig) at UKAEA South Yorkshire at the AMRC in Rotherham. The total scheme cost is £13,367,065, with an MCA grant of £5,000,000 split as £3,000,000 to HALO and £2,000,000 to FORT, and a Memorandum of Understanding on a strategic partnership between SYMCA and UKAEA is to be a funding agreement condition.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "SYMCA, 24 November 2026: Supplement: Programme Assurance Summaries",
+        "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23227#page=10"
+      },
+      "evidence": {
+        "quote": "Recommendation Approve FBC and grant funding of £3,000,000 to project HALO and £2,000,000 to project FORT.",
+        "page": 10,
+        "summary": "The assurance summary recommends approving the Full Business Case for Project Caerus, a UKAEA proposal under the Investment Zone programme to build two experimental test rigs (the HALO high heat flux laser and the FORT robotics rig) at UKAEA South Yorkshire at the AMRC in Rotherham. The total scheme cost is £13,367,065, with an MCA grant of £5,000,000 split as £3,000,000 to HALO and £2,000,000 to FORT, and a Memorandum of Understanding on a strategic partnership between SYMCA and UKAEA is to be a funding agreement condition.",
+        "finding_id": "a3fbdf48c385"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": []
+}

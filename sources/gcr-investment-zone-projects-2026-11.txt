@@ -1,0 +1,14 @@
+Glasgow City Region Investment Zone projects (list)
+Source: https://glasgowcityregion.co.uk/glasgow-city-regions-investment-zone-gathers-pace/
+Dated: November 2026
+Archived text of a public document. Page markers follow the PDF.
+
+--- page 1 ---
+﻿Project,Sub-sector,Lead organisation(s),Location,Status,Status date,Source
+"Spacecraft Manufacturing and Testing Centre","Space","Skyrora","Cumbernauld, North Lanarkshire","Approved","19/08/2026","North Lanarkshire Council news, 19 Aug 2026"
+"Platform for Scaling Responsive Space Systems Research, Innovation & Manufacturing (PRISM)","Space","University of Strathclyde with partners","","Shortlisted – business case in development","","Glasgow City Region Investment Zone projects page"
+"Strategic Investment in Glasgow’s Semiconductor Sector to Develop Advanced Manufacturing Capacity for Sensor Technology","Semiconductors","Neuranics, Kelvin Nanotechnology, University of Glasgow (JWNC)","Glasgow","Shortlisted – business case in development","","Glasgow City Region Investment Zone projects page"
+"Laser Supply Chain and Advanced Packaging","Semiconductors","University of Glasgow","Glasgow","Shortlisted – business case in development","","Glasgow City Region Investment Zone projects page"
+"National Centre for Advanced Semiconductor Packaging (NCASP)","Semiconductors","NMIS, Compound Semiconductor Applications Catapult, Sivers Photonics, Alter Technology","","Shortlisted – business case in development","","Glasgow City Region Investment Zone projects page"
+"Maritime Supply Chain Innovation at the Scottish Marine Technology Park","Maritime","University of Strathclyde, Malin Group, West Dunbartonshire Council, industry partners","Old Kilpatrick, West Dunbartonshire","Shortlisted – business case in development","","Glasgow City Region Investment Zone projects page"
+"Note: tax sites at AMIDS and Glasgow Airport (Renfrewshire) designated from 26/02/2026; Investment Zone value reported as £190m in Aug 2026","","","","","",""

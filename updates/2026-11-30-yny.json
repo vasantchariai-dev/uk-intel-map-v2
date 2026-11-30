@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "yny",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-11-30"
+  },
+  "patches": [
+    {
+      "id": "yny-transport-settlement",
+      "changes": {
+        "status": "Endorse the Delivery Plan and submit it to DfT before 30 October 2026; approve 2026/27 transport revenue allocations; delegate implementation to the Director of Transport (3 for, 2 abstentions).",
+        "status_date": "2026-11-06"
+      },
+      "source": {
+        "title": "YNYCA, 6 November 2026: Local Transport Delivery Plan",
+        "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=12"
+      },
+      "evidence": {
+        "quote": "submission of the updated Delivery Plan was a condition of the mayoral transport funding being released",
+        "page": 12,
+        "summary": "Cabinet endorsed the Local Transport Delivery Plan for submission to the Department for Transport by 30 October 2026, which is a condition of releasing the mayoral transport funding. It also approved 2026/27 revenue allocations for active travel, EV charging and buses, while highway maintenance allocations with North Yorkshire Council are still being discussed.",
+        "finding_id": "ce7d6c86e21b"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": []
+}

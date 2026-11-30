@@ -48,6 +48,14 @@ Each region in `data/regions.json` has a `tier`. Change it from `priority` to `w
 
 To add a region that is not yet in `data/regions.json`, add it there with its councils and run `npm run boundaries`.
 
+## Shared view: colours, slides and the watcher
+
+One set of regions and one set of colours is used everywhere:
+
+- **Regions and tiers:** `data/regions.json`, with boundaries in `public/data/regions.geojson`. The council watcher reads these from `main` for its digest map.
+- **Colours and font:** `exports/brand.json`. These are CPC dark green `#004038` for priority regions, CPC orange `#f46a25` for watching regions, and Montserrat. They match the team's "CPC priority and watching regions map". The web map reads them; the watcher's digest map should too.
+- **Slide images:** `npm run slides` rebuilds every image listed in `slides/slides.json` as `slides/<name>.png` (3840×2160) and `.svg`. To make a new one, add an entry with the region ids, labels and a colour key from `brand.json`.
+
 ## Proposed updates (council papers watcher)
 
 The council papers watcher (`vasantchariai-dev/councilwatch`) keeps its own data and writes proposed changes on `watcher/YYYY-MM-DD` branches in its own repository. It never edits the map's data. The format and rules are in [`AGENT.md`](AGENT.md).

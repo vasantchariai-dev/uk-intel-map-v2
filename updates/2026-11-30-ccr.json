@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "ccr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-11-30"
+  },
+  "patches": [
+    {
+      "id": "ccr-metro-central",
+      "changes": {
+        "status": "The CJC approved the Q1 Performance Report and authorised the Chief Executive to submit it to UK and Welsh Governments and other stakeholders.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "explained that this was because CCR was in the process of mobilising the Metro Central project, an investment priority",
+        "page": 7,
+        "summary": "Q1 investment spend was £5.0 million against a planned £7.9 million, because an anticipated Metro Central payment was deferred while VAT arrangements with Transport for Wales were finalised. Highlights included the Northern Valleys Initiative Tourism Programme linked to the 2027 Tour de France Grand Départ, and Evergreen recycled funds are estimated at £38.3 million by the end of 2026/27.",
+        "finding_id": "d27dcafa6a81"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ccr-aberthaw",
+      "changes": {
+        "status": "The CJC approved the recommendations in the report (content exempt).",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: Aberthaw Update and CCR Energy Action Plan",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/item-3-minutes-of-the-previous-meeting.pdf#page=8"
+      },
+      "evidence": {
+        "quote": "the public and press be asked to leave the meeting during discussion of the remaining items of business because exempt information",
+        "page": 8,
+        "summary": "In exempt session, the CJC considered an update on Aberthaw and the CCR Energy Action Plan, and approved the report's recommendations. The content is exempt and is not disclosed; earlier in the meeting it was noted that reviews of CCR Energy Ltd's procurement and related legal action were ongoing.",
+        "finding_id": "0d4b7dea943d"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "ccr-wider-investment-fund",
+      "changes": {
+        "status": "The CJC approved the Q1 Performance Report and authorised the Chief Executive to submit it to UK and Welsh Governments and other stakeholders.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "explained that this was because CCR was in the process of mobilising the Metro Central project, an investment priority",
+        "page": 7,
+        "summary": "Q1 investment spend was £5.0 million against a planned £7.9 million, because an anticipated Metro Central payment was deferred while VAT arrangements with Transport for Wales were finalised. Highlights included the Northern Valleys Initiative Tourism Programme linked to the 2027 Tour de France Grand Départ, and Evergreen recycled funds are estimated at £38.3 million by the end of 2026/27.",
+        "finding_id": "d27dcafa6a81"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ccr-northern-valleys",
+      "changes": {
+        "status": "The CJC approved the Q1 Performance Report and authorised the Chief Executive to submit it to UK and Welsh Governments and other stakeholders.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: CCR City Deal 2026-27 Quarter 1 Performance Report",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=7"
+      },
+      "evidence": {
+        "quote": "explained that this was because CCR was in the process of mobilising the Metro Central project, an investment priority",
+        "page": 7,
+        "summary": "Q1 investment spend was £5.0 million against a planned £7.9 million, because an anticipated Metro Central payment was deferred while VAT arrangements with Transport for Wales were finalised. Highlights included the Northern Valleys Initiative Tourism Programme linked to the 2027 Tour de France Grand Départ, and Evergreen recycled funds are estimated at £38.3 million by the end of 2026/27.",
+        "finding_id": "d27dcafa6a81"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ccr-investment-zone",
+      "changes": {
+        "status": "Noted the exercise of the July 2026 delegation and delegated authority to the Strategic Director of Regional Growth to approve business cases, enter into contracts and implement them under the Schedule of Delegations in Appendix 1 until 31 March 2029.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "South East Wales CJC, 23 November 2026: Investment Zone Delegation Scheme",
+        "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=3"
+      },
+      "evidence": {
+        "quote": "delegated authority to the Strategic Director of Regional Growth as Senior Responsible Officer for the IZ Programme",
+        "page": 3,
+        "summary": "The Committee noted how the delegation it approved in July 2026 had been used and gave new delegated authority to the Strategic Director of Regional Growth, as Senior Responsible Officer for the Investment Zone Programme. That officer can now approve business cases, enter into contracts and implement approved business cases until 31 March 2029, in consultation with the Programme Board and the Leaders of Cardiff and Newport Councils.",
+        "finding_id": "832b7c4930c2"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": []
+}

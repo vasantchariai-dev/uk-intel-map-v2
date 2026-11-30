@@ -1,0 +1,15 @@
+{
+  "_meta": "Slide images of the regions. Run npm run slides to rebuild them all. colour is a key in exports/brand.json. A label ending @L goes on the left of the map.",
+  "slides": [
+    {
+      "name": "yny-em",
+      "colour": "priority",
+      "regions": { "yny": "York and North Yorkshire", "em": "East Midlands" }
+    },
+    {
+      "name": "watching",
+      "colour": "watching",
+      "regions": { "ne": "North East", "tv": "Tees Valley", "wy": "West Yorkshire", "gm": "Greater Manchester@L", "lcr": "Liverpool City Region@L" }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "about": "Shared colours and font for every picture of the CPC regions: the web map, slide images (npm run slides) and the council watcher's digest map. Change them here only.",
+    "source": "Colours sampled from 'CPC priority and watching regions map.png' (Council intelligence folder); #004038 is also the heading colour on cp.catapult.org.uk.",
+    "updated": "2026-11-30"
+  },
+  "font": "Montserrat",
+  "colours": {
+    "priority": "#004038",
+    "watching": "#f46a25",
+    "other_land": "#e4e8e7",
+    "text": "#004038",
+    "background": "#ffffff"
+  }
+}

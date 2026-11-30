@@ -302,7 +302,8 @@
           "aliases": [
             "Smithgate",
             "Brewers Yard",
-            "St George's"
+            "St George's",
+            "City Centre West"
           ],
           "type": "capital_project",
           "stage": "pipeline",
@@ -329,6 +330,109 @@
           "type": "fund",
           "stage": "approved",
           "mapped": false
+        },
+        {
+          "id": "wm-uk-central-gateway",
+          "name": "UK Central Gateway",
+          "aliases": [
+            "UKCG",
+            "East Birmingham to North Solihull corridor"
+          ],
+          "type": "designation",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wm-friargate",
+          "name": "Friargate, Coventry",
+          "aliases": [
+            "Friargate"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-coventry-cultural-gateway",
+          "name": "City Centre Cultural Gateway, Coventry",
+          "aliases": [
+            "Cultural Gateway",
+            "former IKEA building, Coventry"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wm-coventry-city-centre-north",
+          "name": "City Centre North, Coventry",
+          "aliases": [
+            "Coventry City Centre North"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "wm-coventry-vlr",
+          "name": "Coventry Very Light Rail",
+          "aliases": [
+            "Very Light Rail",
+            "VLR",
+            "Coventry VLR"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-metro-brierley-hill",
+          "name": "Wednesbury to Brierley Hill Metro extension",
+          "aliases": [
+            "Brierley Hill extension",
+            "WBHE",
+            "Wednesbury to Dudley Metro"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-port-loop",
+          "name": "Port Loop, Birmingham",
+          "aliases": [
+            "Port Loop",
+            "Tubeworks"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-walsall-gateway",
+          "name": "Walsall Gateway and town centre",
+          "aliases": [
+            "Walsall Gateway"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wm-a45-coventry-road-cycle-route-phase-2",
+          "name": "A45 Coventry Road cycle route phase 2",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wm-chelmsley-wood-town-centre-regeneration",
+          "name": "Chelmsley Wood town centre regeneration",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
         }
       ]
     },
@@ -404,6 +508,171 @@
           "type": "governance",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "ccr-seren-studios",
+          "name": "Great Point Seren Studios",
+          "aliases": [
+            "Seren Studios"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-crown-business-park",
+          "name": "Crown Business Park, Tredegar",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-strategic-premises-fund",
+          "name": "Strategic Sites and Premises Fund",
+          "aliases": [
+            "Strategic Premises Fund"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ccr-uskmouth-bess",
+          "name": "Uskmouth battery energy storage",
+          "aliases": [
+            "Uskmouth"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "ccr-newport-semiconductor-hub",
+          "name": "Newport semiconductor hub (Investment Zone)",
+          "aliases": [
+            "Imperial Park",
+            "Newport semiconductor cluster"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ccr-cardiff-science-park",
+          "name": "Cardiff science and technology park (Investment Zone)",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": false
+        },
+        {
+          "id": "ccr-cardiff-parkway",
+          "name": "Cardiff Parkway",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ccr-callaghan-square",
+          "name": "Callaghan Square South Side, Cardiff",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ccr-foundry",
+          "name": "Compound semiconductor foundry",
+          "aliases": [
+            "The Foundry",
+            "CSC Foundry",
+            "Mega foundry"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-aberthaw-tidal-lagoon",
+          "name": "Aberthaw tidal lagoon",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "ccr-homes-for-region",
+          "name": "Homes for the Region (Housing Viability Gap Fund)",
+          "aliases": [
+            "Housing Viability Gap Fund"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ccr-innovation-investment-capital",
+          "name": "Innovation Investment Capital",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ccr-lipf",
+          "name": "Local Innovation Partnerships Fund (Cardiff Capital Region)",
+          "aliases": [
+            "LIPF"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "ccr-caerphilly-interchange",
+          "name": "Caerphilly Interchange",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-cynon-gateway-link-road",
+          "name": "Cynon Gateway Link Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-old-green-scheme-newport",
+          "name": "Old Green interchange, Newport",
+          "aliases": [
+            "Old Green"
+          ],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "ccr-local-growth-fund",
+          "name": "Local Growth Fund (South East Wales)",
+          "aliases": [
+            "LGF"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "ccr-national-wealth-fund-strategic-partnership",
+          "name": "National Wealth Fund strategic partnership",
+          "aliases": [],
+          "type": "governance",
+          "stage": "delivering",
+          "mapped": false
         }
       ]
     },
@@ -439,7 +708,9 @@
           "aliases": [
             "AMIDS",
             "Advanced Manufacturing Innovation District Scotland",
-            "Netherton"
+            "Netherton",
+            "Glasgow Airport Investment Area",
+            "GAIA"
           ],
           "type": "designation",
           "stage": "delivering",
@@ -474,6 +745,273 @@
           "type": "transport",
           "stage": "business_case",
           "mapped": false
+        },
+        {
+          "id": "gcr-skyrora",
+          "name": "Spacecraft Manufacturing and Testing Centre (Skyrora)",
+          "aliases": [
+            "Skyrora"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "gcr-prism",
+          "name": "PRISM: Platform for Scaling Responsive Space Systems",
+          "aliases": [
+            "PRISM",
+            "Project PRISM"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": false
+        },
+        {
+          "id": "gcr-sensor-semiconductors",
+          "name": "Strategic investment in Glasgow's semiconductor sector for sensor technology",
+          "aliases": [
+            "Neuranics",
+            "Kelvin Nanotechnology",
+            "JWNC",
+            "James Watt Nanofabrication Centre"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gcr-laser-packaging",
+          "name": "Laser supply chain and advanced packaging",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gcr-ncasp",
+          "name": "National Centre for Advanced Semiconductor Packaging",
+          "aliases": [
+            "NCASP"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": false
+        },
+        {
+          "id": "gcr-smtp",
+          "name": "Maritime supply chain innovation at the Scottish Marine Technology Park",
+          "aliases": [
+            "Scottish Marine Technology Park",
+            "SMTP"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gcr-city-deal",
+          "name": "Glasgow City Region City Deal",
+          "aliases": [
+            "City Deal",
+            "Glasgow City Region City Deal"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "gcr-place-and-growth",
+          "name": "Place and Growth Programme, East Dunbartonshire",
+          "aliases": [
+            "Westerhill Development Road",
+            "Bishopbriggs Town Centre Civic Space"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-m77-corridor",
+          "name": "M77 Strategic Corridor",
+          "aliases": [
+            "Barrhead station",
+            "Aurs Road",
+            "Dams to Darnley",
+            "Levern Works",
+            "Greenlaw Works"
+          ],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-canal-north-gateway",
+          "name": "Canal and North Gateway, Glasgow",
+          "aliases": [
+            "Sighthill",
+            "Port Dundas",
+            "Spiers Locks",
+            "Cowlairs",
+            "Smart Canal",
+            "Sighthill Bridge"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-collegelands-calton-barras",
+          "name": "Collegelands Calton Barras",
+          "aliases": [
+            "Meat Market",
+            "Barras"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-avenues",
+          "name": "The Avenues, Glasgow city centre",
+          "aliases": [
+            "Avenues programme",
+            "Sauchiehall Street Avenue"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-govan-partick-bridge",
+          "name": "Govan–Partick bridge",
+          "aliases": [],
+          "type": "transport",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "gcr-inchgreen",
+          "name": "Inchgreen, Greenock",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-ocean-terminal",
+          "name": "Ocean Terminal, Greenock",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "gcr-inverkip",
+          "name": "Inverkip",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-a8-m8-corridor",
+          "name": "A8/M8 Corridor Access Improvements",
+          "aliases": [
+            "Orchard Farm Roundabout",
+            "Eurocentral Access Infrastructure"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-gartcosh-glenboig",
+          "name": "Gartcosh / Glenboig Community Growth Area",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-pan-lanarkshire-orbital",
+          "name": "Pan Lanarkshire Orbital Transport Corridor (Ravenscraig)",
+          "aliases": [
+            "Ravenscraig Infrastructure Access",
+            "Ravenscraig"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-clyde-waterfront-renfrew",
+          "name": "Clyde Waterfront and Renfrew Riverside (Renfrew Bridge)",
+          "aliases": [
+            "Renfrew Bridge",
+            "CWRR"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-cathkin-relief-road",
+          "name": "Cathkin Relief Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "gcr-greenhills-road",
+          "name": "Greenhills Road, East Kilbride",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-east-kilbride-town-centre",
+          "name": "Stewartfield Way and East Kilbride town centre",
+          "aliases": [
+            "East Kilbride Civic Hub",
+            "Stewartfield Way"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-slc-community-growth-areas",
+          "name": "South Lanarkshire Community Growth Areas",
+          "aliases": [
+            "Newton CGA",
+            "Hamilton CGA",
+            "Larkhall CGA",
+            "East Kilbride CGA"
+          ],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-exxon-bowling",
+          "name": "Exxon site, Bowling",
+          "aliases": [
+            "Bowling Strategic Development Site"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gcr-defence-security-proposition",
+          "name": "Glasgow City Region defence and security proposition",
+          "aliases": [],
+          "type": "strategy",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },
@@ -486,7 +1024,10 @@
           "id": "bel-pbgf",
           "name": "Belfast Place Based Growth Fund (proposed)",
           "aliases": [
-            "BPBGF"
+            "BPBGF",
+            "City Regeneration Fund",
+            "CRF",
+            "Belfast Place Based Growth Proposition"
           ],
           "type": "fund",
           "stage": "proposed",
@@ -504,10 +1045,12 @@
         },
         {
           "id": "bel-gii",
-          "name": "Global Innovation Institute (QUB)",
+          "name": "Momentum One Zero (Global Innovation Institute, QUB)",
           "aliases": [
             "GII",
-            "ECIT"
+            "ECIT",
+            "Momentum One Zero",
+            "M1.0"
           ],
           "type": "capital_project",
           "stage": "delivering",
@@ -563,6 +1106,170 @@
           ],
           "type": "strategy",
           "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "bel-place-partnership",
+          "name": "Belfast City and Region Place Partnership",
+          "aliases": [
+            "BCRPP"
+          ],
+          "type": "governance",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "bel-cdht",
+          "name": "Centre for Digital Healthcare Technology (CDHT)",
+          "aliases": [
+            "CDHT"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-studio-ulster",
+          "name": "Studio Ulster",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "bel-digital-twin",
+          "name": "UK Digital Twin Centre",
+          "aliases": [
+            "Digital Twin Centre"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "bel-andbc-hub",
+          "name": "Ards and North Down Innovation Hub, Holywood",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "bel-i4c",
+          "name": "i4C Innovation and Cleantech Centre, Ballymena",
+          "aliases": [
+            "i4C"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-bangor-waterfront",
+          "name": "Bangor Waterfront",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-carrickfergus",
+          "name": "Carrickfergus Regeneration",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-newry-city-centre",
+          "name": "Newry City Centre Regeneration",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-royal-hillsborough",
+          "name": "Destination Royal Hillsborough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-gobbins",
+          "name": "The Gobbins Phase 2",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-mourne-gateway",
+          "name": "Mourne Mountains Gateway",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "bel-lagan-bridge",
+          "name": "Lagan Pedestrian and Cycle Bridge",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "bel-newry-relief-road",
+          "name": "Newry Southern Relief Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "bel-brt2",
+          "name": "Belfast Rapid Transit Phase 2",
+          "aliases": [
+            "BRT2",
+            "Glider extension"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": false
+        },
+        {
+          "id": "bel-challenge-fund",
+          "name": "City Deal digital Challenge Fund and Enabling Infrastructure",
+          "aliases": [
+            "Challenge Fund Programme",
+            "Augment the City",
+            "Enabling Infrastructure",
+            "5G Innovation Region",
+            "Digital Venture Fund"
+          ],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "bel-york-street-interchange",
+          "name": "York Street Interchange",
+          "aliases": [],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "bel-former-sirocco-works",
+          "name": "Former Sirocco Works, Belfast",
+          "aliases": [
+            "Sirocco Works",
+            "Sirocco Quays"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
           "mapped": true
         }
       ]
@@ -686,6 +1393,162 @@
           ],
           "type": "capital_project",
           "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-olympic-legacy-park",
+          "name": "Sheffield Olympic Legacy Park",
+          "aliases": [
+            "OLP",
+            "Advanced Wellbeing Research Centre",
+            "AWRC",
+            "National Centre for Child Health Technology",
+            "NCCHT"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "sy-usid",
+          "name": "University of Sheffield Innovation District and Sheffield Business Park",
+          "aliases": [
+            "USID",
+            "Factory 2050",
+            "TERC",
+            "Translational Energy Research Centre",
+            "Gene Therapy Innovation Manufacturing Centre"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "sy-m1-j37",
+          "name": "M1 Junction 37, Barnsley (Capitol Park and MU1)",
+          "aliases": [
+            "Capitol Park, Barnsley",
+            "MU1",
+            "Dodworth"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-m1-j36",
+          "name": "M1 Junction 36, Hoyland",
+          "aliases": [
+            "Hoyland"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "sy-the-seam",
+          "name": "The Seam Digital Campus, Barnsley",
+          "aliases": [
+            "The Seam"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-goldthorpe",
+          "name": "Goldthorpe (ES10)",
+          "aliases": [
+            "Goldthorpe"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-unity",
+          "name": "Unity, Doncaster (M18 Junction 5)",
+          "aliases": [
+            "Unity"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-thorne-north",
+          "name": "Thorne North (M18 Junction 6)",
+          "aliases": [
+            "Thorne North"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-doncaster-city-centre",
+          "name": "Doncaster city centre corridor (Waterfront and City Gateway)",
+          "aliases": [
+            "Doncaster Waterfront",
+            "City Gateway, Doncaster"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-carcroft-hav",
+          "name": "Hybrid Air Vehicles, Carcroft Common",
+          "aliases": [
+            "Hybrid Air Vehicles",
+            "Airlander",
+            "Carcroft Common"
+          ],
+          "type": "private_investment",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "sy-project-caerus",
+          "name": "Project Caerus (UKAEA)",
+          "aliases": [
+            "HALO",
+            "FORT"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "sy-city-densification-fund",
+          "name": "City Densification Fund",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "sy-cudworth-parkway-housing-programme",
+          "name": "Cudworth Parkway housing",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "sy-doncaster-southern-gateway-to-city-centre-connec",
+          "name": "Doncaster Southern Gateway to city centre connectivity",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "sy-doncaster-northern-centres",
+          "name": "Doncaster Northern Local Centres improvements",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
           "mapped": true
         }
       ]
@@ -845,6 +1708,115 @@
           "type": "transport",
           "stage": "proposed",
           "mapped": false
+        },
+        {
+          "id": "em-emagic",
+          "name": "East Midlands Gateway and Industrial Cluster (EMAGIC)",
+          "aliases": [
+            "EMAGIC",
+            "East Midlands Airport"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-emip",
+          "name": "East Midlands Intermodal Park (EMIP)",
+          "aliases": [
+            "EMIP"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-infinity-park",
+          "name": "Infinity Park, Derby",
+          "aliases": [
+            "Infinity Park Derby",
+            "IPD"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-hartington",
+          "name": "Hartington, Staveley",
+          "aliases": [],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-explore-park",
+          "name": "Explore Park, Worksop",
+          "aliases": [
+            "Centre of Excellence for Modern Construction",
+            "CEMC",
+            "Laing O'Rourke"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-south-derbyshire-growth-zone",
+          "name": "South Derbyshire Growth Zone (A50)",
+          "aliases": [
+            "SDGZ",
+            "A50 South Derbyshire Growth Zone"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-infinity-technology-centre-infinity-park-derby",
+          "name": "Infinity Technology Centre, Infinity Park Derby",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "em-a60-nottingham-road-junction-mansfield",
+          "name": "A60 Nottingham Road junction, Mansfield",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "em-darley-abbey-mills-bridge",
+          "name": "Darley Abbey Mills bridge, Derby",
+          "aliases": [],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "em-mayoral-transport-fund",
+          "name": "Mayoral Transport Fund (East Midlands)",
+          "aliases": [
+            "MTF",
+            "Transport for City Regions",
+            "TCR"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "em-local-growth-fund",
+          "name": "Local Growth Fund (East Midlands)",
+          "aliases": [
+            "LGF"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
         }
       ]
     },
@@ -918,6 +1890,111 @@
           "type": "fund",
           "stage": "delivering",
           "mapped": false
+        },
+        {
+          "id": "yny-olympia-park",
+          "name": "Olympia Park, Selby",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "yny-selby-station-gateway",
+          "name": "Selby Station Gateway",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-eggborough",
+          "name": "Former Eggborough Power Station",
+          "aliases": [
+            "Eggborough"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-gascoigne-wood",
+          "name": "Gascoigne Wood",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-maltkiln",
+          "name": "Maltkiln new settlement",
+          "aliases": [
+            "Maltkiln"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-middle-deepdale",
+          "name": "Middle Deepdale, Scarborough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-scarborough-business-park",
+          "name": "Scarborough Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-york-station-gateway",
+          "name": "York Station Gateway and capacity upgrades",
+          "aliases": [
+            "York Station Gateway"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-rail-innovation-hub",
+          "name": "Rail Innovation Hub, York Central",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "yny-woodsmith",
+          "name": "Woodsmith polyhalite mine (Anglo American)",
+          "aliases": [
+            "Woodsmith Project",
+            "Woodsmith mine"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "yny-scarborough-skills-village",
+          "name": "Scarborough Skills Village",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "yny-york-construction-skills-centre",
+          "name": "York Construction Skills Centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
         }
       ]
     },
@@ -925,7 +2002,190 @@
       "id": "mk",
       "name": "Milton Keynes",
       "tier": "priority",
-      "schemes": []
+      "schemes": [
+        {
+          "id": "mk-new-town",
+          "name": "Milton Keynes New Town programme",
+          "aliases": [
+            "New Towns",
+            "MK New Towns partnership",
+            "Milton Keynes New Town Partnership"
+          ],
+          "type": "designation",
+          "stage": "proposed",
+          "mapped": false
+        },
+        {
+          "id": "mk-east",
+          "name": "East of Milton Keynes",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-north",
+          "name": "North of Milton Keynes",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-gateway",
+          "name": "MK Gateway (Saxon Court)",
+          "aliases": [
+            "MK Gateway",
+            "Saxon Court"
+          ],
+          "type": "private_investment",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "mk-lower-westside",
+          "name": "Lower Westside (Block B4)",
+          "aliases": [
+            "Block B4",
+            "Lower Westside"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-city-centre-university",
+          "name": "City centre university",
+          "aliases": [],
+          "type": "programme",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-innovation-quarter",
+          "name": "Innovation Quarter",
+          "aliases": [
+            "Innovation Circuit"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "mk-campbell-park-northside",
+          "name": "Campbell Park Northside",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "mk-womens-childrens-hospital",
+          "name": "Milton Keynes Women's and Children's Hospital",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "mk-justice-quarter",
+          "name": "Central Milton Keynes Justice Quarter",
+          "aliases": [
+            "Justice Quarter"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-events-venue",
+          "name": "CMK:Live events venue",
+          "aliases": [
+            "CMK:Live",
+            "Events venue, Central Milton Keynes",
+            "Old Bus Station"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "mk-midsummer-greenway",
+          "name": "Midsummer Boulevard Greenway",
+          "aliases": [],
+          "type": "transport",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-waste-recovery-park",
+          "name": "Milton Keynes Waste Recovery Park heat opportunity",
+          "aliases": [
+            "MKWRP"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "mk-energy-network",
+          "name": "Milton Keynes Energy Network",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": false
+        },
+        {
+          "id": "mk-mrt",
+          "name": "Milton Keynes Mass Rapid Transit",
+          "aliases": [
+            "MRT"
+          ],
+          "type": "transport",
+          "stage": "proposed",
+          "mapped": false
+        },
+        {
+          "id": "mk-east-west-rail",
+          "name": "East West Rail (Milton Keynes)",
+          "aliases": [
+            "EWR",
+            "East West Rail"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "mk-blmk-msa",
+          "name": "Bedfordshire, Luton and Milton Keynes Mayoral Strategic Authority (proposed)",
+          "aliases": [
+            "BLMK",
+            "BLMK Mayoral Strategic Authority"
+          ],
+          "type": "governance",
+          "stage": "proposed",
+          "mapped": false
+        },
+        {
+          "id": "mk-sciot",
+          "name": "South Central Institute of Technology, Bletchley",
+          "aliases": [
+            "SCIoT"
+          ],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "mk-h10-bletcham-way-extension",
+          "name": "H10 Bletcham Way extension",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        }
+      ]
     },
     {
       "id": "ne",
@@ -953,7 +2213,9 @@
         {
           "id": "ne-gateshead-quays",
           "name": "Gateshead Quays arena",
-          "aliases": [],
+          "aliases": [
+            "Baltic Quarter"
+          ],
           "type": "capital_project",
           "stage": "approved",
           "mapped": true
@@ -1011,6 +2273,191 @@
           "type": "capital_project",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "ne-riverside-sunderland",
+          "name": "Riverside Sunderland",
+          "aliases": [
+            "Riverside Sunderland MDZ"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "ne-city-gateway-east",
+          "name": "City Gateway East",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-durham-innovation-district",
+          "name": "Durham Innovation District",
+          "aliases": [
+            "Aykley Heads"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "ne-health-innovation-neighbourhood",
+          "name": "Health Innovation Neighbourhood, Newcastle",
+          "aliases": [
+            "HIN"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-copelaw",
+          "name": "Copelaw, Newton Aycliffe",
+          "aliases": [
+            "Copelaw"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-metro-riverside",
+          "name": "Metro Riverside, Gateshead",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-peterlee-housing",
+          "name": "North East Industrial Estate housing regeneration, Peterlee",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "ne-ports-airports",
+          "name": "Ports and airports",
+          "aliases": [],
+          "type": "programme",
+          "stage": "pipeline",
+          "mapped": false
+        },
+        {
+          "id": "ne-ashwood",
+          "name": "Ashwood Business Park, Ashington",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-northumberland-strategic-site",
+          "name": "Northumberland Strategic Investment Site",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-port-of-blyth",
+          "name": "Port of Blyth",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-weetslade",
+          "name": "Weetslade Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-west-hartford",
+          "name": "West Hartford Business Park, Cramlington",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "ne-fossway-road",
+          "name": "Fossway Road, Newcastle",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-airport-airlink",
+          "name": "Newcastle Airport: Airlink",
+          "aliases": [
+            "Airlink"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-airport-airview-park",
+          "name": "Newcastle Airport: Airview Park",
+          "aliases": [
+            "Airview Park"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-river-tyne-corridor",
+          "name": "River Tyne Economic Corridor",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-forrest-park",
+          "name": "Forrest Park, Newton Aycliffe",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-iamss",
+          "name": "International Advanced Manufacturing Strategic Site (IAMSS)",
+          "aliases": [
+            "IAMSS",
+            "IAMP"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-integra-61",
+          "name": "Integra 61, Bowburn",
+          "aliases": [
+            "Integra 61"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-jade",
+          "name": "Jade Business Park, Murton",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
         }
       ]
     },
@@ -1044,7 +2491,6 @@
           "id": "wy-leeds-innovation-village",
           "name": "Leeds Innovation Village and Old Medical School",
           "aliases": [
-            "Innovation Arc",
             "Old Medical School",
             "LGI"
           ],
@@ -1150,6 +2596,304 @@
             "Thornhills",
             "A641"
           ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-one-city-park",
+          "name": "One City Park, Bradford",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "wy-esholt",
+          "name": "Esholt, Bradford",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-dean-clough",
+          "name": "Dean Clough, Halifax",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-copley-data-centre",
+          "name": "Copley Data Centre, Calderdale",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "wy-minster-view",
+          "name": "Minster View, Halifax",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-toothill-lane",
+          "name": "Toothill Lane, Brighouse",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-kershaw-drive",
+          "name": "Kershaw Drive, Luddendenfoot",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-new-waterfront",
+          "name": "New Waterfront, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-trinity-west",
+          "name": "Trinity West plot 2, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-syngenta",
+          "name": "Syngenta campus land, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-chidswell",
+          "name": "Chidswell, Kirklees",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-lindley-moor-east",
+          "name": "Lindley Moor East, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-whitehall-road",
+          "name": "Whitehall Road, Cleckheaton",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-bradley-park",
+          "name": "Bradley Park, Huddersfield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-leeds-innovation-arc",
+          "name": "Leeds Innovation Arc",
+          "aliases": [],
+          "type": "designation",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-elland-road",
+          "name": "Elland Road, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-british-library-north",
+          "name": "British Library North, Temple Works, Leeds",
+          "aliases": [
+            "Temple Works"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-royal-armouries",
+          "name": "Royal Armouries Tiltyard, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-national-poetry-centre",
+          "name": "National Poetry Centre, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-east-of-otley",
+          "name": "East of Otley, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-campus-reimagined",
+          "name": "Campus Reimagined, University of Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "wy-capitol-park",
+          "name": "Capitol Park expansion, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-white-rose",
+          "name": "White Rose Office Park, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-skelton-grange",
+          "name": "Skelton Grange, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-nw-leeds-employment-hub",
+          "name": "North West Leeds Employment Hub",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-east-leeds-extension",
+          "name": "East Leeds Extension",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-thorpe-park",
+          "name": "Thorpe Park, Leeds",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-kirkgate-gateway",
+          "name": "Kirkgate Neighbourhood Gateway, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-old-westgate-station",
+          "name": "Old Westgate Station, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-city-fields",
+          "name": "City Fields, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-havertop-lane",
+          "name": "Havertop Lane, Five Towns, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-langthwaite",
+          "name": "Langthwaite Grange extension, South Kirkby",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-knottingley-park",
+          "name": "Knottingley Park, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-mountpark-ferrybridge",
+          "name": "Mountpark Ferrybridge",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-axiom",
+          "name": "Axiom, Wakefield",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-switch-490",
+          "name": "Switch 490, Wakefield Europort",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-castlegate",
+          "name": "Castlegate, Wakefield",
+          "aliases": [],
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true
@@ -1337,6 +3081,69 @@
           "type": "designation",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "gm-wythenshawe",
+          "name": "Wythenshawe town centre housing",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-stretford",
+          "name": "Stretford town centre phase 2",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-new-carrington",
+          "name": "New Carrington (Carrington Relief Road)",
+          "aliases": [
+            "Carrington Relief Road",
+            "New Carrington"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-park-avenue-northfold",
+          "name": "Park Avenue, Northfold (Bolton)",
+          "aliases": [
+            "Park Avenue",
+            "Northfold link road",
+            "Lee Hall"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-sandhills-metrolink",
+          "name": "Sandhills Metrolink stop",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-wigan-hindley-link",
+          "name": "Wigan–Hindley Link Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "gm-godley-green",
+          "name": "Godley Green Garden Village",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
         }
       ]
     },
@@ -1409,6 +3216,114 @@
           "type": "transport",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "tv-wilton",
+          "name": "Wilton International",
+          "aliases": [],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-house-of-fraser",
+          "name": "House of Fraser building, Middlesbrough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-mands-middlesbrough",
+          "name": "Former Marks & Spencer building, Middlesbrough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-northern-studios",
+          "name": "Northern Studios and Screen Industries Production Village, Hartlepool",
+          "aliases": [
+            "Northern Studios",
+            "Production Village",
+            "Screen Industries Production Village"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-boho-zone",
+          "name": "Boho Zone, Middlesbrough",
+          "aliases": [
+            "Boho X",
+            "Boho"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-tees-central",
+          "name": "Tees Central (Tees Marshalling Yards) and Care and Health Innovation Zone",
+          "aliases": [
+            "Tees Central",
+            "Tees Marshalling Yards",
+            "Care and Health Innovation Zone"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "tv-darlington-economic-campus",
+          "name": "Darlington station quarter and Economic Campus",
+          "aliases": [
+            "Darlington Economic Campus",
+            "DEC"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "tv-stockton-waterfront",
+          "name": "Stockton Waterfront Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-middlesbrough-station",
+          "name": "Middlesbrough Station phase 3",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-hartlepool-regeneration",
+          "name": "Hartlepool town centre regeneration (Creative Destination)",
+          "aliases": [
+            "Middleton Grange",
+            "Innovation and Skills Quarter",
+            "Hartlepool Development Corporation"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "tv-seah-wind",
+          "name": "SeAH Wind monopile factory, Teesworks",
+          "aliases": [
+            "SeAH Wind"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },
@@ -1437,6 +3352,356 @@
           "aliases": [
             "HIL"
           ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-investment-fund",
+          "name": "LCR Investment Fund",
+          "aliases": [
+            "Strategic Investment Fund",
+            "SIF"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "lcr-industrial-strategy-zone",
+          "name": "LCR Industrial Strategy Zone",
+          "aliases": [
+            "ISZ",
+            "Life Sciences Innovation Zone"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-brownfield-housing",
+          "name": "Brownfield Land Fund and affordable housing programme",
+          "aliases": [
+            "Brownfield Land Fund",
+            "Recyclable Housing Investment Fund"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-transport-fund",
+          "name": "Transport for City Region's Fund",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-liverpool-manchester-rail",
+          "name": "Liverpool–Manchester rail (Northern Powerhouse Rail)",
+          "aliases": [
+            "Northern Powerhouse Rail",
+            "NPR"
+          ],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": false
+        },
+        {
+          "id": "lcr-daresbury-cryogenics",
+          "name": "National Cryogenic Facility, Sci-Tech Daresbury",
+          "aliases": [
+            "Sci-Tech Daresbury",
+            "Daresbury Laboratory",
+            "PsiQuantum"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-freeport",
+          "name": "Liverpool City Region Freeport",
+          "aliases": [
+            "LCR Freeport"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-investment-zone",
+          "name": "Liverpool City Region Investment Zone (Life Sciences Innovation Zone)",
+          "aliases": [
+            "Life Sciences Innovation Zone",
+            "LCR Investment Zone"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "lcr-3mg",
+          "name": "3MG, Widnes",
+          "aliases": [
+            "3MG",
+            "Mersey Multimodal Gateway"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-parkside",
+          "name": "Parkside, Newton-le-Willows",
+          "aliases": [
+            "Parkside"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-wirral-waters",
+          "name": "Wirral Waters",
+          "aliases": [],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-maghull",
+          "name": "Maghull Health Park",
+          "aliases": [
+            "Maghull Health Discovery Park"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-st-helens-campus",
+          "name": "St Helens Manufacturing and Innovation Campus",
+          "aliases": [
+            "Glass Futures"
+          ],
+          "type": "designation",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-earlsfield-park",
+          "name": "Earlsfield Park, Knowsley",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-paddington-village",
+          "name": "Paddington Village, Knowledge Quarter",
+          "aliases": [
+            "Paddington Village"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-watson-street",
+          "name": "Watson St Works, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-bootle",
+          "name": "Bootle town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-canning-place",
+          "name": "Canning Place (former Merseyside Police HQ)",
+          "aliases": [
+            "Canning Place"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-huyton",
+          "name": "Huyton town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-kirkby",
+          "name": "Kirkby town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-liverpool-waters",
+          "name": "Liverpool Waters",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-prescot",
+          "name": "Prescot town centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-st-helens-town-centre",
+          "name": "St Helens town centre regeneration",
+          "aliases": [
+            "St Helens Town Centre"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-woodside",
+          "name": "Woodside Waterfront, Birkenhead",
+          "aliases": [
+            "Woodside"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-dock-branch",
+          "name": "Dock Branch, Birkenhead",
+          "aliases": [
+            "Dock Branch Park"
+          ],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-mallory-irvine",
+          "name": "Mallory and Irvine buildings, Birkenhead",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-daresbury-park",
+          "name": "Daresbury Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-north-perimeter-road",
+          "name": "North Perimeter Road, Knowsley Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-littlewoods",
+          "name": "Littlewoods, Edge Lane",
+          "aliases": [
+            "Littlewoods Pools Building",
+            "Littlewoods Studios"
+          ],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "lcr-mea-park",
+          "name": "MEA Park, Wirral Waters",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-omega-west",
+          "name": "Omega West, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-parkside-east",
+          "name": "Parkside East (Tritax Symmetry)",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-haydock",
+          "name": "Haydock Industrial Estate sites",
+          "aliases": [
+            "Haydock Lane",
+            "Millfield Lane"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-southport-business-park",
+          "name": "Southport Business Park",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-cowley-hill",
+          "name": "Cowley Hill, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-festival-gardens",
+          "name": "Festival Gardens, South Liverpool",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "lcr-kings-dock",
+          "name": "King's Dock, Liverpool",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-bromborough-mod",
+          "name": "Former MOD site, Old Hall Road, Bromborough",
+          "aliases": [],
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true

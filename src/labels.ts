@@ -1,9 +1,11 @@
 import type { Asset, AssetKind, Scheme, SchemeType, Stage } from './schema';
 
-// Colour-blind-safe palette (Paul Tol, muted), one colour per region.
-// One colour per tier, matching the Local Growth team's own map: green for
-// priority regions, orange for regions we are watching.
-export const TIER_COLOURS = { priority: '#00876c', watching: '#e8630a' } as const;
+import brand from '../exports/brand.json';
+
+// One colour per tier, shared with the slide images and the council watcher's
+// digest map (exports/brand.json): CPC dark green for priority regions, CPC
+// orange for regions we are watching.
+export const TIER_COLOURS = { priority: brand.colours.priority, watching: brand.colours.watching } as const;
 /** Filled in from the data when it loads, so a tier change needs no code change. */
 export const REGION_COLOURS: Record<string, string> = {};
 

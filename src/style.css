@@ -113,8 +113,9 @@ label[for="moved-region"] { font-weight: bold; margin-right: 8px; }
 .specialisms { margin: 4px 0 2px; padding-left: 20px; }
 .specialisms li { margin-bottom: 2px; }
 .sector-list .hint { margin: 4px 0 0; }
-.swatch { border-color: #00876c; background: rgba(0, 135, 108, 0.2); }
-.swatch-watching { border-color: #e8630a; background: rgba(232, 99, 10, 0.12); }
+/* Tier colours: keep in step with exports/brand.json. */
+.swatch { border-color: #004038; background: rgba(0, 64, 56, 0.2); }
+.swatch-watching { border-color: #f46a25; background: rgba(244, 106, 37, 0.15); }
 .fold { margin: 20px 0; }
 .explain { margin: 4px 0 14px; font-size: 15px; }
 .explain summary { color: #1d70b8; cursor: pointer; text-decoration: underline; }

@@ -826,7 +826,7 @@
         "transport"
       ],
       "value_gbp_m": 1182,
-      "value_note": "£1.182bn settlement; £1.055bn spend forecast; £1.287bn cumulative approvals (over-programmed); Q1 2026/27 spend £75.4m; c.£125m local contributions.",
+      "value_note": "£1.182bn settlement; £1.055bn spend forecast; £1.287bn cumulative approvals (over-programmed); Q1 2026/27 spend £75.4m; c.£125m local contributions. November 2026 (Transport for City Regions): £216m for Category 2A schemes and £406m to portfolios approved; £1.558bn previously approved.",
       "funding": "DfT",
       "stage": "delivering",
       "status": "On track against DfT spend forecast at Q1 2026/27. Future reports to explain slippage of 40+ days.",
@@ -840,11 +840,21 @@
         {
           "title": "WMCA Investment Board minutes, 19 October 2026 (draft)",
           "url": "https://governance.wmca.org.uk/documents/s37914/IB%20MInutes%2019.10.26%20DRAFT.pdf"
+        },
+        {
+          "title": "WMCA, 13 November 2026: Rosewell Review Phase 2 / Transport for City Regions Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=2"
         }
       ],
       "confidence": "high",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Approved allocation of £0.216bn for Category 2A schemes and £0.406bn to portfolios; noted £1.558bn previously approved; approved first tranche of Independent Advisory Panel members; approved £58.5m revenue allocation and delegated distribution of remaining £21.5m to the Chief Finance Officer; noted Birmingham highways maintenance funding position.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=2"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "wm-cif-rif",
@@ -1031,11 +1041,21 @@
         {
           "title": "WMCA Board, 13 November 2026: Bus update report",
           "url": "https://governance.wmca.org.uk/documents/s37927/Bus%20Update%20Report.pdf"
+        },
+        {
+          "title": "WMCA, 13 November 2026: Bus Reform Update (Bus Franchising)",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37930#page=4"
         }
       ],
       "confidence": "low",
-      "history": [],
-      "last_checked": "2026-11-14"
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Progress and forthcoming milestones noted; a future report to cover the franchising commercial and operating model, customer service and contact arrangements, the passenger journey and day-one benefits, and engagement and consultation on future network changes.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37930#page=4"
+        }
+      ],
+      "last_checked": "2026-11-30"
     },
     {
       "id": "wm-construction-skills",
@@ -4078,7 +4098,7 @@
         "West Midlands Investment Partnership"
       ],
       "value_gbp_m": 3800,
-      "value_note": "£3.8bn: £800m from WMCA, £1.1bn committed by the West Midlands Pension Fund and £1.7bn from Homes England. Do not add this to scheme values: it funds them.",
+      "value_note": "£3.8bn: £800m from WMCA, £1.1bn committed by the West Midlands Pension Fund and £1.7bn from Homes England. Do not add this to scheme values: it funds them. November 2026: acceptance of investment tools up to £700m delegated; deployment waits for the programme business case.",
       "funding": "WMCA, West Midlands Pension Fund, Homes England",
       "unknowns": "First investments and governance. The National Wealth Fund is quoted in support but is not listed as a funder.",
       "confidence": "high",
@@ -4101,6 +4121,10 @@
         {
           "title": "Invest West Midlands: Mayor launches £3.8bn Futures Fund, 19 May 2026",
           "url": "https://www.investwestmidlands.com/news/2026/05/19/mayor-launches-3-8bn-futures-fund-war-chest-to-supercharge-west-midlands-economy/"
+        },
+        {
+          "title": "WMCA, 13 November 2026: WMCA Enhanced Investment Tools and Delivery Requirements",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=3"
         }
       ],
       "history": [
@@ -4108,9 +4132,14 @@
           "date": "2026-11-15",
           "change": "Record added.",
           "source": "https://www.investwestmidlands.com/news/2026/05/19/mayor-launches-3-8bn-futures-fund-war-chest-to-supercharge-west-midlands-economy/"
+        },
+        {
+          "date": "2026-11-13",
+          "change": "Delegated acceptance of investment tools up to £700m to the Section 73 Officer; approved increased Investment Team capacity; delegated approval of the Programme Business Case to the Investment Board; noted deployment will not commence until that case is approved.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=3"
         }
       ],
-      "last_checked": "2026-11-15"
+      "last_checked": "2026-11-30"
     },
     {
       "aliases": [
@@ -8360,29 +8389,41 @@
       "last_checked": "2026-11-30"
     },
     {
-      "aliases": [],
-      "value_gbp_m": null,
-      "value_note": "c.4,000 capacity; an estimated 186 FTE jobs.",
+      "aliases": [
+        "CMK:Live",
+        "Events venue, Central Milton Keynes",
+        "Old Bus Station"
+      ],
+      "value_gbp_m": 100,
+      "value_note": "c.4,000 capacity; an estimated 186 FTE jobs. December 2026: cost risen from c.£80m to c.£100m, funded from MKDP capital receipts.",
       "funding": "",
       "confidence": "high",
       "region": "mk",
-      "status_date": "2026-05-13",
-      "stage": "proposed",
+      "status_date": "2026-12-01",
+      "stage": "pipeline",
       "loc_precision": "area",
       "sources": [
         {
           "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
           "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        },
+        {
+          "title": "Milton Keynes City Council, 1 December 2026: Milton Keynes Development Partnership (MKDP) Business Plan 2027-28 Update",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34274#page=3"
+        },
+        {
+          "title": "Milton Keynes City Council, 1 December 2026: Milton Keynes Development Partnership (MKDP) Business Plan 2027-28 Update",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34275#page=1"
         }
       ],
       "id": "mk-events-venue",
-      "name": "Events venue, Central Milton Keynes",
+      "name": "CMK:Live events venue",
       "type": "capital_project",
       "themes": [
         "culture",
         "growth"
       ],
-      "status": "City centre venue for concerts, exhibitions and conferences, linked to the Lower Westside masterplan near the station.",
+      "status": "CMK:Live is a planned 4,000-capacity events venue in Central Milton Keynes, expected to cost about c£100m and attract around 370,000 visitors a year while helping to reinvent the Old Bus Station. Detailed planning is expected in mid-2027, construction towards the end of 2028 and opening in late 2030, with an estimated cost benefit ratio of 2:1.",
       "unknowns": "Cost, operator and timetable. Marker is approximate.",
       "lat": 52.0358,
       "lng": -0.7695,
@@ -8393,6 +8434,16 @@
           "date": "2026-11-30",
           "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
           "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "CMK:Live is a planned 4,000-capacity events venue in Central Milton Keynes, expected to cost about c£100m and attract around 370,000 visitors a year while helping to reinvent the Old Bus Station. Detailed planning is expected in mid-2027, construction towards the end of 2028 and opening in late 2030, with an estimated cost benefit ratio of 2:1.",
+          "source": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34274#page=3"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "MKDP's estimated construction cost for the new 4,000-capacity city centre music and multipurpose venue has risen from approximately £80 million to approximately £100 million as the scope has become clearer. The venue is described as MKDP's major placemaking investment, funded through capital receipts over a ten-year period.",
+          "source": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=34275#page=1"
         }
       ],
       "last_checked": "2026-11-30"
@@ -8563,6 +8614,10 @@
         {
           "title": "Milton Keynes Investment Prospectus 2026 (via the council announcement)",
           "url": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        },
+        {
+          "title": "Milton Keynes City Council, 18 November 2026: CL59 Councillors' Questions",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=4"
         }
       ],
       "id": "mk-east-west-rail",
@@ -8573,7 +8628,7 @@
         "growth"
       ],
       "status": "New direct rail links from Milton Keynes to Oxford (45 minutes) and Cambridge, via Bletchley.",
-      "unknowns": "Opening dates for each section are not given in the prospectus.",
+      "unknowns": "Start of Oxford–Milton Keynes services is delayed (Chiltern Railways and trade union issues outstanding, November 2026). Marker is approximate.",
       "lat": 51.9955,
       "lng": -0.736,
       "place": "Bletchley station",
@@ -8582,6 +8637,11 @@
           "date": "2026-11-30",
           "change": "Record added from Milton Keynes Investment Prospectus 2026 (via the council announcement).",
           "source": "https://www.milton-keynes.gov.uk/news/2026/milton-keynes-showcases-multi-billion-pound-investment-pipeline"
+        },
+        {
+          "date": "2026-11-18",
+          "change": "A councillor asked the Leader to set up a cross-party delegation to the Secretary of State for Transport over delays to the start of the Oxford to Milton Keynes rail service. The Leader said she had met East West Rail's Operating Director, said issues between Chiltern Railways and the trade unions remained outstanding, and agreed to share her correspondence and keep a meeting as an option.",
+          "source": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=4"
         }
       ],
       "last_checked": "2026-11-30"
@@ -11790,16 +11850,20 @@
     {
       "region": "bel",
       "aliases": [],
-      "value_note": "£12.1m City Deal contribution; £24.95m total planned capital investment (annual report 2024–25).",
+      "value_note": "£12.1m City Deal contribution; £24.95m total planned capital investment (annual report 2024–25). November 2026: estimated £23m–£28m; 143m cable-stayed bridge.",
       "funding": "Belfast Region City Deal and DfI",
       "confidence": "high",
       "type": "transport",
       "loc_precision": "site",
-      "status_date": "2025-09-23",
+      "status_date": "2026-11-25",
       "sources": [
         {
           "title": "Belfast Region City Deal Annual Report 2024–25",
           "url": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf"
+        },
+        {
+          "title": "Belfast City Council, 25 November 2026: 5.3 Lagan Pedestrian & Cycle Bridge",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=66"
         }
       ],
       "parent": "bel-brcd",
@@ -11810,7 +11874,7 @@
       ],
       "value_gbp_m": 24.95,
       "stage": "pipeline",
-      "status": "Bridge linking south and east Belfast to the city centre. Design and build contractor targeted for spring 2025, with up to 24 months to deliver.",
+      "status": "A 143m cable-stayed pedestrian and cycle bridge from the Gasworks site to Ormeau Embankment is at procurement stage, with an estimated cost of £23 to £28m. Progress had been held up by the A5 legal proceedings, and delivery is expected to take up to 24 months once a design-and-build contract is awarded.",
       "unknowns": "Contract award and opening date. Marker is approximate.",
       "lat": 54.59,
       "lng": -5.92,
@@ -11820,6 +11884,11 @@
           "date": "2026-11-30",
           "change": "Record added from the City Deal annual report 2024–25.",
           "source": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf"
+        },
+        {
+          "date": "2026-11-25",
+          "change": "A 143m cable-stayed pedestrian and cycle bridge from the Gasworks site to Ormeau Embankment is at procurement stage, with an estimated cost of £23 to £28m. Progress had been held up by the A5 legal proceedings, and delivery is expected to take up to 24 months once a design-and-build contract is awarded.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=66"
         }
       ],
       "last_checked": "2026-11-30"
@@ -11867,16 +11936,20 @@
         "BRT2",
         "Glider extension"
       ],
-      "value_note": "£35m City Deal contribution; £144.9m total planned capital investment (annual report 2024–25).",
+      "value_note": "£35m City Deal contribution; £144.9m total planned capital investment (annual report 2024–25). November 2026: estimated £124.5m; £48m secured (£35m City Deal, £13m DfI), so the project is being phased.",
       "funding": "Belfast Region City Deal and DfI",
       "confidence": "high",
       "type": "transport",
       "loc_precision": "region",
-      "status_date": "2025-09-23",
+      "status_date": "2026-11-25",
       "sources": [
         {
           "title": "Belfast Region City Deal Annual Report 2024–25",
           "url": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf"
+        },
+        {
+          "title": "Belfast City Council, 25 November 2026: 5.2 Belfast Rapid Transit Phase 2 – BRT2",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=65"
         }
       ],
       "parent": "bel-brcd",
@@ -11885,9 +11958,9 @@
       "themes": [
         "transport"
       ],
-      "value_gbp_m": 144.9,
+      "value_gbp_m": 124.5,
       "stage": "pipeline",
-      "status": "Extending rapid transit north to Newtownabbey and south to Lisburn and Castlereagh, and the CITI route to Queen's and City Hospital. Earliest go-live 2031.",
+      "status": "The Department for Infrastructure reports that extending the Glider to north and south Belfast, with links to Queen's University and Belfast City Hospital, is estimated at £124.5m, but only £35m from the Belfast Region City Deal and £13 million from the Department is secured. The project is being phased because of the shortfall; the Outline Business Case was approved in December 2025 and design consultants were appointed in April 2026.",
       "unknowns": "Routes in the city centre; extensions to Glengormley and Carryduff under study.",
       "lat": 54.597,
       "lng": -5.93,
@@ -11897,6 +11970,11 @@
           "date": "2026-11-30",
           "change": "Record added from the City Deal annual report 2024–25.",
           "source": "https://belfastregioncitydeal.co.uk/assets/files/BRCD-Annual-Report-2024-25.pdf"
+        },
+        {
+          "date": "2026-11-25",
+          "change": "The Department for Infrastructure reports that extending the Glider to north and south Belfast, with links to Queen's University and Belfast City Hospital, is estimated at £124.5m, but only £35m from the Belfast Region City Deal and £13 million from the Department is secured. The project is being phased because of the shortfall; the Outline Business Case was approved in December 2025 and design consultants were appointed in April 2026.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=65"
         }
       ],
       "last_checked": "2026-11-30"
@@ -14513,6 +14591,952 @@
           "date": "2026-11-30",
           "change": "Record added from the March 2026 Good Growth Fund report.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "£120m–£165m (2015 estimate, under review).",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "The York Street Interchange would replace signalised junctions with direct links between Westlink, M2 and M3, at an estimated £120m-£165m (2015 estimate, under review). No funding was identified, so scheme development is paused apart from placemaking and active travel work, and options were submitted to the Minister in July 2025.",
+      "status_date": "2026-11-25",
+      "sources": [
+        {
+          "title": "Belfast City Council, 25 November 2026: 5.1 York Street Interchange",
+          "url": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=64"
+        }
+      ],
+      "name": "York Street Interchange",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "at_risk",
+      "unknowns": "No funding identified; development paused apart from placemaking and active travel work. Marker is approximate.",
+      "lat": 54.6085,
+      "lng": -5.927,
+      "place": "York Street, Belfast",
+      "id": "bel-york-street-interchange",
+      "region": "bel",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/g12382/Public reports pack 25th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=10#page=64"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Sirocco Works",
+        "Sirocco Quays"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "site",
+      "confidence": "medium",
+      "status": "An application to renew outline planning permission for a large mixed-use development at the former Sirocco Works is under consideration. The scheme includes offices, homes, a hotel, leisure uses, public realm works and a replacement pedestrian bridge.",
+      "status_date": "2026-11-20",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Planning Information",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=99"
+        }
+      ],
+      "name": "Former Sirocco Works, Belfast",
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "pipeline",
+      "unknowns": "Outcome of the outline renewal; value and timetable. Marker is approximate.",
+      "lat": 54.6,
+      "lng": -5.918,
+      "place": "Former Sirocco Works, Short Strand, Belfast",
+      "id": "bel-former-sirocco-works",
+      "region": "bel",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=99"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "site",
+      "confidence": "medium",
+      "status": "Caerphilly Interchange, one of four strategic projects in the plan, was estimated to be over budget. Value engineering had brought costs down significantly, with the aim of bringing the project back within budget.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 1 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "name": "Caerphilly Interchange",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "delivering",
+      "unknowns": "Budget and timetable. Part of the item is exempt. Marker is approximate.",
+      "lat": 51.5717,
+      "lng": -3.2183,
+      "place": "Caerphilly station",
+      "id": "ccr-caerphilly-interchange",
+      "region": "ccr",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "The cost profile of the Cynon Gateway Link Road, a strategic project, changed after a significant change to its procurement strategy intended to remove risks early. Officers said this was likely to improve delivery of the scheme.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 1 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "name": "Cynon Gateway Link Road",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "stage": "delivering",
+      "unknowns": "Revised cost profile. Exact alignment not confirmed. Part of the item is exempt. Marker is approximate.",
+      "lat": 51.7,
+      "lng": -3.4,
+      "place": "Cynon Valley, Rhondda Cynon Taf",
+      "id": "ccr-cynon-gateway-link-road",
+      "region": "ccr",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "Old Green"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "site",
+      "confidence": "medium",
+      "status": "Risks had been identified for the Old Green scheme in Newport, and measures were being taken to bring it back within its timeframe. A member argued that, as a nationally recognised Burns scheme, it should have its own dedicated funding stream, and a follow-up meeting with the Deputy Transport Minister was proposed.",
+      "status_date": "2026-11-12",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 12 November 2026: Regional Transport Delivery Plan Quarter 1 Progress Report 26/27",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "name": "Old Green interchange, Newport",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "at_risk",
+      "unknowns": "Revised timetable; whether a dedicated funding stream is agreed. Part of the item is exempt. Marker is approximate.",
+      "lat": 51.589,
+      "lng": -2.994,
+      "place": "Old Green roundabout, Newport",
+      "id": "ccr-old-green-scheme-newport",
+      "region": "ccr",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/public-rtsc-meeting-02.10.26-minutes.pdf#page=3"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "LGF"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "region",
+      "confidence": "medium",
+      "status": "Approved in principle the LGF governance, programme and financial management arrangements from 1 April 2027; delegated submission of the draft LGF Delivery Plan to Welsh Government by 30 November 2026; delegated authority to contract with Rhondda Cynon Taf CBC to support LGF administration in 2027/28 and 2028/29. From 1 April 2027 the South East Wales CJC will take over as regional strategic lead for the UK Local Growth Fund, receiving its allocation directly from Welsh Government and leading prioritisation, selection and portfolio management. Welsh Government has allocated £260m of the £546.5m Welsh LGF to South East Wales over 2026/27 to 2028/29, with Rhondda Cynon Taf County Borough Council continuing to provide administration.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: Local Growth Fund",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=2"
+        },
+        {
+          "title": "South East Wales CJC, 23 November 2026: Local Growth Fund",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/report-pack-1.pdf#page=193"
+        }
+      ],
+      "id": "ccr-local-growth-fund",
+      "name": "Local Growth Fund (South East Wales)",
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "stage": "approved",
+      "unknowns": "Allocation amount and projects.",
+      "lat": 51.55,
+      "lng": -3.2,
+      "place": "Cardiff Capital Region",
+      "region": "ccr",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=2"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "region",
+      "confidence": "medium",
+      "status": "Agreed with Officers' recommendations as per report (details exempt from publication).",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "South East Wales CJC, 23 November 2026: National Wealth Fund – Strategic Partnership Update",
+          "url": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=3"
+        }
+      ],
+      "name": "National Wealth Fund strategic partnership",
+      "type": "governance",
+      "themes": [
+        "growth"
+      ],
+      "stage": "delivering",
+      "unknowns": "Exempt: the details of the decision were not published.",
+      "lat": 51.55,
+      "lng": -3.2,
+      "place": "Cardiff Capital Region",
+      "id": "ccr-national-wealth-fund-strategic-partnership",
+      "region": "ccr",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://www.cardiffcapitalregion.wales/wp-content/uploads/2026/11/decision-register-23-november-2026.pdf#page=3"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "SDGZ",
+        "A50 South Derbyshire Growth Zone"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£4,103,482 awarded under delegated approval; protects £49m of Levelling Up Fund. Unlocks up to 4,250 homes and 5,800 jobs.",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "The South Derbyshire Growth Zone A50 road scheme is described as essential to growth at Infinity Park, unlocking up to 4250 homes and 5800 FTE jobs. Regional funding has been used to accelerate the scheme, protecting £49m of Levelling Up Funding that faced a rigid delivery deadline. That the award of £4,103,482 under delegated approval be noted, and that the remaining funding request not endorsed at this stage be noted.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=3"
+        },
+        {
+          "title": "EMCCA, 7 December 2026: Transport funding decisions",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=2"
+        }
+      ],
+      "id": "em-south-derbyshire-growth-zone",
+      "name": "South Derbyshire Growth Zone (A50)",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "housing",
+        "growth"
+      ],
+      "stage": "delivering",
+      "unknowns": "The remaining funding request was not endorsed. Marker is approximate.",
+      "lat": 52.87,
+      "lng": -1.49,
+      "place": "A50, South Derbyshire",
+      "parent": "em-infinity-park",
+      "region": "em",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=3"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "The East Midlands Investment Zone is described as a £160 million, ten-year programme across Infinity Park Derby, Hartington Staveley and Explore Park, with capital to be aligned to priority innovation assets, including exploring an Infinity Technology Centre at Infinity Park Derby. The Freeport, which includes Ratcliffe-on-Soar Power Station, will explore investment in high-performance computing, automotive and low-carbon capabilities.",
+      "status_date": "2026-11-23",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+        }
+      ],
+      "name": "Infinity Technology Centre, Infinity Park Derby",
+      "type": "capital_project",
+      "themes": [
+        "innovation"
+      ],
+      "stage": "proposed",
+      "unknowns": "Being explored: no value or timetable. Marker is approximate.",
+      "lat": 52.876,
+      "lng": -1.466,
+      "place": "Infinity Park, Derby",
+      "parent": "em-infinity-park",
+      "id": "em-infinity-technology-centre-infinity-park-derby",
+      "region": "em",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 4,
+      "value_note": "Gap funding up to £4m.",
+      "funding": "",
+      "loc_precision": "site",
+      "confidence": "medium",
+      "status": "That the gap funding of up to £4,000,000 for the completion of the A60 Nottingham Road Junction scheme be approved, subject to finalised costings, recalculation of value for money assessments and completion of an appropriate Grant Funding Agreement with Nottinghamshire County Council.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Transport funding decisions",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=2"
+        }
+      ],
+      "name": "A60 Nottingham Road junction, Mansfield",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "approved",
+      "unknowns": "Final costings and grant agreement. Marker is approximate.",
+      "lat": 53.132,
+      "lng": -1.193,
+      "place": "Nottingham Road, Mansfield",
+      "id": "em-a60-nottingham-road-junction-mansfield",
+      "region": "em",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=2"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "Phase 1 emergency works: £3.18m recommended. Phase 2 permanent bridge: £21.75m indicative, unfunded. Figures differ within the paper (£22.55m to £28.44m).",
+      "funding": "",
+      "loc_precision": "site",
+      "confidence": "medium",
+      "status": "Investment Committee is recommended to approve £3,184,164 from the Mayoral Transport Fund towards Phase 1 emergency works, which Derby City Council has already carried out at risk: demolition of the unsafe bridge, riverbank stabilisation and reinstatement of the temporary Walter's Walkway crossing. The request is £254,205 lower than at the October meeting, when the decision was deferred, and comprises £3,084,164 of expenditure plus £100,000 contingency. A permanent pedestrian and cycle bridge (Phase 2) has an indicative forecast cost of £21.75m, and no funding package has yet been identified. Construction is not expected to start until Spring 2030 at the earliest, with completion in 2031, and private sector, Section 106, public partner and grant sources will be explored in the Outline Business Case. A permanent replacement bridge for pedestrians, cyclists and emergency-access vehicles (Phase 2) is projected to need around £25m of further regional or national investment, and will be the subject of a separate business case. The ITP/Haskoning assessment gives the whole scheme a BCR of between 2.05 and 2.06 on a total cost of £22.55m, while the paper elsewhere puts the potential lifetime cost of both phases at £28.44m.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 7 December 2026: Darley Abbey Mills Bridge Funding",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4798#page=1"
+        },
+        {
+          "title": "EMCCA, 7 December 2026: Darley Abbey Mills Bridge Funding",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4798#page=7"
+        },
+        {
+          "title": "EMCCA, 7 December 2026: Darley Abbey Mills Bridge Funding",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4799#page=4"
+        }
+      ],
+      "id": "em-darley-abbey-mills-bridge",
+      "name": "Darley Abbey Mills bridge, Derby",
+      "type": "transport",
+      "themes": [
+        "transport",
+        "culture"
+      ],
+      "stage": "at_risk",
+      "unknowns": "No funding package for the permanent bridge; construction not before spring 2030. Marker is approximate.",
+      "lat": 52.945,
+      "lng": -1.48,
+      "place": "Darley Abbey Mills, Derby",
+      "region": "em",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4798#page=1"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "MTF",
+        "Transport for City Regions",
+        "TCR"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Almost £2.2bn over six years; the Transport for City Regions award is £2bn of this.",
+      "funding": "",
+      "loc_precision": "region",
+      "confidence": "medium",
+      "status": "EMCCA now holds a six-year transport settlement of almost £2.2bn through the consolidated Mayoral Transport Fund, the largest and longest funding commitment the region has had. 2026/27 is the first and smallest year of the programme, and officers flag the challenge of scaling up delivery. The Transport for City Regions award of £2bn over six years is the largest item in the capital programme, rising from £239m in 2027-28 to £435m in 2031-32. A separate TCR revenue element of £14.38m in 2027-28 will develop the pipeline of transport investment projects and build capacity. That the regional Local Transport Delivery Plan be endorsed for submission to DfT in accordance with the Mayoral Transport Fund grant conditions. A Transport Investment Programme implementation report is scheduled for the 22 March 2027 meeting. It will update the committee on progress with the Transport for City Regions programme.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 3 December 2026: Transport Investment Programme Delivery Progress Highlights",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=5"
+        },
+        {
+          "title": "EMCCA, 23 November 2026: Draft EMCCA Budget 2027/28 and Medium-Term Financial Plan 2027-2032",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4755#page=18"
+        },
+        {
+          "title": "EMCCA, 3 December 2026: Local transport delivery plan",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4783#page=2"
+        },
+        {
+          "title": "EMCCA, 7 December 2026: Investment Committee Work Programme",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4804#page=1"
+        }
+      ],
+      "id": "em-mayoral-transport-fund",
+      "name": "Mayoral Transport Fund (East Midlands)",
+      "type": "fund",
+      "themes": [
+        "transport"
+      ],
+      "stage": "delivering",
+      "unknowns": "Scheme list.",
+      "lat": 53,
+      "lng": -1.3,
+      "place": "East Midlands",
+      "region": "em",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4787#page=5"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "LGF"
+      ],
+      "value_gbp_m": 107,
+      "value_note": "£107m: £47m revenue and £60m capital; 18 projects.",
+      "funding": "",
+      "loc_precision": "region",
+      "confidence": "medium",
+      "status": "The cluster funding comes from EMCCA's Local Growth Fund envelope of £107m, which is £47m revenue and £60m capital. The Investment Committee has aligned LGF thematic funds to Innovation, Scale up and Cluster Development, and the IPF will drive how those funds are commissioned. The £107 million Local Growth Fund funds 18 projects across themes including Innovation and Cluster Development and Business Growth and Development, but it is likely to be withdrawn and replaced by a notional 20% share of regional business rates from 2027-28. LGF commitments would then be funded from general EMCCA resources, and every 1% growth in the taxable base could yield £1.6m in extra income. That the progress to date be noted in addition to the forward look for the Local Growth Fund Programme.",
+      "status_date": "2026-12-07",
+      "sources": [
+        {
+          "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4760#page=9"
+        },
+        {
+          "title": "EMCCA, 23 November 2026: Draft EMCCA Budget 2027/28 and Medium-Term Financial Plan 2027-2032",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4755#page=10"
+        },
+        {
+          "title": "EMCCA, 7 December 2026: Local growth fund - project update and approvals",
+          "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+        }
+      ],
+      "id": "em-local-growth-fund",
+      "name": "Local Growth Fund (East Midlands)",
+      "type": "fund",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "stage": "delivering",
+      "unknowns": "Project list.",
+      "lat": 53,
+      "lng": -1.3,
+      "place": "East Midlands",
+      "region": "em",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4760#page=9"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "Residents petitioned about parking and highway safety during the H10 Bletcham Way Extension works, including the closure of roundabout access to Gregories Drive. The Cabinet member agreed to ask officers to keep parking, traffic and temporary bus stop arrangements under review as the works progress.",
+      "status_date": "2026-11-18",
+      "sources": [
+        {
+          "title": "Milton Keynes City Council, 18 November 2026: CL57 Petitions",
+          "url": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=1"
+        }
+      ],
+      "name": "H10 Bletcham Way extension",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "delivering",
+      "unknowns": "Cost and completion date. Marker is approximate.",
+      "lat": 52.003,
+      "lng": -0.727,
+      "place": "Bletcham Way, Milton Keynes",
+      "id": "mk-h10-bletcham-way-extension",
+      "region": "mk",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://milton-keynes.moderngov.co.uk/mgConvert2PDF.aspx?ID=31470#page=1"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [
+        "HALO",
+        "FORT"
+      ],
+      "value_gbp_m": 13.37,
+      "value_note": "£13.37m total; £5m MCA grant (£3m HALO, £2m FORT).",
+      "funding": "",
+      "loc_precision": "site",
+      "confidence": "medium",
+      "status": "The assurance summary recommends approving the Full Business Case for Project Caerus, a UKAEA proposal under the Investment Zone programme to build two experimental test rigs (the HALO high heat flux laser and the FORT robotics rig) at UKAEA South Yorkshire at the AMRC in Rotherham. The total scheme cost is £13,367,065, with an MCA grant of £5,000,000 split as £3,000,000 to HALO and £2,000,000 to FORT, and a Memorandum of Understanding on a strategic partnership between SYMCA and UKAEA is to be a funding agreement condition.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "SYMCA, 24 November 2026: Supplement: Programme Assurance Summaries",
+          "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23227#page=10"
+        }
+      ],
+      "name": "Project Caerus (UKAEA)",
+      "type": "capital_project",
+      "themes": [
+        "innovation"
+      ],
+      "stage": "business_case",
+      "unknowns": "Whether the board approved the full business case. Marker is approximate.",
+      "lat": 53.387,
+      "lng": -1.37,
+      "place": "UKAEA South Yorkshire, AMRC, Rotherham",
+      "parent": "sy-investment-zone",
+      "id": "sy-project-caerus",
+      "region": "sy",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23227#page=10"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 85,
+      "value_note": "£85m grant over the Integrated Settlement period.",
+      "funding": "",
+      "loc_precision": "region",
+      "confidence": "medium",
+      "status": "The City Densification Fund comprises £85m of grant over the Integrated Settlement period, with three schemes profiled so far. Moorfoot is forecast to spend £2.4m and Rotherham Gateway £10.5m in 2026/27 (including a significant land purchase), while Sheffield Station Campus is not forecast to start until 2027/28.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "SYMCA, 24 November 2026: Quarter 2 Budget 2026/27 Update & Budget Development 2027/28",
+          "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23217#page=6"
+        }
+      ],
+      "name": "City Densification Fund",
+      "type": "fund",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "stage": "delivering",
+      "unknowns": "Further schemes beyond Moorfoot, Rotherham Gateway and Sheffield Station Campus.",
+      "lat": 53.4,
+      "lng": -1.4,
+      "place": "South Yorkshire",
+      "id": "sy-city-densification-fund",
+      "region": "sy",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23217#page=6"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "Assurance recommendation is to approve subject to conditions, with payment on defrayal; this is a recommendation, not a recorded board decision.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "SYMCA, 24 November 2026: Supplement: Programme Assurance Summaries",
+          "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23228#page=8"
+        }
+      ],
+      "name": "Cudworth Parkway housing",
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "stage": "business_case",
+      "unknowns": "Value, homes and decision. Marker is approximate.",
+      "lat": 53.57,
+      "lng": -1.42,
+      "place": "Cudworth, Barnsley",
+      "id": "sy-cudworth-parkway-housing-programme",
+      "region": "sy",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23228#page=8"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 10,
+      "value_note": "£10m, fully SYMCA-funded; 250m bus lane and 1.75km of segregated cycle route.",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "The Doncaster Southern Gateway to City Centre Connectivity scheme would add bus priority on Cleveland Street and active travel infrastructure, including 250 metres of new bus lane and 1.75 km of segregated cycle infrastructure. SYMCA would fund the full £10m, and delegated in-principle OBC approval with progression to FBC is recommended.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "SYMCA, 24 November 2026: Programme Approvals",
+          "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23221#page=9"
+        }
+      ],
+      "name": "Doncaster Southern Gateway to city centre connectivity",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "business_case",
+      "unknowns": "Full business case. Marker is approximate.",
+      "lat": 53.52,
+      "lng": -1.133,
+      "place": "Cleveland Street, Doncaster",
+      "parent": "sy-doncaster-city-centre",
+      "id": "sy-doncaster-southern-gateway-to-city-centre-connec",
+      "region": "sy",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23221#page=9"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 13.45,
+      "value_note": "£13.45m, fully SYMCA-funded.",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "City of Doncaster Council's Northern Centre Local Improvements scheme would deliver segregated cycle routes, crossings, public realm and traffic calming across Doncaster's Northern Local Centres, with SYMCA funding the full £13.45m. Delegated approval for progression to full approval is recommended, and the scheme would connect with the Active Travel Fund 3 route. Officers seek delegated authority to give Northern Local Centres Improvements full approval and a £13.45m grant. At £13.45m it is the largest single award in the paper, though the paper's text gives no further detail beyond Appendix 1.",
+      "status_date": "2026-11-24",
+      "sources": [
+        {
+          "title": "SYMCA, 24 November 2026: Programme Approvals",
+          "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23221#page=5"
+        },
+        {
+          "title": "SYMCA, 24 November 2026: Programme Approvals",
+          "url": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23220#page=2"
+        }
+      ],
+      "id": "sy-doncaster-northern-centres",
+      "name": "Doncaster Northern Local Centres improvements",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "approved",
+      "unknowns": "Which centres and timetable. Marker is approximate.",
+      "lat": 53.56,
+      "lng": -1.15,
+      "place": "Northern Doncaster",
+      "region": "sy",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.southyorkshire-ca.gov.uk/mgConvert2PDF.aspx?ID=23221#page=5"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 12.8,
+      "value_note": "£12.8m CRSTS/TCR allocation to Birmingham City Council.",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "Approved a £12.8m CRSTS/TCR funding allocation to Birmingham City Council, delegated authority to agree grant terms, requested a progress report on delivery and cross-authority collaboration, and noted funding changes to the East Birmingham to Solihull Corridor (Bordesley Green) and Birmingham Snow Hill Growth schemes.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: A45 Coventry Road Cycle Route Phase 2",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=5"
+        }
+      ],
+      "name": "A45 Coventry Road cycle route phase 2",
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "stage": "approved",
+      "unknowns": "Delivery timetable. Marker is approximate.",
+      "lat": 52.468,
+      "lng": -1.835,
+      "place": "Coventry Road, Birmingham",
+      "id": "wm-a45-coventry-road-cycle-route-phase-2",
+      "region": "wm",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=5"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "The OBC submission deadline extension to December 2028 was approved, on condition that any use of contingency needs WMCA's prior written agreement and that Solihull MBC agrees milestones with the Investment Programme Team. Authority was delegated to agree grant terms.",
+      "status_date": "2026-11-13",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Chelmsley Wood Town Centre Change Request",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=6"
+        }
+      ],
+      "name": "Chelmsley Wood town centre regeneration",
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "stage": "business_case",
+      "unknowns": "Value; part of the item is exempt. Outline business case now due December 2028. Marker is approximate.",
+      "lat": 52.479,
+      "lng": -1.736,
+      "place": "Chelmsley Wood, Solihull",
+      "id": "wm-chelmsley-wood-town-centre-regeneration",
+      "region": "wm",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=6"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": 2,
+      "value_note": "£2m Local Growth Fund in principle.",
+      "funding": "",
+      "loc_precision": "area",
+      "confidence": "medium",
+      "status": "Approve £2m in principle for the Scarborough Skills Village and £1m in principle for the York Construction Skills Centre, both subject to Full Business Case; approve a £2m skills capital programme; a report on the remaining £12m is due in early 2027.",
+      "status_date": "2026-11-06",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Local Growth Fund - Capital Update",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=15"
+        }
+      ],
+      "id": "yny-scarborough-skills-village",
+      "name": "Scarborough Skills Village",
+      "type": "capital_project",
+      "themes": [
+        "skills"
+      ],
+      "stage": "business_case",
+      "unknowns": "Full business case; exact site. Marker is approximate.",
+      "lat": 54.265,
+      "lng": -0.425,
+      "place": "Scarborough",
+      "parent": "yny-scarborough-mdz",
+      "region": "yny",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=15"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "id": "yny-york-construction-skills-centre",
+      "region": "yny",
+      "name": "York Construction Skills Centre",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "skills",
+        "housing"
+      ],
+      "value_gbp_m": 1,
+      "value_note": "£1m Local Growth Fund in principle.",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Approve £2m in principle for the Scarborough Skills Village and £1m in principle for the York Construction Skills Centre, both subject to Full Business Case; approve a £2m skills capital programme; a report on the remaining £12m is due in early 2027.",
+      "status_date": "2026-11-06",
+      "unknowns": "Full business case; exact site. Marker is approximate.",
+      "lat": 53.96,
+      "lng": -1.08,
+      "loc_precision": "area",
+      "place": "York",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Local Growth Fund - Capital Update",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=15"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2201#page=15"
+        }
+      ],
+      "last_checked": "2026-11-30"
+    },
+    {
+      "aliases": [],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "loc_precision": "region",
+      "confidence": "medium",
+      "status": "The Board approved the Defence & Security proposition paper and its recommendations, for recommendation to the GCR Cabinet and presentation to MOD Ministers and senior officials. The Cabinet welcomed the presentation and the potential defence proposals, and noted that an update would follow discussions with the MOD. Actions noted: GEL to lead development of a GCR defence & security proposition (shared via SE); Strathclyde and Glasgow universities' research profiles to be incorporated, with an update to the GEL Board of 5 October 2026; the Defence & Security sub-group to produce an updated GCR defence cluster covering High Value Manufacturing, Data/AI and other MOD technologies; an 'influencing matrix' to be populated; Sir Simon Lister to update co-Chairs on a meeting with senior MOD officials in Glasgow; the GCR Cabinet Chair to consider presenting the GEL defence & security presentation to Cabinet.",
+      "status_date": "2026-11-17",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: The Defence & Security Sector Proposition for Glasgow City Region",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT810G#page=7"
+        },
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: GCR Defence proposition - Presentation noted.",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT0GZ3#page=4"
+        },
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: The Defence Sector Opportunity in Glasgow City Region",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT8181Z3Z3#page=5"
+        }
+      ],
+      "id": "gcr-defence-security-proposition",
+      "name": "Glasgow City Region defence and security proposition",
+      "type": "strategy",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "stage": "approved",
+      "unknowns": "Outcome of discussions with the MOD.",
+      "lat": 55.86,
+      "lng": -4.25,
+      "place": "Glasgow City Region",
+      "region": "gcr",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT810G#page=7"
         }
       ],
       "last_checked": "2026-11-30"

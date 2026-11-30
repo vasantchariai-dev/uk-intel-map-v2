@@ -417,6 +417,22 @@
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true
+        },
+        {
+          "id": "wm-a45-coventry-road-cycle-route-phase-2",
+          "name": "A45 Coventry Road cycle route phase 2",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wm-chelmsley-wood-town-centre-regeneration",
+          "name": "Chelmsley Wood town centre regeneration",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
         }
       ]
     },
@@ -612,6 +628,50 @@
           ],
           "type": "fund",
           "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "ccr-caerphilly-interchange",
+          "name": "Caerphilly Interchange",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-cynon-gateway-link-road",
+          "name": "Cynon Gateway Link Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ccr-old-green-scheme-newport",
+          "name": "Old Green interchange, Newport",
+          "aliases": [
+            "Old Green"
+          ],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "ccr-local-growth-fund",
+          "name": "Local Growth Fund (South East Wales)",
+          "aliases": [
+            "LGF"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "ccr-national-wealth-fund-strategic-partnership",
+          "name": "National Wealth Fund strategic partnership",
+          "aliases": [],
+          "type": "governance",
+          "stage": "delivering",
           "mapped": false
         }
       ]
@@ -944,6 +1004,14 @@
           "type": "capital_project",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "gcr-defence-security-proposition",
+          "name": "Glasgow City Region defence and security proposition",
+          "aliases": [],
+          "type": "strategy",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },
@@ -1184,6 +1252,25 @@
           "type": "programme",
           "stage": "delivering",
           "mapped": false
+        },
+        {
+          "id": "bel-york-street-interchange",
+          "name": "York Street Interchange",
+          "aliases": [],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "bel-former-sirocco-works",
+          "name": "Former Sirocco Works, Belfast",
+          "aliases": [
+            "Sirocco Works",
+            "Sirocco Quays"
+          ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
         }
       ]
     },
@@ -1420,6 +1507,49 @@
           "type": "private_investment",
           "stage": "pipeline",
           "mapped": true
+        },
+        {
+          "id": "sy-project-caerus",
+          "name": "Project Caerus (UKAEA)",
+          "aliases": [
+            "HALO",
+            "FORT"
+          ],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "sy-city-densification-fund",
+          "name": "City Densification Fund",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "sy-cudworth-parkway-housing-programme",
+          "name": "Cudworth Parkway housing",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "sy-doncaster-southern-gateway-to-city-centre-connec",
+          "name": "Doncaster Southern Gateway to city centre connectivity",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "sy-doncaster-northern-centres",
+          "name": "Doncaster Northern Local Centres improvements",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
         }
       ]
     },
@@ -1630,6 +1760,63 @@
           "type": "designation",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "em-south-derbyshire-growth-zone",
+          "name": "South Derbyshire Growth Zone (A50)",
+          "aliases": [
+            "SDGZ",
+            "A50 South Derbyshire Growth Zone"
+          ],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "em-infinity-technology-centre-infinity-park-derby",
+          "name": "Infinity Technology Centre, Infinity Park Derby",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "em-a60-nottingham-road-junction-mansfield",
+          "name": "A60 Nottingham Road junction, Mansfield",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "em-darley-abbey-mills-bridge",
+          "name": "Darley Abbey Mills bridge, Derby",
+          "aliases": [],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "em-mayoral-transport-fund",
+          "name": "Mayoral Transport Fund (East Midlands)",
+          "aliases": [
+            "MTF",
+            "Transport for City Regions",
+            "TCR"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "em-local-growth-fund",
+          "name": "Local Growth Fund (East Midlands)",
+          "aliases": [
+            "LGF"
+          ],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
         }
       ]
     },
@@ -1792,6 +1979,22 @@
           "type": "private_investment",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "yny-scarborough-skills-village",
+          "name": "Scarborough Skills Village",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "yny-york-construction-skills-centre",
+          "name": "York Construction Skills Centre",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
         }
       ]
     },
@@ -1896,10 +2099,14 @@
         },
         {
           "id": "mk-events-venue",
-          "name": "Events venue, Central Milton Keynes",
-          "aliases": [],
+          "name": "CMK:Live events venue",
+          "aliases": [
+            "CMK:Live",
+            "Events venue, Central Milton Keynes",
+            "Old Bus Station"
+          ],
           "type": "capital_project",
-          "stage": "proposed",
+          "stage": "pipeline",
           "mapped": true
         },
         {
@@ -1967,6 +2174,14 @@
             "SCIoT"
           ],
           "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "mk-h10-bletcham-way-extension",
+          "name": "H10 Bletcham Way extension",
+          "aliases": [],
+          "type": "transport",
           "stage": "delivering",
           "mapped": true
         }

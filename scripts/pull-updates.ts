@@ -48,14 +48,18 @@ const branches = git('for-each-ref', '--format=%(refname:short)', 'refs/remotes/
 
 const schemes: Scheme[] = JSON.parse(readFileSync(join(DATA, 'schemes.json'), 'utf8')).schemes;
 const byId = new Set(schemes.map((s) => s.id));
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = (s: string) =>
+  s.toLowerCase().replace(/&/g, ' and ').replace(/^the\s+/, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// "Smithfield, Birmingham", "Arden Cross, Solihull (HS2 Interchange)" and "BRT2 – Belfast Rapid Transit"
+// also match "Smithfield", "Arden Cross" and "Belfast Rapid Transit".
+const variants = (n: string) => [n, n.split(',')[0], n.split(' (')[0], ...n.split(/\s[–—-]\s/)];
 const namesByRegion = new Map<string, Set<string>>();
 for (const s of schemes) {
   const set = namesByRegion.get(s.region) ?? new Set<string>();
-  // "Smithfield, Birmingham" and "Arden Cross, Solihull (HS2 Interchange)" also match "Smithfield" and "Arden Cross".
-  for (const n of [s.name, ...s.aliases]) for (const v of [n, n.split(',')[0], n.split(' (')[0]]) set.add(norm(v));
+  for (const n of [s.name, ...s.aliases]) for (const v of variants(n)) set.add(norm(v));
   namesByRegion.set(s.region, set);
 }
+const knownName = (region: string, name: string) => variants(name).some((v) => namesByRegion.get(region)?.has(norm(v)));
 
 mkdirSync(UPDATES, { recursive: true });
 const logPath = join(UPDATES, 'pulled.json');
@@ -83,7 +87,7 @@ for (const branch of branches) {
     const dropped: string[] = [];
     const patches = doc.patches.filter((p) => byId.has(p.id) || (dropped.push(`patch for ${p.id}: not on the map`), false));
     const fresh = doc.new.filter((n) => {
-      const known = byId.has(n.id) || namesByRegion.get(n.region)?.has(norm(n.name));
+      const known = byId.has(n.id) || knownName(n.region, n.name);
       if (known) dropped.push(`new scheme "${n.name}": the map already tracks it`);
       return !known;
     });

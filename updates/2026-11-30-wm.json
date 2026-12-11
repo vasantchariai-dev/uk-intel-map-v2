@@ -1,0 +1,138 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "wm",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-11-30"
+  },
+  "patches": [
+    {
+      "id": "wm-crsts",
+      "changes": {
+        "status": "The progress made on the CRSTS programme during Quarter 1 of 2026/2027 was noted; future reports will explain milestone slippage of 40 days or more and quarterly variances above 10%.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Update Report - City Region Sustainable Transport Settlement",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=2"
+      },
+      "evidence": {
+        "quote": "Quarter 1 spend was £75.4m, with £10.5m of additional approvals made during the period.",
+        "page": 2,
+        "summary": "The CRSTS programme was reported as on track against the £1.055bn spend forecast agreed with the Department for Transport, with Quarter 1 spend of £75.4m and £10.5m of additional approvals. Cumulative approvals stood at £1.287 bn against the £1.182 bn settlement under an overprogramming approach, and local contributions of about £125m exceed the £120m Department for Transport requirement.",
+        "finding_id": "3ddda0446f3e"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-investment-programme",
+      "changes": {
+        "status": "The programme funding status, affordable limit and delivery update were noted.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=1"
+      },
+      "evidence": {
+        "quote": "approved grant funding within the Regional Investment Programme stood at £835.2m on 30 September 2026",
+        "page": 1,
+        "summary": "Approved grant funding within the Regional Investment Programme stood at £835.2m on 30 September 2026, unchanged from the previous meeting, with £757.5m used to fund eligible expenditure to 31 August 2026. Eleven schemes were rated red for completion dates, and the assurance team is working with sponsors on Change Requests to extend those dates.",
+        "finding_id": "625db2529fee"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-cif-rif",
+      "changes": {
+        "status": "A loan of £9,000,000.00 for a term of 2 years was approved, with final terms delegated to the Director of Commercial and Investment.",
+        "status_date": "2026-11-16"
+      },
+      "source": {
+        "title": "WMCA, 16 November 2026: Bridges & Graftongate 95 JV- CIF loan",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37878#page=4"
+      },
+      "evidence": {
+        "quote": "bringing back 4.9 acres of brownfield land back into economic use at a key employment location",
+        "page": 4,
+        "summary": "The board approved a £9,000,000.00 Commercial Investment Fund/Residential Investment Fund loan over 2 years to support an industrial and office development. The scheme would bring 4.9 acres of brownfield land back into economic use at a key employment location, which is not named in the minutes.",
+        "finding_id": "bc5576a99aae"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "wm-futures-fund",
+      "changes": {
+        "status": "Delegated acceptance of investment tools up to £700m to the Section 73 Officer; approved increased Investment Team capacity; delegated approval of the Programme Business Case to the Investment Board; noted deployment will not commence until that case is approved.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: WMCA Enhanced Investment Tools and Delivery Requirements",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=3"
+      },
+      "evidence": {
+        "quote": "acceptance and future deployment of new debt and grant-based investment tools with a potential total value of up to £700m",
+        "page": 3,
+        "summary": "The Board delegated authority to accept new debt and grant-based investment tools worth up to £700m and approved more capacity in the WMCA Investment Team. Deployment will not start until a Programme Business Case is approved by the Investment Board, and the wider West Midlands Futures Fund may support a broader investment pipeline.",
+        "finding_id": "e16b0da3d1c6"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wm-investment-zone",
+      "changes": {
+        "status": "The minutes of the Investment Zone Board held on 29 July 2026 were approved.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: Investment Zone Board - 29 July 2026",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37918#page=7"
+      },
+      "evidence": {
+        "quote": "The board considered the minutes of the inquorate Investment Zone Board held on 29 July 2026.",
+        "page": 7,
+        "summary": "The Board approved the minutes of the Investment Zone Board meeting of 29 July 2026, which was inquorate. No details of the Investment Zone business are given in these minutes.",
+        "finding_id": "46c28b5423f8"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-coventry-station",
+      "changes": {
+        "status": "The Coventry Station Masterplan has moved from green to red status because delivery of the bay platform is being delayed by funding and programme challenges. This follows an earlier transfer of £10 million from the bay platform budget to complete the station building.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=2"
+      },
+      "evidence": {
+        "quote": "delivery of the bay platform is now being delayed due to funding and programme challenges, resulting in a change to the project's risk status",
+        "page": 2,
+        "summary": "The Coventry Station Masterplan has moved from green to red status because delivery of the bay platform is being delayed by funding and programme challenges. This follows an earlier transfer of £10 million from the bay platform budget to complete the station building.",
+        "finding_id": "1055c55753bf"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wm-construction-skills",
+      "changes": {
+        "status": "The Chief Executive undertook to provide a briefing note and to work with the Local Scrutiny Committee Chair on strengthening local authority influence over skills outcomes.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "WMCA, 13 November 2026: Investment Programme Update",
+        "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37913#page=2"
+      },
+      "evidence": {
+        "quote": "a significant construction skills programme, attracting around £70 million of funding, has been developed to help residents",
+        "page": 2,
+        "summary": "The Chief Executive reported that a construction skills programme attracting around £70 million of funding has been developed to help residents, especially young people, access jobs created by investment projects. The Chair proposed referring the question of stronger local authority influence over skills and apprenticeships to the Local Scrutiny Committee.",
+        "finding_id": "0daa9fdbab60"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": []
+}

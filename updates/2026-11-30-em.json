@@ -1,0 +1,246 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-11-30",
+    "region": "em",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-11-30"
+  },
+  "patches": [
+    {
+      "id": "em-lipf",
+      "changes": {
+        "status": "The Board noted the bid's success and that EMCCA would not be accountable body. It noted that up to £3.2m of EMIZ revenue funding for the Connected Factories Project was already allocated, and approved EMCCA's participation with authority to accept up to £1.33m. It also approved the Innovation Advisory Board as the oversight body, noted a Triple Helix Partner Board, and agreed to engage on future devolution of LIPF funding.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Local innovation partnership fund",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=3"
+      },
+      "evidence": {
+        "quote": "Board of the successful £20m Local Innovation Partnership Fund bid and outlined the contractual, financial and governance arrangements",
+        "page": 3,
+        "summary": "The minutes of the 12 October 2026 Board record that EMCCA won a £20m, five-year Local Innovation Partnership Fund bid for the Advanced Manufacturing for Clean Energy cluster. The fund covers four projects (high-integrity manufacturing, hybrid-electric propulsion, connected factories and business acceleration), with UKRI contracting directly with lead universities and EMCCA receiving up to £1.33m.",
+        "finding_id": "d58c63b9c7a3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-investment-zone",
+      "changes": {
+        "status": "That the Invest East Midlands partnership operating model and Business Plan be endorsed as set out in the report.",
+        "status_date": "2026-12-07"
+      },
+      "source": {
+        "title": "EMCCA, 7 December 2026: Invest east midlands",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+      },
+      "evidence": {
+        "quote": "building on collaboration already established between EMCCA, local authorities, investment promotion agencies, the East Midlands Freeport and the East Midlands Investment Zone",
+        "page": 3,
+        "summary": "The Investment Committee endorsed the Invest East Midlands partnership operating model and Business Plan, which aims to present the region as a single investment destination. It builds on joint working between EMCCA, local authorities, investment promotion agencies, the Freeport and the Investment Zone, and an Inward Investment Strategy is to be commissioned.",
+        "finding_id": "4b53a3d76a13"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-freeport",
+      "changes": {
+        "status": "That the Invest East Midlands partnership operating model and Business Plan be endorsed as set out in the report.",
+        "status_date": "2026-12-07"
+      },
+      "source": {
+        "title": "EMCCA, 7 December 2026: Invest east midlands",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4797#page=3"
+      },
+      "evidence": {
+        "quote": "building on collaboration already established between EMCCA, local authorities, investment promotion agencies, the East Midlands Freeport and the East Midlands Investment Zone",
+        "page": 3,
+        "summary": "The Investment Committee endorsed the Invest East Midlands partnership operating model and Business Plan, which aims to present the region as a single investment destination. It builds on joint working between EMCCA, local authorities, investment promotion agencies, the Freeport and the Investment Zone, and an Inward Investment Strategy is to be commissioned.",
+        "finding_id": "4b53a3d76a13"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-ratcliffe",
+      "changes": {
+        "status": "The East Midlands Investment Zone is described as a £160 million, ten-year programme across Infinity Park Derby, Hartington Staveley and Explore Park, with capital to be aligned to priority innovation assets, including exploring an Infinity Technology Centre at Infinity Park Derby. The Freeport, which includes Ratcliffe-on-Soar Power Station, will explore investment in high-performance computing, automotive and low-carbon capabilities.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+      },
+      "evidence": {
+        "quote": "East Midlands Investment Zone: A £160 million, ten-year programme supporting advanced manufacturing and clean energy.",
+        "page": 20,
+        "summary": "The East Midlands Investment Zone is described as a £160 million, ten-year programme across Infinity Park Derby, Hartington Staveley and Explore Park, with capital to be aligned to priority innovation assets, including exploring an Infinity Technology Centre at Infinity Park Derby. The Freeport, which includes Ratcliffe-on-Soar Power Station, will explore investment in high-performance computing, automotive and low-carbon capabilities.",
+        "finding_id": "6f72f21fb4e6"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-step-fusion",
+      "changes": {
+        "status": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+      },
+      "evidence": {
+        "quote": "Develop programmes and innovation facilities that enable East Midlands firms and research institutions to win a greater share of STEP, SMR and hydrogen R&D",
+        "page": 20,
+        "summary": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear.",
+        "finding_id": "ab579ec92e9e"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-trent-supercluster",
+      "changes": {
+        "status": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Innovation Priorities Framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4748#page=20"
+      },
+      "evidence": {
+        "quote": "Develop programmes and innovation facilities that enable East Midlands firms and research institutions to win a greater share of STEP, SMR and hydrogen R&D",
+        "page": 20,
+        "summary": "The framework cites the £1.3bn STEP Fusion programme at West Burton as anchoring the clean energy Supercluster across the former West Burton, Cottam and High Marnham power station sites. EMCCA plans programmes and facilities to help regional firms win a greater share of STEP, SMR and hydrogen R&D and supply-chain spending, and may explore regulatory sandboxes for fusion and civil nuclear.",
+        "finding_id": "ab579ec92e9e"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-connected-factories",
+      "changes": {
+        "status": "The Board noted the bid's success and that EMCCA would not be accountable body. It noted that up to £3.2m of EMIZ revenue funding for the Connected Factories Project was already allocated, and approved EMCCA's participation with authority to accept up to £1.33m. It also approved the Innovation Advisory Board as the oversight body, noted a Triple Helix Partner Board, and agreed to engage on future devolution of LIPF funding.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Local innovation partnership fund",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=3"
+      },
+      "evidence": {
+        "quote": "Board of the successful £20m Local Innovation Partnership Fund bid and outlined the contractual, financial and governance arrangements",
+        "page": 3,
+        "summary": "The minutes of the 12 October 2026 Board record that EMCCA won a £20m, five-year Local Innovation Partnership Fund bid for the Advanced Manufacturing for Clean Energy cluster. The fund covers four projects (high-integrity manufacturing, hybrid-electric propulsion, connected factories and business acceleration), with UKRI contracting directly with lead universities and EMCCA receiving up to £1.33m.",
+        "finding_id": "d58c63b9c7a3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-energy-plans",
+      "changes": {
+        "status": "The Board endorsed the Plans and Digital Twin as the strategic evidence base and supported their use by EMCCA and local authorities. The Green Growth Advisory Board will provide initial oversight, and any future funding or delivery will come back separately for approval.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Endorsement of the EMCCA local area energy plan (and digital twin)",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=4"
+      },
+      "evidence": {
+        "quote": "the Plans provided a strategic evidence base rather than a fully funded delivery programme",
+        "page": 4,
+        "summary": "The Board endorsed the Regional Energy Plan, eight Local Area Energy Plans and an associated Digital Twin as the strategic evidence base for regional energy planning. Priorities include retrofit, heat pumps, heat networks, electric vehicle charging and renewables, but the Plans are not a funded delivery programme.",
+        "finding_id": "f928bda14c10"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-alstom",
+      "changes": {
+        "status": "The Mayor highlighted a £1 billion investment in Alstom in Derby, announced during a visit by the Secretary of State for Transport. It will support the manufacture of 29 new trains for TransPennine Express, more than 350 skilled jobs, 40 apprentices and 40 students.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Mayoral update",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=2"
+      },
+      "evidence": {
+        "quote": "The investment would support the manufacture of 29 new trains for TransPennine Express, more than 350 highly skilled jobs in Derby",
+        "page": 2,
+        "summary": "The Mayor highlighted a £1 billion investment in Alstom in Derby, announced during a visit by the Secretary of State for Transport. It will support the manufacture of 29 new trains for TransPennine Express, more than 350 skilled jobs, 40 apprentices and 40 students.",
+        "finding_id": "9ebf8f015ff3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-becketwell",
+      "changes": {
+        "status": "The Board approved pipeline admission for Becketwell and Peak Resort and invited Final Business Cases. It endorsed the Business Rate Retention Zone submission and delegated authority to respond to MHCLG clarifications.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Investment fund - project pipeline entry",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=8"
+      },
+      "evidence": {
+        "quote": "That the admission of the Becketwell Office Development and the Peak Resort project to the EMCCA Investment Pipeline be approved.",
+        "page": 8,
+        "summary": "The Board admitted the Becketwell Office Development in Derby and Peak Resort enabling infrastructure near Chesterfield to the Investment Pipeline, which is not a funding commitment. It also noted that EMCCA's Business Rate Retention Zone proposal was submitted to MHCLG on 30 September 2026.",
+        "finding_id": "ecd6eaff1e68"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-peak-resort",
+      "changes": {
+        "status": "The Investment Committee is recommended to approve £3,111,511 of EMCCA Investment Fund capital for enabling infrastructure at the Peak Resort site near Chesterfield, following endorsement by the Investment Panel on 17 November 2026. The money would fund about 0.95 kilometres of adoptable-standard access road and utilities to unlock Phase One plots and around £20 million of immediate private investment.",
+        "status_date": "2026-12-07"
+      },
+      "source": {
+        "title": "EMCCA, 7 December 2026: Investment Fund - Project for Approval",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4805#page=3"
+      },
+      "evidence": {
+        "quote": "fund approximately 0.95 kilometres of adoptable-standard access road and associated utility infrastructure, intended to unlock the Phase One development plots",
+        "page": 3,
+        "summary": "The Investment Committee is recommended to approve £3,111,511 of EMCCA Investment Fund capital for enabling infrastructure at the Peak Resort site near Chesterfield, following endorsement by the Investment Panel on 17 November 2026. The money would fund about 0.95 kilometres of adoptable-standard access road and utilities to unlock Phase One plots and around £20 million of immediate private investment.",
+        "finding_id": "e15ea15e6996"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "em-brrz",
+      "changes": {
+        "status": "The Board approved pipeline admission for Becketwell and Peak Resort and invited Final Business Cases. It endorsed the Business Rate Retention Zone submission and delegated authority to respond to MHCLG clarifications.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Investment fund - project pipeline entry",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=8"
+      },
+      "evidence": {
+        "quote": "That the admission of the Becketwell Office Development and the Peak Resort project to the EMCCA Investment Pipeline be approved.",
+        "page": 8,
+        "summary": "The Board admitted the Becketwell Office Development in Derby and Peak Resort enabling infrastructure near Chesterfield to the Investment Pipeline, which is not a funding commitment. It also noted that EMCCA's Business Rate Retention Zone proposal was submitted to MHCLG on 30 September 2026.",
+        "finding_id": "ecd6eaff1e68"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-visitor-economy",
+      "changes": {
+        "status": "The Board approved the Framework as the long-term strategic framework and a material consideration for future visitor economy proposals. Future funding remains subject to the Single Assurance Framework.",
+        "status_date": "2026-11-23"
+      },
+      "source": {
+        "title": "EMCCA, 23 November 2026: Visitor economy strategic framework",
+        "url": "https://democracy.eastmidlands-cca.gov.uk/mgConvert2PDF.aspx?ID=4713#page=4"
+      },
+      "evidence": {
+        "quote": "presented a ten-year strategic framework to support delivery of the East Midlands Growth Plan ambition to achieve £1bn of additional visitor economy growth",
+        "page": 4,
+        "summary": "The Board approved a ten-year Visitor Economy Strategic Framework aiming for £1bn of additional visitor economy growth, set against £5.48bn of visitor spending in 2024. Its priorities include access and connectivity, and it notes that no decision has been taken on an Overnight Visitor Levy.",
+        "finding_id": "ff4f4e5c4d73"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": []
+}

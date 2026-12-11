@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "ne",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "ne-crown-works",
+      "changes": {
+        "status": "Cabinet gave unanimous in-principle approval in March 2026 for Phase 1; the Delegated Decision Record was published on 25th November and the Grant Funding Agreement has been completed.",
+        "status_date": "2026-12-08"
+      },
+      "source": {
+        "title": "North East MSA, 8 December 2026: Crown Works Studios",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=4"
+      },
+      "evidence": {
+        "quote": "Cabinet’s decision in March 2026 saw £38.5million allocated to support delivery of the first phase of Crown Works Studios",
+        "page": 4,
+        "summary": "Cabinet allocated £38.5million in March 2026 to deliver Phase 1 of Crown Works Studios, with planning permission granted in October 2026 and the Grant Funding Agreement with Sunderland City Council completed. Site construction is due to start early in 2027.",
+        "finding_id": "0c63cbf2b53c"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ne-forth-yards",
+      "changes": {
+        "status": "Forth Yards is about 36 hectares of largely brownfield land along the River Tyne, with £121.8 million approved by Government for planning, enabling and de-risking works, land assembly and strategic infrastructure. Homes England acquired the 7.9-hectare Quayside West site in 2024, and the next phase is Homes England appointing a development partner.",
+        "status_date": "2026-12-08"
+      },
+      "source": {
+        "title": "North East MSA, 8 December 2026: Newcastle Gateshead Mayoral Development Zone",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=2"
+      },
+      "evidence": {
+        "quote": "including £121.8 million approved by Government to support planning, enabling and de-risking works, further land assembly and strategic infrastructure",
+        "page": 2,
+        "summary": "Forth Yards is about 36 hectares of largely brownfield land along the River Tyne, with £121.8 million approved by Government for planning, enabling and de-risking works, land assembly and strategic infrastructure. Homes England acquired the 7.9-hectare Quayside West site in 2024, and the next phase is Homes England appointing a development partner.",
+        "finding_id": "28cd3175aeea"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ne-gateshead-quays",
+      "changes": {
+        "status": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "North East MSA, 24 November 2026: 2027/28 Draft Budget and Medium-Term Financial Plan",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1914#page=14"
+      },
+      "evidence": {
+        "quote": "Works are also progressing on our MDZ strategic sites, including on-site work funded by the £38m investment in Crown Works in Sunderland.",
+        "page": 14,
+        "summary": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement.",
+        "finding_id": "e9a43e9606c6"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "ne-mdz-newcastle-gateshead",
+      "changes": {
+        "status": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement.",
+        "status_date": "2026-11-24"
+      },
+      "source": {
+        "title": "North East MSA, 24 November 2026: 2027/28 Draft Budget and Medium-Term Financial Plan",
+        "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1914#page=14"
+      },
+      "evidence": {
+        "quote": "Works are also progressing on our MDZ strategic sites, including on-site work funded by the £38m investment in Crown Works in Sunderland.",
+        "page": 14,
+        "summary": "The paper reports that Crown Works in Sunderland has £38m of on-site work under way, and that £25m for land remediation and a performance square and linear park at Gateshead Quays is about to start. Both are funded in part through City Densification Funding, which the paper says provides an additional £120m through the Integrated Settlement.",
+        "finding_id": "e9a43e9606c6"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "ne-crown-works#0",
+      "ne-forth-yards#1"
+    ],
+    "rejected": [
+      "ne-gateshead-quays#2",
+      "ne-mdz-newcastle-gateshead#3"
+    ]
+  }
+}

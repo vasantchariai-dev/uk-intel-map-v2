@@ -1,0 +1,134 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "yny",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "yny-transport-settlement",
+      "changes": {
+        "status": "Executive is recommended to approve the programme and delegations; the paper does not record the outcome.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "York, 1 December 2026: Transport Capital Programme",
+        "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=18"
+      },
+      "evidence": {
+        "quote": "The anticipated funding requirement from the Local Transport Delivery Plan is estimated to be between £40 million and £60 million over the four-year programme period",
+        "page": 18,
+        "summary": "The Executive is asked to approve City of York Council's Transport Capital Programme for 2026-2030, with wide delegated powers for the Director of City Development to bid for and accept funding, procure, buy land and add or remove projects. The anticipated Local Transport Delivery Plan funding requirement is estimated at between £40 million and £60 million over four years.",
+        "finding_id": "0b259b14297f"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-carbon-negative",
+      "changes": {
+        "status": "Agreed to raise concerns with Full Council and to hold a dedicated future scrutiny session on delivery and options for accelerating progress; date still to be scheduled.",
+        "status_date": "2026-11-18"
+      },
+      "source": {
+        "title": "North Yorkshire, 18 November 2026: Climate Change Delivery Pathway",
+        "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98436#page=4"
+      },
+      "evidence": {
+        "quote": "a number of major renewable energy and carbon reduction projects remained at feasibility or development stages and that future progress would depend on securing external…",
+        "page": 4,
+        "summary": "The committee expressed concern about the slow pace of progress towards net zero and asked that this be brought to the attention of Full Council. Officers said major renewable energy and carbon reduction projects remain at feasibility or development stages and depend on securing external investment.",
+        "finding_id": "e352bbf3eaa1"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-scarborough-mdz",
+      "changes": {
+        "status": "Recommendation to the Executive to approve the final budget, use of the ringfenced funds and the Scarborough Harbour reserve, and funding of the balance (currently estimated at £2.4m) from the Capital Contingencies Reserve, and to delegate authority to complete the agreements. The paper does not record the outcome.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "North Yorkshire, 1 December 2026: Scarborough Harbour West Pier Regeneration Scheme - Request for Funding",
+        "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98861#page=6"
+      },
+      "evidence": {
+        "quote": "additional capital funding of £4.2m is required to deliver the scheme",
+        "page": 6,
+        "summary": "The Executive is asked to approve a final budget for the revised West Pier Regeneration Scheme, which needs £4.2m of additional funding on top of £9.9M already in the Capital Plan. The balance of the Scarborough Harbour reserve (estimated at £1.8m) would be used first, with the remaining £2.4m coming from the Capital Contingencies Reserve.",
+        "finding_id": "477618e5cccf"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-selby-growth-zone",
+      "changes": {
+        "status": "Officers recommend approving the Infrastructure Business Plan 2026 update, including the £2,000,000 allocation for Selby Gateway plaza and Bawtry Road underpass.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "North Yorkshire, 1 December 2026: Infrastructure Funding Statement (IFS) and Infrastructure Business Plan (IBP)",
+        "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98875#page=4"
+      },
+      "evidence": {
+        "quote": "These projects are part of a wider initiative to drive a modal shift through place-making and facilitating sustainable travel choices.",
+        "page": 4,
+        "summary": "Executive is asked to approve up to £2 million of CIL for the Selby Station Gateway project, covering the previously descoped Bawtry Underpass and a public plaza from the station into Selby Park. The aim is to drive modal shift through place-making and sustainable travel choices.",
+        "finding_id": "6854a60ab0d6"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-york-central",
+      "changes": {
+        "status": "About £5 million of developer contributions is available for transport improvements linked to major development sites. Priority projects include bus priority at Langley Gates, York Stadium, Huntington Village and York Central.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "York, 1 December 2026: S106 Programme",
+        "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=10"
+      },
+      "evidence": {
+        "quote": "With approximately £5 million of developer contributions available, the programme will support the delivery of infrastructure improvements",
+        "page": 10,
+        "summary": "About £5 million of developer contributions is available for transport improvements linked to major development sites. Priority projects include bus priority at Langley Gates, York Stadium, Huntington Village and York Central.",
+        "finding_id": "64af599d9e9f"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "yny-bioyorkshire",
+      "changes": {
+        "status": "The Strategy highlights the region's strengths in the bioeconomy, including agri-tech, bio-based materials and biotechnology, and proposes scaling the supply chain for materials such as hemp and sheep wool. It also describes retrofit as an £8.7 billion supply chain opportunity that could create nearly 13,000 new jobs by the early 2030s.",
+        "status_date": "2026-11-06"
+      },
+      "source": {
+        "title": "YNYCA, 6 November 2026: York and North Yorkshire's Strategy for a Sustainable Future - Final adoption",
+        "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=43"
+      },
+      "evidence": {
+        "quote": "York and North Yorkshire are also national leaders in the bioeconomy, hosting a significant workforce and businesses across agri-tech, bio-based materials, and sustainable food production",
+        "page": 43,
+        "summary": "The Strategy highlights the region's strengths in the bioeconomy, including agri-tech, bio-based materials and biotechnology, and proposes scaling the supply chain for materials such as hemp and sheep wool. It also describes retrofit as an £8.7 billion supply chain opportunity that could create nearly 13,000 new jobs by the early 2030s.",
+        "finding_id": "41fe36a03a7d"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "yny-selby-growth-zone#3",
+      "yny-bioyorkshire#5"
+    ],
+    "rejected": [
+      "yny-transport-settlement#0",
+      "yny-carbon-negative#1",
+      "yny-scarborough-mdz#2",
+      "yny-york-central#4"
+    ]
+  }
+}

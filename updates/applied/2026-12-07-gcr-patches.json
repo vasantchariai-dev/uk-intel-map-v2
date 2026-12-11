@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "gcr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "gcr-amids",
+      "changes": {
+        "status": "Year 1 funding transfers have largely slipped into 2026/27 because of the timing of the February 2026 MoU, and most Grant Pass-Down Agreements are expected to be executed in Q3 2026/27. Neuranics is the first project to draw down funding, with £1,713,596 reimbursed, and the Tax Site has made a first claim of £95,950; actual private investment to date is £0 against a 10-year forecast of £305,071,718.",
+        "status_date": "2026-11-17"
+      },
+      "source": {
+        "title": "Glasgow City Region Cabinet, 17 November 2026: Investment Zone - Report by Executive Director of Regional Economic Growth.  View Papers",
+        "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT2UZL#page=36"
+      },
+      "evidence": {
+        "quote": "Neuranics has successfully executed its agreements and transitioned into delivery, with eligible expenditure claims",
+        "page": 36,
+        "summary": "Year 1 funding transfers have largely slipped into 2026/27 because of the timing of the February 2026 MoU, and most Grant Pass-Down Agreements are expected to be executed in Q3 2026/27. Neuranics is the first project to draw down funding, with £1,713,596 reimbursed, and the Tax Site has made a first claim of £95,950; actual private investment to date is £0 against a 10-year forecast of £305,071,718.",
+        "finding_id": "abf2be53d0b4"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "gcr-amids#0"
+    ],
+    "rejected": []
+  }
+}

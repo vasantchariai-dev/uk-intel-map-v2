@@ -26,5 +26,13 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "yny-transport-settlement#0"
+    ],
+    "rejected": []
+  }
 }

@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "em",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "em-visitor-economy",
+      "changes": {
+        "status": "Recommended that Cabinet endorses the activity proposal and annual action plan, agrees selective use of limited resources to unlock partner and external investment, and authorises the Chief Executive to refine the delivery plan. Option 3, a major Council-funded programme, is not recommended.",
+        "status_date": "2026-12-01"
+      },
+      "source": {
+        "title": "High Peak, 1 December 2026: Staffordshire Moorlands Visitor Economy: Tourism Strategy progress, evidence and future delivery priorities",
+        "url": "https://democracy.highpeak.gov.uk/mgConvert2PDF.aspx?ID=55642#page=5"
+      },
+      "evidence": {
+        "quote": "The proposed approach is to make a one-off allocation of £40,000 from the Regeneration Earmarked Reserve to provide a budget for the initial activity",
+        "page": 5,
+        "summary": "Cabinet is asked to agree a focused, affordable, partnership-led approach to visitor economy delivery, with a one-off £40,000 allocation from the Regeneration Earmarked Reserve to fund initial activity to the end of 2026/27. Mainstream funding from 2027/28 onwards would be considered through the next Medium Term Financial Plan, and any larger commitment would need a separate business case.",
+        "finding_id": "8e1a71736956"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-investment-zone",
+      "changes": {
+        "status": "The paper notes that EMCCA has been awarded a Local Growth Fund of £107m to 2030, split into 18 pieces of funding under five headings including business growth and cluster development. It also says the East Midlands Investment Zone retained business rates are a source of revenue funding, and the East Midlands Freeport may offer further opportunities.",
+        "status_date": "2026-11-26"
+      },
+      "source": {
+        "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+        "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+      },
+      "evidence": {
+        "quote": "LGF totals £107m of funding over the period to 2030 that has been awarded to EMCCA.",
+        "page": 11,
+        "summary": "The paper notes that EMCCA has been awarded a Local Growth Fund of £107m to 2030, split into 18 pieces of funding under five headings including business growth and cluster development. It also says the East Midlands Investment Zone retained business rates are a source of revenue funding, and the East Midlands Freeport may offer further opportunities.",
+        "finding_id": "debcfad1a6c3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "em-freeport",
+      "changes": {
+        "status": "Cabinet is recommended to delegate authority to the Executive Director - Place, in consultation with the appropriate Cabinet Member, on sponsorship, funding applications, business cases, grant acceptance and agreements.",
+        "status_date": "2026-11-26"
+      },
+      "source": {
+        "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+        "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+      },
+      "evidence": {
+        "quote": "there is scope for EMCCA to release further funding within the year 2026-27 and potential for opportunities to arise",
+        "page": 11,
+        "summary": "Cabinet is asked to renew and expand delegations to the Executive Director - Place to act as sponsor or delivery partner, apply for and accept grant funding, and submit business cases under the EMCCA Single Assurance Framework. This is intended to let the council respond quickly to funding from EMCCA, Government, National Highways and the East Midlands Freeport.",
+        "finding_id": "a312aa047b66"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [],
+    "rejected": [
+      "em-visitor-economy#0",
+      "em-investment-zone#1",
+      "em-freeport#2"
+    ]
+  }
+}

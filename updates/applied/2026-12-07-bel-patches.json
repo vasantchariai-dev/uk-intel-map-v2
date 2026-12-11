@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "bel",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "bel-brcd",
+      "changes": {
+        "status": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Narrative Report",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+      },
+      "evidence": {
+        "quote": "three more are in construction or fit-out – Advanced Manufacturing Innovation Centre (AMIC), iREACH Health and Momentum One Zero",
+        "page": 240,
+        "summary": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "finding_id": "16d193f73c11"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-amic",
+      "changes": {
+        "status": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Narrative Report",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+      },
+      "evidence": {
+        "quote": "three more are in construction or fit-out – Advanced Manufacturing Innovation Centre (AMIC), iREACH Health and Momentum One Zero",
+        "page": 240,
+        "summary": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "finding_id": "16d193f73c11"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-ireach",
+      "changes": {
+        "status": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "Belfast City Council, 20 November 2026: Narrative Report",
+        "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=240"
+      },
+      "evidence": {
+        "quote": "three more are in construction or fit-out – Advanced Manufacturing Innovation Centre (AMIC), iREACH Health and Momentum One Zero",
+        "page": 240,
+        "summary": "The Belfast Region City Deal, a £1bn investment programme for which the council is Accountable Body, reports that three projects are operational and three more, including AMIC and iREACH Health, are in construction or fit-out. Twenty-two projects have Outline Business Cases approved, 16 have signed Contracts for Funding worth about £674m, and £86m had been paid to projects by 31 March 2026, £45m of it in 2025-26.",
+        "finding_id": "16d193f73c11"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-belfast-stories",
+      "changes": {
+        "status": "Belfast Stories supported a further 10 projects through the Bank of Ideas, adding £20,000 of investment and giving groups opportunities to join the Belfast Stories Network. The programme received 110 project ideas and funded 39 community-led projects in 2026/27.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "Belfast City Council, 9 December 2026: Bank of Ideas Update Report",
+        "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=131108#page=2"
+      },
+      "evidence": {
+        "quote": "Belfast Stories supported a further 10 projects, bringing in an additional £20,000 of investment and creating opportunities to take part in the Belfast Stories Network.",
+        "page": 2,
+        "summary": "Belfast Stories supported a further 10 projects through the Bank of Ideas, adding £20,000 of investment and giving groups opportunities to join the Belfast Stories Network. The programme received 110 project ideas and funded 39 community-led projects in 2026/27.",
+        "finding_id": "fa417fc6353c"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "bel-city-centre",
+      "changes": {
+        "status": "Committee asked to note the DfC consultation and agree the draft Belfast City Council Corporate Consultation Response for submission to DfC by 20th December 2026, subject to Council ratification on 4th January 2027.",
+        "status_date": "2026-12-09"
+      },
+      "source": {
+        "title": "Belfast City Council, 9 December 2026: Draft Council Response to DfC Public Consultation on Initial Design Concepts for the Grosvenor Road and Sandy Row Public Realm Scheme",
+        "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=131100#page=2"
+      },
+      "evidence": {
+        "quote": "agree the draft Belfast City Council Corporate Consultation Response attached at Appendix A, that will be submitted to DfC by 20th December 2026",
+        "page": 2,
+        "summary": "The Committee is asked to note DfC's public consultation on initial design concepts for the Grosvenor Road and Sandy Row Public Realm Scheme and to agree the Council's draft corporate response. The response is due to DfC by 20th December 2026 and is subject to Council ratification on 4th January 2027.",
+        "finding_id": "6afb3f3dafcb"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "bel-brcd#0"
+    ],
+    "rejected": [
+      "bel-amic#1",
+      "bel-ireach#2",
+      "bel-belfast-stories#3",
+      "bel-city-centre#4"
+    ]
+  }
+}

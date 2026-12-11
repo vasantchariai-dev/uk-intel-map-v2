@@ -7,5 +7,11 @@
     "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-11-30"
   },
   "patches": [],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [],
+    "rejected": []
+  }
 }

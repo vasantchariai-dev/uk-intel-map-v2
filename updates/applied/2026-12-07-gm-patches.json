@@ -1,0 +1,248 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "gm",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "gm-good-growth-fund",
+      "changes": {
+        "status": "Progress noted; the £500m National Housing Bank commitment noted; authority delegated to the GM Group Chief Executive and Group Chief Finance Officer to agree allocations through the Social & Affordable Housing partnership route.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund: One Year Update",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=10"
+      },
+      "evidence": {
+        "quote": "the Fund had grown from an initial £1 billion to £2.75 billion, with an additional £500 million of investment from the National Housing Bank announced",
+        "page": 10,
+        "summary": "The Good Growth Fund has grown from an initial £1 billion to £2.75 billion, with an additional £500 million from the National Housing Bank announced. It is expected to support over 5,600 homes, 2.3 million square feet of commercial and innovation space and 10 transport and infrastructure projects.",
+        "finding_id": "2018354973ff"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-ashton",
+      "changes": {
+        "status": "Approved Ashton-under-Lyne as the pilot location and authorised the Group Chief Finance Officer to determine allocation of £2.5 million capital and £125k revenue funding to delivery partners, in consultation with the Portfolio Lead.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Place Based Regeneration Pilot",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=12"
+      },
+      "evidence": {
+        "quote": "The pilot would test a new approach to estate regeneration, bringing together new housing supply, property improvements, retrofit interventions and environmental improvements.",
+        "page": 12,
+        "summary": "Ashton-under-Lyne was approved as the location for the Place Based Regeneration Pilot, which will test a new approach to estate regeneration. The pilot is backed by £2.5 million capital funding and £125,000 revenue funding, and members referred to ambitions for up to 3,000 homes in Ashton town centre.",
+        "finding_id": "2cf08cbb2ac9"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-whitworth-street-west",
+      "changes": {
+        "status": "Approved the request for the GMCA to move forward with the Whitworth Street West investment, with final due diligence and terms delegated to officers.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=4"
+      },
+      "evidence": {
+        "quote": "That the request for the GMCA to move forward with the investment for Whitworth Street West as summarised in the table below, be approved.",
+        "page": 4,
+        "summary": "The Sub-Committee approved a £17,000,000 equity investment in Whitworth Street West, Manchester city centre, to deliver 364 build-to-rent apartments. M&G is the investor partner and Glenbrook WWS Limited the developer.",
+        "finding_id": "87e6a43c9c7f"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-trafford-wharf",
+      "changes": {
+        "status": "Approved the request for the GMCA to move forward with the Trafford Wharf investment, with final due diligence and terms delegated to officers.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=4"
+      },
+      "evidence": {
+        "quote": "That the request for the GMCA to move forward with the investment for Trafford Wharf as summarised in the table below, be approved.",
+        "page": 4,
+        "summary": "The Sub-Committee approved a £26,000,000 equity investment in Trafford Wharf to deliver 382 build-to-rent apartments. Heim UK Residential Fund and Cole Waterhouse are the partners.",
+        "finding_id": "5ac84afde11a"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-wingates",
+      "changes": {
+        "status": "Approved the request for the GMCA to move forward with the Wingates investment, with final due diligence and terms delegated to officers.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=5"
+      },
+      "evidence": {
+        "quote": "That the request for the GMCA to move forward with the investment for Wingates as summarised in the table below, be approved.",
+        "page": 5,
+        "summary": "The Sub-Committee approved an £18.1m loan for Wingates in Westhoughton, Bolton, to deliver 166,450 sq ft of commercial floorspace. Harworth Estates is the developer and investor, and the sector is logistics.",
+        "finding_id": "a987d90cde3a"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-princes-gate",
+      "changes": {
+        "status": "The overview, investment approach, governance process and portfolio status were noted.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund Update Part A",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46733#page=6"
+      },
+      "evidence": {
+        "quote": "rising costs, larger viability gaps, difficulties securing private capital and delays in progressing some schemes",
+        "page": 6,
+        "summary": "The £2bn Good Growth Fund, launched in November 2025, has allocated more than £1bn to housing, commercial, transport and innovation projects. Approved investment is expected to deliver more than 5,600 homes and support more than 2.3 million sq ft of employment space.",
+        "finding_id": "d25e2aaaa922"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-kendals",
+      "changes": {
+        "status": "Recommended to approve GMCA moving forward with the Kendals investment, with authority delegated to officers to confirm due diligence, final terms and Subsidy Control Act compliance.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46765#page=16"
+      },
+      "evidence": {
+        "quote": "GMCA funding will therefore accelerate the redevelopment of a prime heritage building and highly strategic site in the heart of Manchester city centre",
+        "page": 16,
+        "summary": "The Investment Sub-Committee is asked to approve a £44.23 million GMCA investment in the Kendals Regeneration, made up of a mezzanine loan and a patient loan. The scheme would deliver 529k sq ft of Grade A office space in Manchester city centre, targeting TMT and financial and professional services occupiers.",
+        "finding_id": "c30cfa8f7658"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "gm-sister",
+      "changes": {
+        "status": "Recommendations to approve an investment of up to £150,000 in SporeSense Limited and up to £250,000 in CASA Space Technologies Limited.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Greater Manchester Good Growth Fund December Allocations",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=17"
+      },
+      "evidence": {
+        "quote": "SporeSense is currently based at Sister in Manchester’s Innovation District and forecasts growth in its workforce from 5 FTEs in FY27 to 50 FTEs by…",
+        "page": 17,
+        "summary": "GMCA is asked to approve equity investments in two University of Manchester spin-outs: up to £150k in SporeSense, an early-warning crop disease detection business based at Sister in the Innovation District, and £250,000 in CASA Space Technologies, which develops coatings for satellites. Both are moving from development to commercialisation and scale-up alongside private investors.",
+        "finding_id": "7371417d8db8"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "gm-cottonworks-wigan",
+      "changes": {
+        "status": "GGF is funding £25.7m for the Wigan-Hindley Link Road to support c.2,000 homes and approximately 1,460 jobs, alongside £26.6m at Cotton Works for 179 homes and employment space. A further £17.1 million is going into Wingates, Westhoughton for employment space.",
+        "status_date": "2026-11-13"
+      },
+      "source": {
+        "title": "GMCA, 13 November 2026: Good Growth Fund - Year 1 Update",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46140#page=16"
+      },
+      "evidence": {
+        "quote": "A further £25.7m GGF for the Wigan-Hindley Link Road will provide critical road infrastructure",
+        "page": 16,
+        "summary": "GGF is funding £25.7m for the Wigan-Hindley Link Road to support c.2,000 homes and approximately 1,460 jobs, alongside £26.6m at Cotton Works for 179 homes and employment space. A further £17.1 million is going into Wingates, Westhoughton for employment space.",
+        "finding_id": "d3d10cce4eb0"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-prestwich",
+      "changes": {
+        "status": "The Prestwich Travel Hub has been completed on time and within budget, as the first milestone in a £100m+ regeneration project. It releases land for residential, retail, leisure and commercial development planned to start in 2027.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "GMCA, 10 December 2026: Transport Infrastructure Pipeline",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46702#page=7"
+      },
+      "evidence": {
+        "quote": "consolidating the existing surface area car parking, thereby releasing land and enabling the subsequent residential, retail, leisure and commercial development which is planned to commence…",
+        "page": 7,
+        "summary": "The Prestwich Travel Hub has been completed on time and within budget, as the first milestone in a £100m+ regeneration project. It releases land for residential, retail, leisure and commercial development planned to start in 2027.",
+        "finding_id": "638b87608912"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "gm-atom-valley",
+      "changes": {
+        "status": "Recommendation to approve an investment of up to £255,000 in Agoprene AS, subject to due diligence and legal documentation.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Greater Manchester Good Growth Fund December Allocations",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=16"
+      },
+      "evidence": {
+        "quote": "the company exploring options which include Atom Valley",
+        "page": 16,
+        "summary": "GMCA is asked to approve an equity investment of up to €300,000 (c.£255,000) in Agoprene AS, a Norwegian advanced-materials business making seaweed-based foam. It would establish the company's first commercial manufacturing operation in Greater Manchester, with options including Atom Valley, and create 5 jobs initially; the investment comes from the £10m GM Advance fund.",
+        "finding_id": "6c84c796a0a8"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    },
+    {
+      "id": "gm-victoria-north",
+      "changes": {
+        "status": "Recommended to approve GMCA moving forward with the Victoria North NT02 investment, with delegated authority for due diligence, final terms and subsidy control compliance.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "GMCA, 11 December 2026: Good Growth Fund Schemes for Approval",
+        "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46765#page=11"
+      },
+      "evidence": {
+        "quote": "the scheme is not commercially viable. Without GMCA funding its delivery will stall until such time as market conditions have improved.",
+        "page": 11,
+        "summary": "The Investment Sub-Committee is asked to approve a £20,948,923 equity investment in Victoria North NT02, delivering 316 build-to-rent apartments through a joint venture with Far East Consortium. The scheme is not commercially viable without GMCA funding because of cost inflation, high interest rates and weaker property values.",
+        "finding_id": "a84f3fd609c0"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "gm-good-growth-fund#0",
+      "gm-ashton#1",
+      "gm-whitworth-street-west#2",
+      "gm-trafford-wharf#3",
+      "gm-wingates#4",
+      "gm-kendals#6",
+      "gm-cottonworks-wigan#8",
+      "gm-prestwich#9",
+      "gm-victoria-north#11"
+    ],
+    "rejected": [
+      "gm-princes-gate#5",
+      "gm-sister#7",
+      "gm-atom-valley#10"
+    ]
+  }
+}

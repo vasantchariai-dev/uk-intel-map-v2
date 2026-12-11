@@ -1,0 +1,57 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "lcr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "lcr-liverpool-central-kq",
+      "changes": {
+        "status": "Recommended approval of £22,500,000 patient equity investment to Liverpool City Council for One Pall Mall Gardens.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "LCRCA, 11 December 2026: Land & Property Investment",
+        "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=4"
+      },
+      "evidence": {
+        "quote": "will be the first phase of development on the wider Pall Mall site which has the potential to deliver three office buildings",
+        "page": 4,
+        "summary": "The Combined Authority is asked to approve £22,500,000 of patient equity investment to Liverpool City Council for One Pall Mall Gardens, a 108,000 sq.ft Grade A office scheme in Liverpool's CBD. The first phase of a wider site is forecast to house about 760 jobs and generate £68.4 million in annual GVA, with total costs of approximately £60m.",
+        "finding_id": "ef4b04cf0b3b"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "lcr-health-innovation-liverpool",
+      "changes": {
+        "status": "The Life Sciences Innovation Zone is a £160m 10-year programme aiming to unlock more than £800m of public and private funding. No new projects entered delivery in Quarter 2, so eleven projects are now in delivery with a grant value of £38.01m, with three more in development.",
+        "status_date": "2026-12-11"
+      },
+      "source": {
+        "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+        "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=6"
+      },
+      "evidence": {
+        "quote": "The Liverpool City Region Life Sciences Innovation Zone is a £160m 10-year programme to drive growth and create thousands of jobs",
+        "page": 6,
+        "summary": "The Life Sciences Innovation Zone is a £160m 10-year programme aiming to unlock more than £800m of public and private funding. No new projects entered delivery in Quarter 2, so eleven projects are now in delivery with a grant value of £38.01m, with three more in development.",
+        "finding_id": "335d4fc21a24"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [],
+    "rejected": [
+      "lcr-liverpool-central-kq#0",
+      "lcr-health-innovation-liverpool#1"
+    ]
+  }
+}

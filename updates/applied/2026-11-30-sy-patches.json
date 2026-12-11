@@ -134,5 +134,20 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "sy-airport-city#0",
+      "sy-tcr#1",
+      "sy-programme-approvals-oct26#2",
+      "sy-krn#3",
+      "sy-bus-franchising#4",
+      "sy-investment-zone#6"
+    ],
+    "rejected": [
+      "sy-don-valley-corridor#5"
+    ]
+  }
 }

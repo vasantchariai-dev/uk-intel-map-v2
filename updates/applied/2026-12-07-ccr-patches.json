@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "ccr",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "ccr-northern-valleys",
+      "changes": {
+        "status": "CCR officers working on the Northern Valleys Initiative are supporting Bridgend's application for additional industrial units at Penllwyngwent Industrial Estate in the Ogmore Valley. CCR has asked Bridgend to explore co-funding of up to £1.5m, which is included in Bridgend's Years 2 and 3 request.",
+        "status_date": "2026-11-17"
+      },
+      "source": {
+        "title": "Bridgend, 17 November 2026: Local Growth Fund Years 2 & 3 2027/28 to 2028/9",
+        "url": "https://moderngov.bridgend.gov.uk/mgConvert2PDF.aspx?ID=39151#page=5"
+      },
+      "evidence": {
+        "quote": "they have requested that Bridgend explore co-funding the Penllwyngwent development up to £1.5m",
+        "page": 5,
+        "summary": "CCR officers working on the Northern Valleys Initiative are supporting Bridgend's application for additional industrial units at Penllwyngwent Industrial Estate in the Ogmore Valley. CCR has asked Bridgend to explore co-funding of up to £1.5m, which is included in Bridgend's Years 2 and 3 request.",
+        "finding_id": "f647408db5e3"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "ccr-northern-valleys#0"
+    ],
+    "rejected": []
+  }
+}

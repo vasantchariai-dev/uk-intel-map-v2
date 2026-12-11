@@ -1,0 +1,191 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "wy",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [
+    {
+      "id": "wy-bus-franchising",
+      "changes": {
+        "status": "Recommended that the Mayor approves the multi-operator bus fare subsidy scheme (1 April 2027 to 31 October 2028) and delegates authority to the Chief Executive, in consultation with the Section 73 Officer and Monitoring Officer, to finalise it.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Weaver Network Fares, Tickets & Retail Strategy",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46508#page=2"
+      },
+      "evidence": {
+        "quote": "establishment of a multi-operator bus fare subsidy scheme with the West Yorkshire Ticketing Company from 1 April 2027 to 31 October 2028, with a maximum…",
+        "page": 2,
+        "summary": "The Mayor is asked to approve a multi-operator bus fare subsidy scheme with the West Yorkshire Ticketing Company from 1 April 2027 to 31 October 2028. The maximum net cost is £28 million, with delegated authority to the Chief Executive to finalise the arrangements.",
+        "finding_id": "dad4374eab3f"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-bradford-city-village",
+      "changes": {
+        "status": "Bradford City Village Phase 1 spend has been reprofiled into 2027/28 after extended negotiations with the registered provider. Submission of the Full Business Case is now expected during winter 2026/27.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=6"
+      },
+      "evidence": {
+        "quote": "submission of the Full Business Case is now anticipated during winter 2026/27, with associated expenditure expected to fall into 2027/28",
+        "page": 6,
+        "summary": "Bradford City Village Phase 1 spend has been reprofiled into 2027/28 after extended negotiations with the registered provider. Submission of the Full Business Case is now expected during winter 2026/27.",
+        "finding_id": "3e8a080f9e6e"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wy-mass-transit",
+      "changes": {
+        "status": "Recommended approval of £11.64 million from the remaining IRP allocation to commence delivery of the revised scope, and approval to start PBC2 and Preparing for Mass Transit.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: West Yorkshire Mass Transit - Programme Business Case 1",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46507#page=20"
+      },
+      "evidence": {
+        "quote": "approval is sought to utilise the remaining IRP funding to commence delivery of the revised scope set out in Table C",
+        "page": 20,
+        "summary": "The Board is asked to approve using the remaining £11.64 million of the Integrated Rail Plan allocation to start the revised PBC2 scope, with some work beginning before the government's PBC1 decision. Officers acknowledge this is work at risk, and the full PBC2 scope is expected to cost between £38 million and £64.5 million from January 2027 to June 2028.",
+        "finding_id": "9d7d4e1cdaf7"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-leeds-south-bank",
+      "changes": {
+        "status": "Approved the £5,000,000 increase, a Grant Funding Agreement with The British Library, and a requirement that any future increases be referred back to the Board with regular milestone reporting.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Temple Works (British Library North) Change Request",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=9"
+      },
+      "evidence": {
+        "quote": "taking the total Combined Authority funding from £34,071,417 to £39,071,417",
+        "page": 9,
+        "summary": "The Board approved an extra £5,000,000 for the British Library North proposal at Temple Works, taking total Combined Authority funding from £34,071,417 to £39,071,417. Members raised cost escalation concerns and added a requirement that any future funding increases come back to the Board.",
+        "finding_id": "9ff6bf384d6e"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wy-investment-pipeline",
+      "changes": {
+        "status": "Approved the programme to progress through Decision Point 2, development funding of up to £6,000,000, and an extra £4,000,000 (extended to March 2029) for the Employment Land Accelerator Fund. A recommendation delegating certain investment decisions to the Chief Executive (1.4) was withdrawn and referred back for further work.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Regeneration Commercial Investment Support",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=7"
+      },
+      "evidence": {
+        "quote": "potential funding of up to £121,000,000 from the Integrated Settlement, subject to endorsement of a pipeline of projects",
+        "page": 7,
+        "summary": "The Board approved the Regeneration Commercial Investment Fund programme to progress through Decision Point 2, with potential funding of up to £121,000,000 from the Integrated Settlement to support employment site delivery across West Yorkshire. It also approved £6,000,000 of development funding and raised the Employment Land Accelerator Fund from £2,000,000 to £6,000,000, extending delivery to March 2029.",
+        "finding_id": "ce10e75bbd77"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-wakefield-city-centre",
+      "changes": {
+        "status": "Within the bus and customer offer theme, the plan says it will make post-2027 investment in bus franchising assets such as depots and fleet. Strategic schemes include a new Bradford Bus Station and Wakefield Bus Station Improvement, including access improvements in the city centre.",
+        "status_date": "2026-11-20"
+      },
+      "source": {
+        "title": "WYCA, 20 November 2026: Local Transport Plan",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46185#page=7"
+      },
+      "evidence": {
+        "quote": "we will make post-2027 investment in bus franchising assets (including depots and fleet)",
+        "page": 7,
+        "summary": "Within the bus and customer offer theme, the plan says it will make post-2027 investment in bus franchising assets such as depots and fleet. Strategic schemes include a new Bradford Bus Station and Wakefield Bus Station Improvement, including access improvements in the city centre.",
+        "finding_id": "bf2559fd8756"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
+    },
+    {
+      "id": "wy-lba-parkway",
+      "changes": {
+        "status": "Recognised the airport as a key economic asset and endorsed continued development of LBA Parkway, including a Full Business Case, ground investigation, timetable definition and a funding strategy.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Leeds Bradford Airport Update",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=12"
+      },
+      "evidence": {
+        "quote": "a minimum of two years would be required to complete the development work and prepare a Full Business Case",
+        "page": 12,
+        "summary": "The Board endorsed continued development of the LBA Parkway rail station, including a Full Business Case, ground investigation, a workable timetable and a funding strategy. Officers said it was too early to confirm an opening date and that at least two years would be needed to complete development work and prepare the Full Business Case.",
+        "finding_id": "75140fec34aa"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-investment-zone",
+      "changes": {
+        "status": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=5"
+      },
+      "evidence": {
+        "quote": "with the £2.0m allocation now expected to be claimed in 2027/28",
+        "page": 5,
+        "summary": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both.",
+        "finding_id": "626c68b7c697"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    },
+    {
+      "id": "wy-bradford-dhez",
+      "changes": {
+        "status": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both.",
+        "status_date": "2026-12-10"
+      },
+      "source": {
+        "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+        "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=5"
+      },
+      "evidence": {
+        "quote": "with the £2.0m allocation now expected to be claimed in 2027/28",
+        "page": 5,
+        "summary": "Two Investment Zone projects have been reprofiled into 2027/28: the Bradford University Digitisation Hub Phase 2 £2.0m allocation, delayed by the applicant's Business Justification Case, and William Hirst Mill, delayed by grant funding agreement negotiations. This slows the start-on-site timing for both.",
+        "finding_id": "626c68b7c697"
+      },
+      "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
+    }
+  ],
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "wy-bus-franchising#0",
+      "wy-bradford-city-village#1",
+      "wy-mass-transit#2",
+      "wy-leeds-south-bank#3",
+      "wy-lba-parkway#6",
+      "wy-investment-zone#7",
+      "wy-bradford-dhez#8"
+    ],
+    "rejected": [
+      "wy-investment-pipeline#4",
+      "wy-wakefield-city-centre#5"
+    ]
+  }
+}

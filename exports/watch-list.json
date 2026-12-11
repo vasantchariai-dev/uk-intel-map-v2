@@ -433,6 +433,94 @@
           "type": "capital_project",
           "stage": "business_case",
           "mapped": true
+        },
+        {
+          "id": "wm-metro-birmingham-eastside-extension",
+          "name": "Metro Birmingham Eastside extension",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-metro-line-1-enhancements",
+          "name": "Metro Line 1 enhancements",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "wm-witton-and-aston-stations",
+          "name": "Witton and Aston stations",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "wm-kingshurst-village-centre-phase-2",
+          "name": "Kingshurst Village Centre phase 2",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wm-tipton-regeneration-programme",
+          "name": "Tipton regeneration programme",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "wm-bilston-health-and-wellbeing-hub",
+          "name": "Bilston Health and Wellbeing Hub",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "wm-bentley-drive-walsall-total-developments",
+          "name": "Bentley Drive, Walsall (Total Developments)",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wm-pendeford-park-wolverhampton",
+          "name": "Pendeford Park, Wolverhampton",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wm-bilston-urban-village-industrial-scheme",
+          "name": "Bilston Urban Village industrial scheme",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wm-city-densification-fund-west-midlands",
+          "name": "City Densification Fund (West Midlands)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "wm-arts-centre-transformation-bilston",
+          "name": "Arts centre transformation, Bilston",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
         }
       ]
     },
@@ -1012,6 +1100,24 @@
           "type": "strategy",
           "stage": "approved",
           "mapped": false
+        },
+        {
+          "id": "gcr-paisley-centre",
+          "name": "Paisley Centre",
+          "aliases": [
+            "Regional Project of Scale"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "gcr-local-innovation-partnership-fund-glasgow-city-region",
+          "name": "Local Innovation Partnership Fund (Glasgow City Region)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },
@@ -1268,6 +1374,30 @@
             "Sirocco Works",
             "Sirocco Quays"
           ],
+          "type": "capital_project",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "bel-graham-regeneration-partnership-belfast-city-council",
+          "name": "GRAHAM regeneration partnership (Belfast City Council)",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "bel-belfast-city-centre-district-heat-network",
+          "name": "Belfast city centre district heat network",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "bel-weavers-cross",
+          "name": "Weavers Cross",
+          "aliases": [],
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true
@@ -1550,6 +1680,22 @@
           "type": "transport",
           "stage": "approved",
           "mapped": true
+        },
+        {
+          "id": "sy-barnsley-dearne-2040-masterplan",
+          "name": "Barnsley Dearne 2040 masterplan",
+          "aliases": [],
+          "type": "strategy",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "sy-barnsley-highways-investment",
+          "name": "Barnsley highways investment",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": false
         }
       ]
     },
@@ -1817,6 +1963,14 @@
           "type": "fund",
           "stage": "delivering",
           "mapped": false
+        },
+        {
+          "id": "em-chesterfield-staveley-regeneration-route",
+          "name": "Chesterfield–Staveley Regeneration Route",
+          "aliases": [],
+          "type": "transport",
+          "stage": "at_risk",
+          "mapped": true
         }
       ]
     },
@@ -1995,6 +2149,78 @@
           "type": "capital_project",
           "stage": "business_case",
           "mapped": true
+        },
+        {
+          "id": "yny-schneider-electric-smart-factory-scarborough",
+          "name": "Schneider Electric smart factory, Scarborough",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "yny-york-outer-ring-road-phase-1a",
+          "name": "York Outer Ring Road phase 1A",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "yny-castle-gateway-york",
+          "name": "Castle Gateway, York",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "yny-haxby-york-north-station",
+          "name": "Haxby (York North) station",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "yny-brunswick-centre-and-sq1-scarborough",
+          "name": "Brunswick Centre and SQ1, Scarborough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "yny-scarborough-harbour-west-pier",
+          "name": "Scarborough Harbour West Pier",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "yny-rural-bus-franchising-pilot",
+          "name": "Rural bus franchising pilot",
+          "aliases": [],
+          "type": "programme",
+          "stage": "proposed",
+          "mapped": false
+        },
+        {
+          "id": "yny-local-growth-fund-york-and-north-yorkshire",
+          "name": "Local Growth Fund (York and North Yorkshire)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "yny-energy-generation-accelerator-programme",
+          "name": "Energy Generation Accelerator Programme",
+          "aliases": [],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": false
         }
       ]
     },
@@ -2458,6 +2684,72 @@
           "type": "capital_project",
           "stage": "approved",
           "mapped": true
+        },
+        {
+          "id": "ne-qts-data-centre-campus-cambois",
+          "name": "QTS data centre campus, Cambois",
+          "aliases": [
+            "North East AI Growth Zone"
+          ],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-northumberland-growth-fund",
+          "name": "Northumberland Growth Fund",
+          "aliases": [],
+          "type": "fund",
+          "stage": "delivering",
+          "mapped": false
+        },
+        {
+          "id": "ne-energy-central-institute-blyth",
+          "name": "Energy Central Institute, Blyth",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-energising-blyth",
+          "name": "Energising Blyth",
+          "aliases": [],
+          "type": "programme",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "ne-gateshead-central-integrated-transport-improvements",
+          "name": "Gateshead Central integrated transport improvements",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "ne-hirst-regeneration-ashington",
+          "name": "Hirst regeneration, Ashington",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "ne-hadrian-s-wall-visitor-scheme-northumberland",
+          "name": "Hadrian's Wall visitor scheme, Northumberland",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "ne-blyth-to-st-mary-s-lighthouse-cycle-route",
+          "name": "Blyth to St Mary's Lighthouse cycle route",
+          "aliases": [],
+          "type": "transport",
+          "stage": "proposed",
+          "mapped": true
         }
       ]
     },
@@ -2897,6 +3189,110 @@
           "type": "capital_project",
           "stage": "pipeline",
           "mapped": true
+        },
+        {
+          "id": "wy-leeds-station-capacity-and-access",
+          "name": "Leeds station capacity and access",
+          "aliases": [],
+          "type": "transport",
+          "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "wy-leeds-sustainable-travel-gateway",
+          "name": "Leeds Sustainable Travel Gateway",
+          "aliases": [],
+          "type": "transport",
+          "stage": "complete",
+          "mapped": true
+        },
+        {
+          "id": "wy-leeds-college-of-building",
+          "name": "Leeds College of Building",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-castleford-regeneration-and-growth-corridor",
+          "name": "Castleford regeneration and growth corridor",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "wy-a639-park-road",
+          "name": "A639 Park Road",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-a6177-toller-lane-junction",
+          "name": "A6177 Toller Lane junction",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-a62-to-cooper-bridge-corridor",
+          "name": "A62 to Cooper Bridge corridor",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "wy-westgate-connector-leeds",
+          "name": "Westgate connector, Leeds",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "wy-knottingley-regeneration-programme",
+          "name": "Knottingley regeneration programme",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "wy-housing-investment-fund-west-yorkshire",
+          "name": "Housing Investment Fund (West Yorkshire)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "wy-city-densification-fund-west-yorkshire",
+          "name": "City Densification Fund (West Yorkshire)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "wy-local-innovation-partnerships-fund-west-yorkshire",
+          "name": "Local Innovation Partnerships Fund (West Yorkshire)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "wy-regeneration-and-commercial-investment-fund",
+          "name": "Regeneration and Commercial Investment Fund",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },
@@ -3144,6 +3540,75 @@
           "type": "transport",
           "stage": "pipeline",
           "mapped": true
+        },
+        {
+          "id": "gm-mill-gate-and-bury-town-centre-programme",
+          "name": "Mill Gate and Bury town centre programme",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "gm-davenport-green",
+          "name": "Davenport Green",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "gm-piccadilly-gardens-passenger-improvements",
+          "name": "Piccadilly Gardens passenger improvements",
+          "aliases": [],
+          "type": "transport",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "gm-ashton-and-stalybridge-mayoral-development-corporation",
+          "name": "Ashton and Stalybridge Mayoral Development Corporation",
+          "aliases": [],
+          "type": "designation",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "gm-kao-data-data-centre-stockport",
+          "name": "Kao Data data centre, Stockport",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "gm-campfield-allied-london",
+          "name": "Campfield (Allied London)",
+          "aliases": [
+            "Campfield Campus",
+            "Foundry"
+          ],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "gm-north-trafford-heat-zone",
+          "name": "North Trafford heat zone",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "gm-transport-for-city-regions-greater-manchester-2027-2032",
+          "name": "Transport for City Regions (Greater Manchester, 2027–2032)",
+          "aliases": [
+            "TCR"
+          ],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },
@@ -3324,6 +3789,86 @@
           "type": "private_investment",
           "stage": "delivering",
           "mapped": true
+        },
+        {
+          "id": "tv-steel-house-park-and-ride-redcar",
+          "name": "Steel House park and ride, Redcar",
+          "aliases": [],
+          "type": "transport",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-endolys-plastic-film-recycling-plant-darlington",
+          "name": "Endolys plastic film recycling plant, Darlington",
+          "aliases": [],
+          "type": "private_investment",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-teesamp",
+          "name": "TeesAMP",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-business-rates-retention-zones-seal-sands-and-north-tees",
+          "name": "Business rates retention zones, Seal Sands and North Tees",
+          "aliases": [],
+          "type": "designation",
+          "stage": "proposed",
+          "mapped": true
+        },
+        {
+          "id": "tv-steel-river-quay",
+          "name": "Steel River Quay",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "delivering",
+          "mapped": true
+        },
+        {
+          "id": "tv-hopetown-darlington",
+          "name": "Hopetown Darlington",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "tv-gresham-middlesbrough",
+          "name": "Gresham, Middlesbrough",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "at_risk",
+          "mapped": true
+        },
+        {
+          "id": "tv-digital-transport-programme",
+          "name": "Digital Transport Programme",
+          "aliases": [],
+          "type": "programme",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "tv-mayoral-transport-fund-tees-valley",
+          "name": "Mayoral Transport Fund (Tees Valley)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "tv-good-growth-and-local-growth-funds-tees-valley",
+          "name": "Good Growth and Local Growth funds (Tees Valley)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
         }
       ]
     },
@@ -3704,6 +4249,86 @@
           "aliases": [],
           "type": "capital_project",
           "stage": "pipeline",
+          "mapped": true
+        },
+        {
+          "id": "lcr-one-pall-mall-gardens",
+          "name": "One Pall Mall Gardens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-martins-bank-building",
+          "name": "Martins Bank building",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-liverpool-baltic-station",
+          "name": "Liverpool Baltic station",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-marine-lake-events-centre-southport",
+          "name": "Marine Lake Events Centre, Southport",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-project-halo-st-helens",
+          "name": "Project Halo, St Helens",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "approved",
+          "mapped": true
+        },
+        {
+          "id": "lcr-birkenhead-central-gateway-hind-street-and-argyle-street",
+          "name": "Birkenhead Central Gateway (Hind Street and Argyle Street)",
+          "aliases": [],
+          "type": "capital_project",
+          "stage": "business_case",
+          "mapped": true
+        },
+        {
+          "id": "lcr-housing-accelerator-fund-liverpool-city-region",
+          "name": "Housing Accelerator Fund (Liverpool City Region)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "lcr-local-innovation-partnerships-fund-liverpool-city-region",
+          "name": "Local Innovation Partnerships Fund (Liverpool City Region)",
+          "aliases": [],
+          "type": "fund",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "lcr-station-estate-improvements-programme",
+          "name": "Station estate improvements programme",
+          "aliases": [],
+          "type": "transport",
+          "stage": "approved",
+          "mapped": false
+        },
+        {
+          "id": "lcr-sutton-oak-link",
+          "name": "Sutton Oak Link",
+          "aliases": [],
+          "type": "transport",
+          "stage": "proposed",
           "mapped": true
         }
       ]

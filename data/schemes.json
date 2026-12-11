@@ -1027,7 +1027,7 @@
         "transport"
       ],
       "value_gbp_m": null,
-      "value_note": "",
+      "value_note": "December 2026: full business case for 266 electric buses (Walsall and Kitts Green depots), whole-life cost £402.17m.",
       "funding": "",
       "stage": "delivering",
       "status": "Secondary source reports business to operate as West Midlands Bus Limited from 1 November 2026, completion 1 December. Bus update went to board 13 November.",
@@ -1045,6 +1045,10 @@
         {
           "title": "WMCA, 13 November 2026: Bus Reform Update (Bus Franchising)",
           "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37930#page=4"
+        },
+        {
+          "title": "WMCA, 14 December 2026: Bus Fleet Investment 2028 - Full Business Case",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38660#page=2"
         }
       ],
       "confidence": "low",
@@ -1053,9 +1057,14 @@
           "date": "2026-11-13",
           "change": "Progress and forthcoming milestones noted; a future report to cover the franchising commercial and operating model, customer service and contact arrangements, the passenger journey and day-one benefits, and engagement and consultation on future network changes.",
           "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37930#page=4"
+        },
+        {
+          "date": "2026-12-14",
+          "change": "The Full Business Case seeks approval to procure and deploy 266 new electric buses from the Walsall and Kitts Green depots, with supporting charging infrastructure, as the first tranche of the franchised bus fleet programme. The total whole-life cost is estimated at £402.17m over 15 years, of which £14m is subject to approval through this business case and £14.19m is already secured through existing grant funding.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38660#page=2"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "id": "wm-construction-skills",
@@ -4571,7 +4580,7 @@
         "Bradford new station"
       ],
       "value_gbp_m": null,
-      "value_note": "Up to 1,000 homes at City Village. No investment value stated. City Village: 25ha, up to 1,000 homes, developer English Cities Fund. Southern Gateway: 126ha, over 5,000 homes, around a new city centre station (prospectus, May 2026).",
+      "value_note": "Up to 1,000 homes at City Village. No investment value stated. City Village: 25ha, up to 1,000 homes, developer English Cities Fund. Southern Gateway: 126ha, over 5,000 homes, around a new city centre station (prospectus, May 2026). November 2026: the Strategic Outline Business Case for the new Bradford city centre station is approved by government; the Outline Business Case is expected to take about two years.",
       "funding": "",
       "unknowns": "Station location and timetable; investment value. Marker is a geocode of the Oastler Shopping Centre, in the City Village area.",
       "confidence": "high",
@@ -4599,6 +4608,10 @@
         {
           "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
           "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        },
+        {
+          "title": "Bradford, 3 November 2026: Bradford Rail and Southern Gateway",
+          "url": "https://bradford.moderngov.co.uk/mgConvert2PDF.aspx?ID=58422#page=2"
         }
       ],
       "corridor": "Nationally significant projects (West Yorkshire pipeline)",
@@ -4612,9 +4625,14 @@
           "date": "2026-05-13",
           "change": "Added site figures from the West Yorkshire Investment Prospectus.",
           "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        },
+        {
+          "date": "2026-11-03",
+          "change": "The Strategic Outline Business Case for the new Bradford city centre station has been approved by Government, and the scheme now moves to Outline Business Case, which the DfT expects to take around two years. Northern Powerhouse Rail was confirmed in January 2026, with delivery from the 2030s subject to the Treasury business case process.",
+          "source": "https://bradford.moderngov.co.uk/mgConvert2PDF.aspx?ID=58422#page=2"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "aliases": [],
@@ -4756,7 +4774,7 @@
         "Integrated Pipeline"
       ],
       "value_gbp_m": null,
-      "value_note": "Initial capacity of more than £1bn (November 2025), raised to nearly £2bn in March 2026 with £0.3bn of aligned transport funding, a National Wealth Fund target of £0.5bn and £175m from government. First allocation c.£400m; March 2026 allocations £84.8m housing, £314.1m transport, £15m SMMC and a £10m social housing pilot. Do not add the site allocations to the fund figure.",
+      "value_note": "Initial capacity of more than £1bn (November 2025), raised to nearly £2bn in March 2026 with £0.3bn of aligned transport funding, a National Wealth Fund target of £0.5bn and £175m from government. First allocation c.£400m; March 2026 allocations £84.8m housing, £314.1m transport, £15m SMMC and a £10m social housing pilot. Do not add the site allocations to the fund figure. December 2026: £20m Good Growth High Streets Fund approved.",
       "funding": "GMCA, including borrowing against retained business rates; £300m ring-fenced by the Greater Manchester Pension Fund",
       "unknowns": "Whether the March 2026 recommendations were approved as written. Station Gardens (Rochdale) and Crompton Place (Bolton) allocations are still to come. Further transport allocations were due in September 2026.",
       "confidence": "high",
@@ -4787,6 +4805,10 @@
         {
           "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        },
+        {
+          "title": "GMCA, 11 December 2026: Our High Streets Campaign and the Good Growth High Streets Fund",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=11"
         }
       ],
       "history": [
@@ -4804,9 +4826,14 @@
           "date": "2026-03-27",
           "change": "Second round of allocations recommended; fund raised to nearly £2bn.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "Approved £20 million total investment and delegated authority to the Group Chief Finance Officer, in consultation with the Mayor and Group Chief Executive, to set scope, eligibility and awards for each round.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46755#page=11"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "aliases": [],
@@ -5655,7 +5682,7 @@
         "SMMC"
       ],
       "value_gbp_m": null,
-      "value_note": "GDV in excess of £1bn; 17m sq ft of employment space; 7,000 homes; 20,000 jobs (Great North Investment Prospectus, May 2026). March 2026: £52.1m indicative transport allocation for the Northern Gateway Western Access (c.3,000 homes, 1.2m sq m of employment space, 20,000 jobs) and up to £15m for the Sustainable Materials and Manufacturing Centre, the first major development in the Atom Valley MDZ.",
+      "value_note": "GDV in excess of £1bn; 17m sq ft of employment space; 7,000 homes; 20,000 jobs (Great North Investment Prospectus, May 2026). March 2026: £52.1m indicative transport allocation for the Northern Gateway Western Access (c.3,000 homes, 1.2m sq m of employment space, 20,000 jobs) and up to £15m for the Sustainable Materials and Manufacturing Centre, the first major development in the Atom Valley MDZ. Western Access also has £10m of Investment Zone grant; the £52.1m Good Growth allocation depends on a grant recovery mechanism with developers.",
       "funding": "",
       "unknowns": "Phasing and occupiers. Highway funding for the Northern Gateway is still being sought from government. Marker is a geocode of Kingsway Business Park.",
       "confidence": "high",
@@ -5687,6 +5714,10 @@
         {
           "title": "GMCA, 27 March 2026: Good Growth Fund March allocations (Part A)",
           "url": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        },
+        {
+          "title": "Bury, 2 December 2026: Northern Gateway Western Access scheme: Approval to investigate the indicative deployment of Compulsory Purchase Order (CPO) powers to facilitate scheme delivery",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53302#page=10"
         }
       ],
       "history": [
@@ -5699,9 +5730,14 @@
           "date": "2026-03-27",
           "change": "Western Access and SMMC allocations recommended.",
           "source": "https://democracy.greatermanchester-ca.gov.uk/documents/s42866/7A%20GMCA_part_A_report_March%20CA%20Good%20Growth%20Fund%20Final.pdf"
+        },
+        {
+          "date": "2026-12-02",
+          "change": "The scheme is funded by £10M of Investment Zone grant, with Greater Manchester Good Growth Fund money of £52.1M indicatively allocated in April 2026. The Good Growth allocation depends on agreeing a suitable grant recovery mechanism with developers of the Northern Gateway site, with GMCA leading that work.",
+          "source": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53302#page=10"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "aliases": [
@@ -5758,7 +5794,7 @@
         "Hemisphere"
       ],
       "value_gbp_m": 5000,
-      "value_note": "£5bn GDV; c.20,000 homes, alongside the 450-acre Knowledge Quarter innovation district (Great North prospectus, May 2026).",
+      "value_note": "£5bn GDV; c.20,000 homes, alongside the 450-acre Knowledge Quarter innovation district (Great North prospectus, May 2026). November 2026: Liverpool North Docks Mayoral Development Corporation designation proceeding.",
       "funding": "",
       "unknowns": "Phasing and partners for Liverpool Central. Marker is a geocode of Liverpool Central station.",
       "confidence": "high",
@@ -5786,6 +5822,10 @@
         {
           "title": "LCRCA Investment Strategy 2026 (decision, 17 April 2026)",
           "url": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        },
+        {
+          "title": "LCRCA, 6 November 2026: Liverpool North Docks Mayoral Development Corporation: Consultation Outcome and Decision to Progress Establishment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87262#page=4"
         }
       ],
       "history": [
@@ -5798,9 +5838,14 @@
           "date": "2026-05-19",
           "change": "Liverpool Central station designated an early accelerator project for the government's reformed Green Book; blended finance package being sought.",
           "source": "https://opencouncil.network/councils/liverpool-city-region-combined-authority/decisions/204229"
+        },
+        {
+          "date": "2026-11-06",
+          "change": "Noted the consultation outcome and Liverpool City Council's support; the Mayor will publicise the designation and request establishment of the MDC unless the Combined Authority rejects it within 21 days; delegated authority granted to officers; the Mayoral Development Zone concept endorsed as the regeneration model; the Place Based Business Case for Liverpool Central and North Docks noted. The MDC business case and governance must return to a future meeting before any Functions Order is sought.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87262#page=4"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "aliases": [
@@ -7205,7 +7250,7 @@
     {
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "2.97 acres; 80 homes and 296 sq m of commercial space.",
+      "value_note": "2.97 acres; 80 homes and 296 sq m of commercial space. November 2026: Cabinet asked to rescind most of the Cathedral Quarter approval and continue only Kirkgate Gateway.",
       "funding": "",
       "confidence": "high",
       "region": "wy",
@@ -7217,6 +7262,10 @@
         {
           "title": "West Yorkshire Investment Prospectus: Where opportunity lives (May 2026)",
           "url": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        },
+        {
+          "title": "Wakefield, 17 November 2026: Strategic Regeneration Partnership for Wakefield City Centre - Approval to Develop Northern Gateway Project Proposal",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143532#page=10"
         }
       ],
       "id": "wy-kirkgate-gateway",
@@ -7235,9 +7284,14 @@
           "date": "2026-11-30",
           "change": "Record added from West Yorkshire Investment Prospectus: Where opportunity lives (May 2026).",
           "source": "https://www.westyorks-ca.gov.uk/media/lxvhy3ra/west-yorkshire-investment-prospectus.pdf"
+        },
+        {
+          "date": "2026-11-17",
+          "change": "Recommended that Cabinet rescind most of the Cathedral Quarter approval and continue only the Kirkgate Gateway development as Project 1a.",
+          "source": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143532#page=10"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "aliases": [],
@@ -8814,7 +8868,7 @@
         "Aykley Heads"
       ],
       "value_gbp_m": 250,
-      "value_note": "Size: 153 acres (62ha); GDV: £250m (est.); Prime city centre location near Durham’s UNESCO World Heritage Site, Durham University and Milburngate mixed-use development; High quality offices within a woodland setting, walking distance to Durham rail station and 10 minutes from the A1(M); Up to 400,000 sq. ft. of commercial space supporting circa 3,700 knowledge intensive jobs; Collaboration Agreement with Durham University to establish an Innovation District, including consented plans for an on site supercomputer (Invest North East England, November 2026).",
+      "value_note": "Size: 153 acres (62ha); GDV: £250m (est.); Prime city centre location near Durham’s UNESCO World Heritage Site, Durham University and Milburngate mixed-use development; High quality offices within a woodland setting, walking distance to Durham rail station and 10 minutes from the A1(M); Up to 400,000 sq. ft. of commercial space supporting circa 3,700 knowledge intensive jobs; Collaboration Agreement with Durham University to establish an Innovation District, including consented plans for an on site supercomputer (Invest North East England, November 2026). March 2026: £27m package agreed for phase one of Aykley Heads.",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
@@ -8826,6 +8880,10 @@
         {
           "title": "Invest North East England: investment profile",
           "url": "https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district"
+        },
+        {
+          "title": "North East MSA, 8 December 2026: Durham Innovation District and Aykley Heads",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=5"
         }
       ],
       "id": "ne-durham-innovation-district",
@@ -8849,9 +8907,14 @@
           "date": "2026-11-30",
           "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/durham-innovation-district"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "Cabinet agreed a £27 million package in March 2026 to support phase one of Aykley Heads.",
+          "source": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1935#page=5"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "aliases": [
@@ -9501,7 +9564,7 @@
         "IAMP"
       ],
       "value_gbp_m": 140,
-      "value_note": "Size: 436 acres (166ha); GDV: £140m (est.); More than 5.39 million sq. ft. (531,401sqm) of industrial space creating 8,600 jobs, with an additional 327,000 sq. ft. (100,000sqm) on land which is currently safeguarded for future development.; Less than 15 minute drive to the Port of Sunderland and the Port of Tyne; Site is an Investment Zone; Part of the £160m North East Investment Zone, IAMSS is a designated tax site, offering incentives like Business Rates relief, Stamp Duty and NIC reductions, plus enhanced capital allowances. (Invest North East England, November 2026).",
+      "value_note": "Size: 436 acres (166ha); GDV: £140m (est.); More than 5.39 million sq. ft. (531,401sqm) of industrial space creating 8,600 jobs, with an additional 327,000 sq. ft. (100,000sqm) on land which is currently safeguarded for future development.; Less than 15 minute drive to the Port of Sunderland and the Port of Tyne; Site is an Investment Zone; Part of the £160m North East Investment Zone, IAMSS is a designated tax site, offering incentives like Business Rates relief, Stamp Duty and NIC reductions, plus enhanced capital allowances. (Invest North East England, November 2026). Transport pipeline: £15m IAMP roads and bridge over the River Don; £35m further highway infrastructure.",
       "funding": "",
       "confidence": "medium",
       "region": "ne",
@@ -9521,6 +9584,10 @@
         {
           "title": "GOV.UK: Maps of North East Investment Zone tax sites",
           "url": "https://www.gov.uk/government/publications/maps-of-north-east-investment-zone-tax-sites"
+        },
+        {
+          "title": "North East MSA, 24 November 2026: Delivering the Mayor's Local Transport Plan",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=4"
         }
       ],
       "id": "ne-iamss",
@@ -9549,9 +9616,14 @@
           "date": "2026-11-30",
           "change": "Filled from the Invest North East England profile.",
           "source": "https://investnortheastengland.co.uk/investment-opportunities/iamss"
+        },
+        {
+          "date": "2026-11-24",
+          "change": "The pipeline includes IAMP infrastructure (ST15) at £15,000,000 to build roads and a bridge over the River Don, plus a further £35,000,000 item for additional highway infrastructure to accommodate growth. Active travel measures to the IAMP are also listed, alongside a £6,000,000 non-motorised user package (SU26).",
+          "source": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=4"
         }
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-11",
       "parent": "ne-investment-zone"
     },
     {
@@ -10610,7 +10682,7 @@
       "region": "lcr",
       "aliases": [],
       "value_gbp_m": null,
-      "value_note": "42ha wider town centre.",
+      "value_note": "42ha wider town centre. December 2026: £6m Transport for City Regions allocated to Bootle Strand.",
       "funding": "",
       "confidence": "medium",
       "type": "capital_project",
@@ -10621,6 +10693,10 @@
         {
           "title": "Liverpool City Region Investment Opportunities (LCRCA, May 2024)",
           "url": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        },
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Quarterly Report",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=13"
         }
       ],
       "id": "lcr-bootle",
@@ -10639,9 +10715,14 @@
           "date": "2026-11-30",
           "change": "Record added from the LCR Investment Opportunities brochure (May 2024).",
           "source": "https://investliverpoolcityregion.com/wp-content/uploads/2024/02/LCR-Investment-Opportunities-May-2024.pdf"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "Members are asked to agree the allocation of £6,000,000 of TCR funding to Bootle Strand.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87839#page=13"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "region": "lcr",
@@ -12639,7 +12720,7 @@
         "DEC"
       ],
       "value_gbp_m": null,
-      "value_note": "Includes a 45,000 sq ft STEM centre, grade A offices and a town centre residential quarter.",
+      "value_note": "Includes a 45,000 sq ft STEM centre, grade A offices and a town centre residential quarter. Government committed £24m to a STEM Centre at Central Park; the £140m station expansion completed in May 2026.",
       "funding": "",
       "confidence": "high",
       "type": "capital_project",
@@ -12650,6 +12731,10 @@
         {
           "title": "Tees Valley Local Growth Plan, draft brochure (June 2026)",
           "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        },
+        {
+          "title": "Darlington, 3 November 2026: Cityheart – East Street and Wilkos Site Developments",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=4"
         }
       ],
       "id": "tv-darlington-economic-campus",
@@ -12670,9 +12755,14 @@
           "date": "2026-11-30",
           "change": "Record added from Tees Valley Local Growth Plan, draft brochure (June 2026).",
           "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/06/DRAFT-Local-Growth-Plan_Brochure_Version-3-.pdf"
+        },
+        {
+          "date": "2026-11-03",
+          "change": "The report notes the £140m expansion of Darlington Train Station completed in May 2026, and the Government's commitment to a £24m STEM Centre at Central Park backed by Growth Mission Funding and Pride in Place. These are cited as part of the platform for regeneration.",
+          "source": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=4"
         }
       ],
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-11"
     },
     {
       "region": "tv",
@@ -15540,6 +15630,2902 @@
         }
       ],
       "last_checked": "2026-11-30"
+    },
+    {
+      "id": "bel-graham-regeneration-partnership-belfast-city-council",
+      "region": "bel",
+      "name": "GRAHAM regeneration partnership (Belfast City Council)",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": 630,
+      "value_note": "£630m GDV over the life of the partnership.",
+      "funding": "",
+      "stage": "approved",
+      "status": "The council has chosen GRAHAM as its long-term private sector partner through a contractual Joint Venture to deliver residential-led, mixed-use developments on council-owned sites, aiming to speed up city centre living and housing regeneration. The procurement identified a total Gross Development Value of £630m over the life of the partnership, with £280m apportioned to the first four sites. The Council has entered a contractual joint venture with GRAHAM as its long-term private sector partner to deliver residential-led, mixed-use developments on Council sites, aimed at speeding up city centre living and housing regeneration. The procurement identified a total Gross Development Value of £630m over the life of the partnership, with £280m apportioned to four initially identified locations.",
+      "status_date": "2026-11-20",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.597,
+      "lng": -5.93,
+      "loc_precision": "area",
+      "place": "Council-owned sites, Belfast city centre",
+      "sources": [
+        {
+          "title": "Belfast City Council, 20 November 2026: Narrative Report",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=239"
+        },
+        {
+          "title": "Belfast City Council, 20 November 2026: Belfast City Council Statement of Accounts 2025/26",
+          "url": "https://minutes.belfastcity.gov.uk/mgConvert2PDF.aspx?ID=130625#page=15"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/b38491/Final Combined Pack 20th-Nov-2026 09.30 Strategic Policy and Resources Committee.pdf?T=9#page=239"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "bel-belfast-city-centre-district-heat-network",
+      "region": "bel",
+      "name": "Belfast city centre district heat network",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "energy"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "proposed",
+      "status": "Preparatory work on a Belfast city centre district heat network has been done over two years, including feasibility, delivery model development and market engagement. More than 20 public-sector bodies were identified as potential anchor customers, and DfE regards it as one of the most developed schemes in its regional pipeline.",
+      "status_date": "2026-11-02",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.598,
+      "lng": -5.928,
+      "loc_precision": "area",
+      "place": "Belfast city centre",
+      "sources": [
+        {
+          "title": "Belfast City Council, 2 November 2026: Response to Department for Economy consultation on Heat Networks in Northern Ireland",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9#page=104"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/b38383/Combined Pack 02nd-Nov-2026 18.00 Council.pdf?T=9#page=104"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "bel-weavers-cross",
+      "region": "bel",
+      "name": "Weavers Cross",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "pipeline",
+      "status": "Weavers Cross is described as an office-led, mixed-use development centred on Translink's new Transport Hub, which will handle 20 million passenger journeys a year. It sits within an established Eds innovation arc and is called one of the most important opportunities in Northern Ireland for the next 10 years.",
+      "status_date": "2026-11-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.5925,
+      "lng": -5.9425,
+      "loc_precision": "site",
+      "place": "Grand Central Station, Belfast",
+      "sources": [
+        {
+          "title": "Belfast City Council, 11 November 2026: A Bolder Vision for Belfast",
+          "url": "https://minutes.belfastcity.gov.uk/documents/b38393/Combined Pack 11th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=9#page=47"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://minutes.belfastcity.gov.uk/documents/b38393/Combined Pack 11th-Nov-2026 17.15 City Growth and Regeneration Committee.pdf?T=9#page=47"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "em-chesterfield-staveley-regeneration-route",
+      "region": "em",
+      "name": "Chesterfield–Staveley Regeneration Route",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "at_risk",
+      "status": "The Department for Transport announced on 8 October 2026 that the Chesterfield Staveley Regeneration Route will not be funded under its current programme, so work has paused. The council is reviewing possible clawback or write-off implications and discussing next steps with EMCCA and partners.",
+      "status_date": "2026-11-26",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.255,
+      "lng": -1.39,
+      "loc_precision": "area",
+      "place": "Between Chesterfield and Staveley",
+      "sources": [
+        {
+          "title": "Derbyshire County Council, 26 November 2026: Regeneration Pipeline Update",
+          "url": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.derbyshire.gov.uk/mgConvert2PDF.aspx?ID=36776#page=11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gcr-paisley-centre",
+      "region": "gcr",
+      "name": "Paisley Centre",
+      "aliases": [
+        "Regional Project of Scale"
+      ],
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": 10,
+      "value_note": "£10m Local Growth Fund (Regional Project of Scale); about 200 homes, a hotel and over 8,000 sq m of commercial space.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Cabinet is asked to approve Paisley Centre (£10m) as one of two Regional Projects of Scale funded from the £20m Local Growth Fund allocation. Planning permission in principle covers a mixed-use quarter with about 200 new homes, a hotel and over 8,000m2 of improved commercial space, and a further £5.8 million remains for projects to come before Cabinet by the end of 2026/27.",
+      "status_date": "2026-11-17",
+      "unknowns": "Marker is approximate.",
+      "lat": 55.8456,
+      "lng": -4.4239,
+      "loc_precision": "area",
+      "place": "Paisley town centre",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Fund Update - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTDNUT#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "parent": "gcr-lgf",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NTDNUT#page=8"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gcr-local-innovation-partnership-fund-glasgow-city-region",
+      "region": "gcr",
+      "name": "Local Innovation Partnership Fund (Glasgow City Region)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "value_gbp_m": 50,
+      "value_note": "£50m portfolio approved by UKRI; life sciences (drug discovery and diagnostics).",
+      "funding": "",
+      "stage": "approved",
+      "status": "UKRI has approved the region's proposed £50m Local Innovation Partnership Fund portfolio, which focuses on Life Sciences (drug discovery and diagnostics). The team is now working with the projects to mobilise them and to host a launch event.",
+      "status_date": "2026-11-17",
+      "unknowns": "",
+      "lat": 55.86,
+      "lng": -4.25,
+      "loc_precision": "region",
+      "place": "Glasgow City Region",
+      "sources": [
+        {
+          "title": "Glasgow City Region Cabinet, 17 November 2026: Quarterly Performance Report (Q2) - 2026/27 - Report by Executive Director of Regional Economic Growth.  View Papers",
+          "url": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81DN#page=75"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-17",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://onlineservices.glasgow.gov.uk/councillorsandcommittees/viewSelectedDocument.asp?c=P62AFQDNUT81NT81DN#page=75"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-mill-gate-and-bury-town-centre-programme",
+      "region": "gm",
+      "name": "Mill Gate and Bury town centre programme",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£24.2m Good Growth funding for active travel and public realm at Mill Gate; joint venture with Bruntwood.",
+      "funding": "",
+      "stage": "approved",
+      "status": "The report states that £24.2m of Good Growth funding has been secured for active travel and public realm improvements at Mill Gate, including demolition of Princess Parade and a new public square. This is part of joint venture proposals with Bruntwood to reconfigure the shopping centre. Recommended that Cabinet endorse the Bury Town Centre Programme, approve the Phase 1 Delivery Framework, and keep the Framework live and adaptable.",
+      "status_date": "2026-12-02",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.5925,
+      "lng": -2.2955,
+      "loc_precision": "area",
+      "place": "Mill Gate, Bury",
+      "sources": [
+        {
+          "title": "Bury, 2 December 2026: Bury Town Centre Delivery Strategy (Phase 1)",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53286#page=6"
+        },
+        {
+          "title": "Bury, 2 December 2026: Bury Town Centre Delivery Strategy (Phase 1)",
+          "url": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53286#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://councildecisions.bury.gov.uk/mgConvert2PDF.aspx?ID=53286#page=6"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-davenport-green",
+      "region": "gm",
+      "name": "Davenport Green",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Strategic infrastructure c.£115m; developer contributions c.£118m across about 59ha.",
+      "funding": "",
+      "stage": "proposed",
+      "status": "Recommended that the Executive approves the masterplan for five-week public consultation, delegates arrangements and the consultation response to the Corporate Director of Place, and notes that adoption will follow in 2027. Strategic infrastructure costs for Davenport Green are anticipated at approximately £115m (excluding education and health). Developers would pay a proportionate contribution of approximately £2m per Net Developable Area, which could secure approximately £118m across about 59 hectares and would yield £3m more than the anticipated costs.",
+      "status_date": "2026-12-14",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.372,
+      "lng": -2.295,
+      "loc_precision": "area",
+      "place": "Davenport Green, near Wythenshawe",
+      "sources": [
+        {
+          "title": "Trafford, 14 December 2026: Davenport Green Masterplan: Approval for Public Consultation",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=56209#page=1"
+        },
+        {
+          "title": "Trafford, 14 December 2026: Davenport Green Masterplan: Approval for Public Consultation",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=56209#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=56209#page=1"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-piccadilly-gardens-passenger-improvements",
+      "region": "gm",
+      "name": "Piccadilly Gardens passenger improvements",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 6.82,
+      "value_note": "",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Approval requested for a drawdown of £6.82m Integrated Settlement funding, with a full business case to be independently reviewed before final approval and delivery.",
+      "status_date": "2026-11-26",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.481,
+      "lng": -2.237,
+      "loc_precision": "site",
+      "place": "Piccadilly Gardens, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 26 November 2026: Piccadilly Gardens Passenger Improvements",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=12"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=12"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-ashton-and-stalybridge-mayoral-development-corporation",
+      "region": "gm",
+      "name": "Ashton and Stalybridge Mayoral Development Corporation",
+      "aliases": [],
+      "type": "designation",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Flagship funding for the Ashton and Stalybridge MDC is included in the grants recommended for acceptance.",
+      "status_date": "2026-11-25",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.486,
+      "lng": -2.07,
+      "loc_precision": "area",
+      "place": "Ashton-under-Lyne and Stalybridge",
+      "sources": [
+        {
+          "title": "Tameside, 25 November 2026: Greater Manchester Combined Authority / Homes England Revenue Funding 2026/27",
+          "url": "https://tameside.moderngov.co.uk/mgConvert2PDF.aspx?ID=215731#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://tameside.moderngov.co.uk/mgConvert2PDF.aspx?ID=215731#page=6"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-kao-data-data-centre-stockport",
+      "region": "gm",
+      "name": "Kao Data data centre, Stockport",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": 350,
+      "value_note": "£350m; 40,000 sq m; 50 to 100 jobs.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "Kao Data's new 40,000 sqm facility in Stockport is a £350M investment that will employ 50 to 100 workers. The paper notes data centres create relatively few long-term direct jobs compared with their land take, though construction-phase employment is significant.",
+      "status_date": "2026-11-13",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.41,
+      "lng": -2.15,
+      "loc_precision": "area",
+      "place": "Stockport",
+      "sources": [
+        {
+          "title": "GMCA, 13 November 2026: Delivering Digital Critical National Infrastructure (CNI) and access to compute for Greater Manchester and the UK",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46192#page=40"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46192#page=40"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-campfield-allied-london",
+      "region": "gm",
+      "name": "Campfield (Allied London)",
+      "aliases": [
+        "Campfield Campus",
+        "Foundry"
+      ],
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Recoverable working capital loan of up to £2.5m.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommendation to approve a recoverable working capital loan of up to £2,500,000 to Allied London to support the Campfield development.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.477,
+      "lng": -2.253,
+      "loc_precision": "site",
+      "place": "Campfield, Deansgate, Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 11 December 2026: Greater Manchester Good Growth Fund December Allocations",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46767#page=14"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-north-trafford-heat-zone",
+      "region": "gm",
+      "name": "North Trafford heat zone",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "energy"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "proposed",
+      "status": "Recommended approval of the public consultation on the North Trafford Heat Zone boundary, with designation to come back to Executive.",
+      "status_date": "2026-11-16",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.465,
+      "lng": -2.295,
+      "loc_precision": "area",
+      "place": "North Trafford",
+      "sources": [
+        {
+          "title": "Trafford, 16 November 2026: Heat Network Zoning – (i) Zone Coordination Body and (ii) zone boundary consultation",
+          "url": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=55978#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democratic.trafford.gov.uk/mgConvert2PDF.aspx?ID=55978#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "gm-transport-for-city-regions-greater-manchester-2027-2032",
+      "region": "gm",
+      "name": "Transport for City Regions (Greater Manchester, 2027–2032)",
+      "aliases": [
+        "TCR"
+      ],
+      "type": "fund",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 2470,
+      "value_note": "£2.47bn, April 2027 to March 2032.",
+      "funding": "",
+      "stage": "approved",
+      "status": "The Spending Review confirmed Greater Manchester's Transport for City Regions allocation of £2.47bn for April 2027 to March 2032. A five-year Delivery Plan and a new Local Transport Plan 2050 are due to go to the Combined Authority for adoption in early 2027. The council has developed a prioritised pipeline for the new Transport for City Regions (TCR) funding period, which provides approximately £2.5bn for transport across Greater Manchester from 2027 to 2032. Specific funding allocations will go through the GMCA Capital Programme process, beginning in spring 2027. The new Transport for City Regions spending period will provide approximately £2.5bn for transport across Greater Manchester from 2027 to 2032. The Council has prepared a prioritised delivery pipeline, with specific allocations to be taken forward through the GMCA Capital Programme process from spring 2027.",
+      "status_date": "2026-12-09",
+      "unknowns": "",
+      "lat": 53.48,
+      "lng": -2.24,
+      "loc_precision": "region",
+      "place": "Greater Manchester",
+      "sources": [
+        {
+          "title": "GMCA, 26 November 2026: Transport Infrastructure Pipeline",
+          "url": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=7"
+        },
+        {
+          "title": "Manchester, 9 December 2026: Manchester Transport Strategy 2027 - 37",
+          "url": "https://democracy.manchester.gov.uk/mgConvert2PDF.aspx?ID=69298#page=9"
+        },
+        {
+          "title": "Manchester, 1 December 2026: Manchester Transport Strategy 2027 - 37",
+          "url": "https://democracy.manchester.gov.uk/mgConvert2PDF.aspx?ID=69316#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.greatermanchester-ca.gov.uk/mgConvert2PDF.aspx?ID=46403#page=7"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-one-pall-mall-gardens",
+      "region": "lcr",
+      "name": "One Pall Mall Gardens",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": 22.5,
+      "value_note": "£22.5m patient equity to Liverpool City Council.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended approval of £22,500,000 patient equity investment to Liverpool City Council for One Pall Mall Gardens.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.4095,
+      "lng": -2.9935,
+      "loc_precision": "site",
+      "place": "Pall Mall, Liverpool",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Land & Property Investment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=4"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-martins-bank-building",
+      "region": "lcr",
+      "name": "Martins Bank building",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "value_gbp_m": 22,
+      "value_note": "£22m grant to Karrev (Martins) Ltd.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended: approve a Grant allocation of £22,000,000 to Karrev (Martins) Ltd, and delegate authority to the Executive Director of Investment and Delivery to finalise funding terms and the grant agreement in consultation with the Executive Director of Resources and the Monitoring Officer.",
+      "status_date": "2026-11-06",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.4065,
+      "lng": -2.992,
+      "loc_precision": "site",
+      "place": "Water Street, Liverpool",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Land and Property Investment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86956#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86956#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-liverpool-baltic-station",
+      "region": "lcr",
+      "name": "Liverpool Baltic station",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "value_gbp_m": 160,
+      "value_note": "£144.3m for the station and £15.7m for highways works, approved December 2026.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Approved £144.3m for the Baltic Rail Station and £15.7m for associated highways works, plus use of reserves for land purchase and delegated authority to the Executive Director – Place. Recommended that the Combined Authority approve capital funding of £144.3m for the Baltic Rail Station and £15.7m for associated highways works, and delegate authority to the Executive Director – Place to put the funding and contractual arrangements in place.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.396,
+      "lng": -2.982,
+      "loc_precision": "site",
+      "place": "Baltic Triangle, Liverpool",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Station Investment Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87840#page=11"
+        },
+        {
+          "title": "LCRCA, 6 November 2026: Station Investment Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86949#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87840#page=11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-marine-lake-events-centre-southport",
+      "region": "lcr",
+      "name": "Marine Lake Events Centre, Southport",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "culture",
+        "growth"
+      ],
+      "value_gbp_m": 17.7,
+      "value_note": "Up to £17.7m capital to Sefton Council.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended that the CA reaffirm support and reconfirm capital investment of up to £17,696,690 to Sefton Council, and note the existing delegation to finalise funding terms and agreements.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.651,
+      "lng": -3.009,
+      "loc_precision": "site",
+      "place": "Marine Lake, Southport",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Marine Lake Events Centre",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87385#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87385#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-project-halo-st-helens",
+      "region": "lcr",
+      "name": "Project Halo, St Helens",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": 7.5,
+      "value_note": "£7.5m patient equity to St Helens Council.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended approval of £7,500,000 patient equity investment to St Helens Council for Project Halo.",
+      "status_date": "2026-12-11",
+      "unknowns": "What and where the project is. Marker is approximate.",
+      "lat": 53.4535,
+      "lng": -2.7375,
+      "loc_precision": "area",
+      "place": "St Helens",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Land & Property Investment",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87380#page=5"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-birkenhead-central-gateway-hind-street-and-argyle-street",
+      "region": "lcr",
+      "name": "Birkenhead Central Gateway (Hind Street and Argyle Street)",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth",
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£18.6m TCR allocation for Hind Street, to be approved after the full business case.",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Approve the revisions to funding and project delivery arrangements for Hind Street (recommendation 2.1(d)); formal approval of the £18.6m TCR allocation will be requested next year after the Full Business Case. Approve the material changes and extend completion from 31st March 2027 to 31st March 2028 (recommendation 2.1(a)). Approved the Birkenhead Central Gateway (Argyle St) changes, the £400,791 transfer for Made Smarter, a £1,000,000 allocation to the Housing Pre-Development Fund, and revisions to Hind Street funding and delivery.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.3895,
+      "lng": -3.0215,
+      "loc_precision": "area",
+      "place": "Central Birkenhead",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Birkenhead Central Gateway (hind Street)",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86955#page=5"
+        },
+        {
+          "title": "LCRCA, 6 November 2026: Birkenhead Central Gateway (argyle Street)",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86955#page=4"
+        },
+        {
+          "title": "LCRCA, 11 December 2026: Strategic Investment Fund Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87840#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86955#page=5"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-housing-accelerator-fund-liverpool-city-region",
+      "region": "lcr",
+      "name": "Housing Accelerator Fund (Liverpool City Region)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "housing"
+      ],
+      "value_gbp_m": 135,
+      "value_note": "Loan facility up to £135m.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended that the Combined Authority endorses arrangements to access the HAF loan facility and delegates authority to the Executive Director for Investment & Delivery, in consultation with the Executive Director of Resources and the Monitoring Officer, to access the LCR HAF allocation of up to £135m.",
+      "status_date": "2026-12-11",
+      "unknowns": "",
+      "lat": 53.41,
+      "lng": -2.98,
+      "loc_precision": "region",
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA, 11 December 2026: Housing Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87413#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=87413#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-local-innovation-partnerships-fund-liverpool-city-region",
+      "region": "lcr",
+      "name": "Local Innovation Partnerships Fund (Liverpool City Region)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "innovation",
+        "commercialisation"
+      ],
+      "value_gbp_m": 30,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "The Liverpool City Region is earmarked to receive at least £30 million over five years from the UKRI-led Local Innovation Partnerships Fund. The Combined Authority has taken a partnership-led approach, focused on commercialisation, translational R&D and inclusive innovation-led growth in life sciences, materials chemistry, AI and emerging technologies, and financial and social innovation.",
+      "status_date": "2026-11-06",
+      "unknowns": "",
+      "lat": 53.41,
+      "lng": -2.98,
+      "loc_precision": "region",
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: The Future Of Business Support",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86952#page=18"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86952#page=18"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-station-estate-improvements-programme",
+      "region": "lcr",
+      "name": "Station estate improvements programme",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 26,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "A £26 million allocation from TCR funding was approved in July 2026 for a programme of estate improvements across the public transport network, with some works hoped to start before April 2027. The paper also reports early feasibility work on a significant Moorfields scheme linked to regeneration plans, and a Runcorn station redevelopment funded by TCR.",
+      "status_date": "2026-11-06",
+      "unknowns": "",
+      "lat": 53.41,
+      "lng": -2.98,
+      "loc_precision": "region",
+      "place": "Liverpool City Region",
+      "sources": [
+        {
+          "title": "LCRCA, 6 November 2026: Station Investment Update",
+          "url": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86949#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://liverpoolcityregion-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=86949#page=5"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "lcr-sutton-oak-link",
+      "region": "lcr",
+      "name": "Sutton Oak Link",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "proposed",
+      "status": "Allocation included in the indicative programme recommended for approval; scope still to be determined through business case development.",
+      "status_date": "2026-11-18",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.442,
+      "lng": -2.718,
+      "loc_precision": "area",
+      "place": "Sutton Oak, St Helens",
+      "sources": [
+        {
+          "title": "St. Helens, 18 November 2026: Transport for City Regions Programme 2027-2032",
+          "url": "https://StHelens.moderngov.co.uk/mgConvert2PDF.aspx?ID=182394#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://StHelens.moderngov.co.uk/mgConvert2PDF.aspx?ID=182394#page=6"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-qts-data-centre-campus-cambois",
+      "region": "ne",
+      "name": "QTS data centre campus, Cambois",
+      "aliases": [
+        "North East AI Growth Zone"
+      ],
+      "type": "private_investment",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "value_gbp_m": 10000,
+      "value_note": "£10bn (Blackstone/QTS); more than 1,600 jobs. Part of the North East AI Growth Zone.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "Enabling works have started on the £10bn QTS data centre campus at Cambois, expected to create more than 1,600 jobs. It forms part of the North East AI Growth Zone.",
+      "status_date": "2026-12-02",
+      "unknowns": "Marker is approximate.",
+      "lat": 55.152,
+      "lng": -1.528,
+      "loc_precision": "area",
+      "place": "Cambois, Blyth",
+      "sources": [
+        {
+          "title": "Northumberland, 2 December 2026: Economic Development and Growth update",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-northumberland-growth-fund",
+      "region": "ne",
+      "name": "Northumberland Growth Fund",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": 110,
+      "value_note": "Up to £110m released in phases from the QTS investment; £18.25m received.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "The Northumberland Growth Fund is a new investment fund unlocked by the £10billion QTS Blackstone investment in the Cambois data centre campus, with funding released in phases up to a maximum of £110m. To date, £18.25m has been received and allocated, with the rest tied to completion of building phases.",
+      "status_date": "2026-12-02",
+      "unknowns": "",
+      "lat": 55.1,
+      "lng": -1.6,
+      "loc_precision": "region",
+      "place": "Northumberland",
+      "sources": [
+        {
+          "title": "Northumberland, 2 December 2026: Northumberland Growth Fund",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-energy-central-institute-blyth",
+      "region": "ne",
+      "name": "Energy Central Institute, Blyth",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "skills",
+        "energy"
+      ],
+      "value_gbp_m": 25,
+      "value_note": "£25m. JDR Cable Systems has opened a £130m+ facility at Northumberland Energy Park nearby.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "JDR Cable Systems has opened a £130m+ facility at Northumberland Energy Park, and construction has started on the £25m Energy Central Institute in Blyth. The Energy Central Institute is also one of the investments progressing under the Growth Fund.",
+      "status_date": "2026-12-02",
+      "unknowns": "Marker is approximate.",
+      "lat": 55.133,
+      "lng": -1.51,
+      "loc_precision": "area",
+      "place": "Blyth",
+      "sources": [
+        {
+          "title": "Northumberland, 2 December 2026: Economic Development and Growth update",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34424#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-energising-blyth",
+      "region": "ne",
+      "name": "Energising Blyth",
+      "aliases": [],
+      "type": "programme",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "value_gbp_m": 95,
+      "value_note": "",
+      "funding": "",
+      "stage": "delivering",
+      "status": "The route is a significant part of the £95m Energising Blyth Programme, a placemaking 'whole town' programme supported by UK Government, Northumberland County Council and the North East Mayoral Strategic Authority. The route is also expected to support future connectivity to the Chase Farm Link, proposed as part of the Blyth Relief Road. The paper sets out external funding secured for culture and placemaking, including £1.5m through the Town Deal for Energising Blyth, £0.355m via the North East Mayoral Strategic Authority for the Festival of Energy with ORE Catapult and others, and £0.215m from the NE MSA Events Programme. It also reports £0.597m over four years for the Pride in Place Culture and Placemaking 2 project and £2.34m attracted by Create Berwick.",
+      "status_date": "2026-12-08",
+      "unknowns": "Marker is approximate.",
+      "lat": 55.127,
+      "lng": -1.51,
+      "loc_precision": "area",
+      "place": "Blyth town centre",
+      "sources": [
+        {
+          "title": "Northumberland, 10 November 2026: Bebside to Town Centre Active Travel Route - Full Business Case",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=33786#page=1"
+        },
+        {
+          "title": "Northumberland, 8 December 2026: Northumberland Cultural Investment Programme",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34538#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=33786#page=1"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-gateshead-central-integrated-transport-improvements",
+      "region": "ne",
+      "name": "Gateshead Central integrated transport improvements",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport",
+        "growth"
+      ],
+      "value_gbp_m": 100,
+      "value_note": "",
+      "funding": "",
+      "stage": "pipeline",
+      "status": "The pipeline lists the Gateshead Central Integrated Transport Improvements (GA02) at £100,000,000, covering remediation of the A167 Flyover/Viaduct and reconfiguration of the road network around Gateshead town centre. It aims to reduce severance and facilitate economic growth and regeneration, and Gateshead Interchange refurbishment is separately listed at £50,000,000.",
+      "status_date": "2026-11-24",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.961,
+      "lng": -1.604,
+      "loc_precision": "area",
+      "place": "Gateshead town centre",
+      "sources": [
+        {
+          "title": "North East MSA, 24 November 2026: Delivering the Mayor's Local Transport Plan",
+          "url": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://NorthEast-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=1926#page=1"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-hirst-regeneration-ashington",
+      "region": "ne",
+      "name": "Hirst regeneration, Ashington",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£3.79m council capital proposed; £5.63m sought from the National Housing Delivery Fund.",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Recommended: approve expanding the pilot area to Chestnut Street (Woodhorn Road to First Avenue), and consider £3.790m council capital funding in the February 2027 Budget and MTFP, conditional on the RIBA Stage 2 approvals. The Hirst team was notified in May 2026 that the North East MSA and Homes England had agreed the demonstrator street as a housing priority site aimed at the National Housing Delivery Fund, a £143m regional fund. An application for £5.630m has been submitted, but the fund does not cover construction costs, so other funding is needed for that phase.",
+      "status_date": "2026-12-08",
+      "unknowns": "Marker is approximate.",
+      "lat": 55.18,
+      "lng": -1.56,
+      "loc_precision": "area",
+      "place": "Hirst, Ashington",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Hirst Masterplan: Expansion of Pilot Area, Capital Funding and Home Loss and Disturbance Policy",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34520#page=2"
+        },
+        {
+          "title": "Northumberland, 8 December 2026: Hirst Masterplan: Expansion of Pilot Area, Capital Funding and Home Loss and Disturbance Policy",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34520#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34520#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-hadrian-s-wall-visitor-scheme-northumberland",
+      "region": "ne",
+      "name": "Hadrian's Wall visitor scheme, Northumberland",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "culture",
+        "nature"
+      ],
+      "value_gbp_m": 4.975,
+      "value_note": "",
+      "funding": "Borderlands Inclusive Growth Deal",
+      "stage": "approved",
+      "status": "Cabinet is recommended to approve expenditure of up to £4.975 million, funded in full by the Borderlands Inclusive Growth Deal, and to note that £0.339 million has already been spent and funded by revenue.",
+      "status_date": "2026-12-08",
+      "unknowns": "Marker is approximate.",
+      "lat": 55,
+      "lng": -2.35,
+      "loc_precision": "area",
+      "place": "Hadrian's Wall, Northumberland",
+      "sources": [
+        {
+          "title": "Northumberland, 8 December 2026: Borderlands – Hadrian's Wall Visitor Exploration Northumberland Project",
+          "url": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34534#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Northumberland.moderngov.co.uk/mgConvert2PDF.aspx?ID=34534#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "ne-blyth-to-st-mary-s-lighthouse-cycle-route",
+      "region": "ne",
+      "name": "Blyth to St Mary's Lighthouse cycle route",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 14,
+      "value_note": "",
+      "funding": "",
+      "stage": "proposed",
+      "status": "Members explored public consultation on transport schemes, noting opposition from Seaton Sluice residents to a proposed £14m cycle path upgrade between Blyth and St Mary's Lighthouse. They asked for further information on the business case and rationale for the upgrade.",
+      "status_date": "2026-12-08",
+      "unknowns": "Opposed by some Seaton Sluice residents. Marker is approximate.",
+      "lat": 55.09,
+      "lng": -1.47,
+      "loc_precision": "area",
+      "place": "Seaton Sluice",
+      "sources": [
+        {
+          "title": "North East MSA, 8 December 2026: OSC19/10/26 Transport Investment Programme",
+          "url": "https://northeast-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=1938#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://northeast-ca.moderngov.co.uk/mgConvert2PDF.aspx?ID=1938#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "sy-barnsley-dearne-2040-masterplan",
+      "region": "sy",
+      "name": "Barnsley Dearne 2040 masterplan",
+      "aliases": [],
+      "type": "strategy",
+      "themes": [
+        "growth",
+        "housing"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended that Cabinet approves publication of the Vision and Masterplan and the development of a phased delivery plan and investment programme.",
+      "status_date": "2026-12-02",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.53,
+      "lng": -1.35,
+      "loc_precision": "area",
+      "place": "Dearne Valley, Barnsley",
+      "sources": [
+        {
+          "title": "Barnsley, 2 December 2026: Barnsley Dearne 2040 Vision and Masterplan",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139505#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139505#page=1"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "sy-barnsley-highways-investment",
+      "region": "sy",
+      "name": "Barnsley highways investment",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 10,
+      "value_note": "",
+      "funding": "",
+      "stage": "pipeline",
+      "status": "Cabinet to note that officers will work up detailed proposals for the £10m, with a future Cabinet report to approve the Highways Capital Programme 2027/28.",
+      "status_date": "2026-11-04",
+      "unknowns": "",
+      "lat": 53.5526,
+      "lng": -1.4797,
+      "loc_precision": "region",
+      "place": "Barnsley",
+      "sources": [
+        {
+          "title": "Barnsley, 4 November 2026: £10m investment in Barnsley's highway network (Cab.04.11.2026/9)",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=138877#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=138877#page=4"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-steel-house-park-and-ride-redcar",
+      "region": "tv",
+      "name": "Steel House park and ride, Redcar",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 28.2,
+      "value_note": "",
+      "funding": "",
+      "stage": "delivering",
+      "status": "On 31 July 2026, £28.2m of grant funding was transferred to STDC to finance the Steel House Park & Ride Facility. The authority has since been unable to maintain its £30m liquidity level, and improved cash flow forecasting should allow the threshold to be reduced to £10m.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.609,
+      "lng": -1.07,
+      "loc_precision": "site",
+      "place": "Steel House, Redcar",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Treasury Management Mid-Year Review",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=208"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=208"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-endolys-plastic-film-recycling-plant-darlington",
+      "region": "tv",
+      "name": "Endolys plastic film recycling plant, Darlington",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "growth",
+        "energy"
+      ],
+      "value_gbp_m": 125,
+      "value_note": "",
+      "funding": "",
+      "stage": "delivering",
+      "status": "Plans for a £125 million plastic film recycling site at the former Cleveland Bridge and Engineering works in Darlington were approved in July 2026, with operations expected to begin before the end of the year. It would be one of the UK's largest advanced recycling projects and would regenerate a former industrial site.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.534,
+      "lng": -1.542,
+      "loc_precision": "site",
+      "place": "Former Cleveland Bridge works, Darlington",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Industry and large commercial: Current state",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=338"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=338"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-teesamp",
+      "region": "tv",
+      "name": "TeesAMP",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "innovation",
+        "growth"
+      ],
+      "value_gbp_m": 22.6,
+      "value_note": "£22.6m; 11ha.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "The paper highlights TeesAMP, a £22.6 million, 11-hectare advanced manufacturing park near Middlesbrough town centre, as a cluster for companies developing and commercialising advanced technologies. It also names the Port of Middlesbrough, Seqens and Teesside University as key innovation and industrial assets.",
+      "status_date": "2026-12-11",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.564,
+      "lng": -1.25,
+      "loc_precision": "site",
+      "place": "Teesside Advanced Manufacturing Park, Middlesbrough",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Industrial processes: Current state",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=465"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=465"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-business-rates-retention-zones-seal-sands-and-north-tees",
+      "region": "tv",
+      "name": "Business rates retention zones, Seal Sands and North Tees",
+      "aliases": [],
+      "type": "designation",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "proposed",
+      "status": "Tees Valley is expected to receive two Business Rates Retention Zones at Seal Sands and North Tees, retaining business rates growth above a baseline for up to 25 years, subject to full business case approval and legislation. The roadmap also proposes income tax assignment from 2028 and a £1.5billion borrowing facility for Mayoral Strategic Authorities.",
+      "status_date": "2026-12-01",
+      "unknowns": "Subject to full business case and legislation. Marker is approximate.",
+      "lat": 54.62,
+      "lng": -1.19,
+      "loc_precision": "area",
+      "place": "Seal Sands and North Tees",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: Autumn Budget 2026 and Fiscal Devolution Roadmap",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=61"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=61"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-steel-river-quay",
+      "region": "tv",
+      "name": "Steel River Quay",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "energy",
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "UK Infrastructure Bank loan",
+      "stage": "delivering",
+      "status": "TVCA says its experience of raising investment has focused mainly on a UK Infrastructure Bank loan for the Steel River Quay. It expects to engage a wider range of funders over the next 12 months as its investment pipeline develops.",
+      "status_date": "2026-12-01",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.595,
+      "lng": -1.12,
+      "loc_precision": "area",
+      "place": "Teesworks",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: HMT Northern Growth – Invitation for Views",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=81"
+        }
+      ],
+      "confidence": "medium",
+      "parent": "tv-teesworks",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=81"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-hopetown-darlington",
+      "region": "tv",
+      "name": "Hopetown Darlington",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "culture"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "at_risk",
+      "status": "Hopetown Darlington is flagged red for budget, with a pessimistic scenario showing a 2% overspend. The council is still engaging with Network Rail on costs, which could be a protracted process.",
+      "status_date": "2026-11-03",
+      "unknowns": "Budget rated red; costs still being agreed with Network Rail. Marker is approximate.",
+      "lat": 54.534,
+      "lng": -1.553,
+      "loc_precision": "site",
+      "place": "Hopetown, Darlington",
+      "sources": [
+        {
+          "title": "Darlington, 3 November 2026: Project Position Statement and Capital Programme Monitoring - Quarter 2",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29647#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-03",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29647#page=6"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-gresham-middlesbrough",
+      "region": "tv",
+      "name": "Gresham, Middlesbrough",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "housing"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Options: 441 build-to-rent homes or low-rise affordable housing.",
+      "funding": "",
+      "stage": "at_risk",
+      "status": "The Gresham site in Middlesbrough has a significant funding gap because public funding constraints led the partnership to reassess the scheme. The MDC Board was offered a revised build-to-rent scheme of 441 homes or a low-rise affordable housing scheme, and wants a preferred way forward in early 2027.",
+      "status_date": "2026-12-11",
+      "unknowns": "Significant funding gap; preferred option due early 2027. Marker is approximate.",
+      "lat": 54.572,
+      "lng": -1.246,
+      "loc_precision": "area",
+      "place": "Gresham, Middlesbrough",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Hartlepool and Middlesbrough Corporations Transition Plans",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=259"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=259"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-digital-transport-programme",
+      "region": "tv",
+      "name": "Digital Transport Programme",
+      "aliases": [],
+      "type": "programme",
+      "themes": [
+        "transport",
+        "innovation"
+      ],
+      "value_gbp_m": 70,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Approve the allocation of £70m of investment (£10m CRSTS and £60m TCR) to the Digital Transport Programme (Delegated Decision CF26-2026).",
+      "status_date": "2026-11-13",
+      "unknowns": "",
+      "lat": 54.57,
+      "lng": -1.24,
+      "loc_precision": "region",
+      "place": "Tees Valley",
+      "sources": [
+        {
+          "title": "TVCA, 13 November 2026: Delegated Decisions",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/TVCA-Cabinet-Agenda-Papers-13-November-2026.pdf#page=422"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/TVCA-Cabinet-Agenda-Papers-13-November-2026.pdf#page=422"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-mayoral-transport-fund-tees-valley",
+      "region": "tv",
+      "name": "Mayoral Transport Fund (Tees Valley)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£986.954m capital and £98m revenue; total capital programme £1.34bn including carried-forward CRSTS.",
+      "funding": "",
+      "stage": "approved",
+      "status": "The MTF / LTDP allocation is £986.954m of capital and £97.999m of revenue, and unspent CRSTS of £198.591m has been carried forward into 2026/27. Together with an allowance for over-programming this gives a total capital investment programme of £1,339.715m. TVCA has indicated that significant funding could come from the emerging Mayoral Transport Fund, available from April 2027 to March 2032, for growth proposals that need transport interventions. It encouraged the scheme to be widened to include the Wilkos site, and the whole site has been put forward for the programme, with access subject to TVCA approval.",
+      "status_date": "2026-12-01",
+      "unknowns": "",
+      "lat": 54.57,
+      "lng": -1.24,
+      "loc_precision": "region",
+      "place": "Tees Valley",
+      "sources": [
+        {
+          "title": "TVCA, 1 December 2026: MTF / LTDP Programme Progress Report",
+          "url": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=106"
+        },
+        {
+          "title": "Darlington, 3 November 2026: Cityheart – East Street and Wilkos Site Developments",
+          "url": "https://democracy.darlington.gov.uk/mgConvert2PDF.aspx?ID=29634#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/11/Transport-Committee-1.12.26-Agenda-and-papers-1.pdf#page=106"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "tv-good-growth-and-local-growth-funds-tees-valley",
+      "region": "tv",
+      "name": "Good Growth and Local Growth funds (Tees Valley)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "c.£8.39m Good Growth capital in 2027/28.",
+      "funding": "",
+      "stage": "approved",
+      "status": "TVCA will receive an indicative allocation of c.£8.39 million of capital grant funding in 2027/28 under the Good Growth Funds announced at Budget. How it is allocated has still to be determined in line with Local Growth Plan priorities and the investment pipeline, via a future Cabinet report. Approval is sought to add the Local Growth funding to the 2026/27 capital budget.",
+      "status_date": "2026-12-11",
+      "unknowns": "",
+      "lat": 54.57,
+      "lng": -1.24,
+      "loc_precision": "region",
+      "place": "Tees Valley",
+      "sources": [
+        {
+          "title": "TVCA, 11 December 2026: Draft Capital & Revenue Budget 2027/28, updated MTFP and Capital Programme 2027/28-2030/31",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=148"
+        },
+        {
+          "title": "TVCA, 11 December 2026: Capital Programme Draft Outturn 2026/27",
+          "url": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=236"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://teesvalley-ca.gov.uk/about/wp-content/uploads/sites/2/2026/12/TVCA-Cabinet-11th-December-2026-Agenda-Papers-1-2.pdf#page=148"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-metro-birmingham-eastside-extension",
+      "region": "wm",
+      "name": "Metro Birmingham Eastside extension",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Additional c.£107m approved; £44.2m CRSTS 2 pre-commitment. Phase 1 opened April 2026; full opening by May 2028.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "Phase 1 of the Metro Birmingham Eastside Extension opened to passengers in April 2026, and the full scheme is due to open by May 2028. The WMCA Board previously approved an additional (estimated) £107m from CRSTS 1 re-prioritisation and HS2 compensation, with a CRSTS 2 pre-commitment of £44.2m for costs after March 2027.",
+      "status_date": "2026-11-16",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.48,
+      "lng": -1.885,
+      "loc_precision": "area",
+      "place": "Digbeth, Birmingham",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37911#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37911#page=6"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-metro-line-1-enhancements",
+      "region": "wm",
+      "name": "Metro Line 1 enhancements",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "business_case",
+      "status": "The WMCA Board will consider a programme business case for Metro Line 1 enhancements on 22 January 2027. The item is open and is led by Transport for West Midlands.",
+      "status_date": "2026-11-13",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.53,
+      "lng": -1.98,
+      "loc_precision": "area",
+      "place": "Birmingham–Wolverhampton Metro line",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Metro Line 1 Enhancements PBC Programme Business Case",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37934#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37934#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-witton-and-aston-stations",
+      "region": "wm",
+      "name": "Witton and Aston stations",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 12.2,
+      "value_note": "",
+      "funding": "",
+      "stage": "business_case",
+      "status": "The Investment Board is due to approve the Full Business Case for the Witton and Aston stations enhancement project and the associated funding drawdown on 22 Mar 2027. It involves £12,200,000 of IP funding, and commercially sensitive parts will be put in an appendix.",
+      "status_date": "2026-12-14",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.513,
+      "lng": -1.884,
+      "loc_precision": "area",
+      "place": "Witton and Aston, Birmingham",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Witton and Aston Stations Full Business Case and Funding",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38648#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38648#page=4"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-kingshurst-village-centre-phase-2",
+      "region": "wm",
+      "name": "Kingshurst Village Centre phase 2",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": 8,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Investment Board approved £8m of IP funds for Phase 2 (excluding Phase 2a).",
+      "status_date": "2026-12-14",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.493,
+      "lng": -1.76,
+      "loc_precision": "site",
+      "place": "Kingshurst, Solihull",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Investment Programme Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38632#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38632#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-tipton-regeneration-programme",
+      "region": "wm",
+      "name": "Tipton regeneration programme",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£20m Local Regeneration Fund and £8.5m council.",
+      "funding": "",
+      "stage": "at_risk",
+      "status": "The Tipton Regeneration Programme is funded by £20 million from the Local Regeneration Fund (formerly Levelling Up Fund) and £8.502m from the council's Housing Revenue Account. The contractor's administration has created extra cost pressures, and completion may need funding above the original approved budget, with options still being evaluated.",
+      "status_date": "2026-11-11",
+      "unknowns": "Contractor's administration has added cost pressures. Marker is approximate.",
+      "lat": 52.529,
+      "lng": -2.067,
+      "loc_precision": "area",
+      "place": "Tipton",
+      "sources": [
+        {
+          "title": "Sandwell, 11 November 2026: Tipton Regeneration Scheme - Appointment of New Main Contractor",
+          "url": "https://Sandwell.moderngov.co.uk/mgConvert2PDF.aspx?ID=47572#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Sandwell.moderngov.co.uk/mgConvert2PDF.aspx?ID=47572#page=5"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-bilston-health-and-wellbeing-hub",
+      "region": "wm",
+      "name": "Bilston Health and Wellbeing Hub",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Recommended that Cabinet approve the scheme change to include a CDC, the progression of the enhanced scheme, the capital budget increase and delegated authority to agree contracts, leases and funding agreements. Approval is subject to confirmation of funding, affordability, occupier commitments and procurement outcomes. The programme assumes approval of the enhanced Bilston Health and Wellbeing Facility scheme, which is subject to a separate Cabinet report; if the budget is not approved, the programme will be reduced accordingly.",
+      "status_date": "2026-11-18",
+      "unknowns": "Subject to funding, affordability and occupier commitments. Marker is approximate.",
+      "lat": 52.566,
+      "lng": -2.073,
+      "loc_precision": "site",
+      "place": "Bilston",
+      "sources": [
+        {
+          "title": "Wolverhampton, 18 November 2026: Bilston Health Hub",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334580#page=7"
+        },
+        {
+          "title": "Wolverhampton, 18 November 2026: Our Future Council: Investing in Our City - Capital Investment Programme 2026-2027 to 2030-2031 Quarter Two Review",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334523#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334580#page=7"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-bentley-drive-walsall-total-developments",
+      "region": "wm",
+      "name": "Bentley Drive, Walsall (Total Developments)",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£20m Commercial Investment Fund loan, not yet drawn.",
+      "funding": "",
+      "stage": "approved",
+      "status": "The largest live commitments include Total Developments at Bentley Drive, Walsall, with a £20,000,000 loan and nothing yet drawn. A hotel scheme in Birmingham has a £17,290,000 loan with nothing drawn, and Birmingham Property Group at Gracechurch has a £13,750,000 loan.",
+      "status_date": "2026-12-14",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.59,
+      "lng": -2.03,
+      "loc_precision": "area",
+      "place": "Bentley Drive, Walsall",
+      "sources": [
+        {
+          "title": "WMCA, 14 December 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38581#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=38581#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-pendeford-park-wolverhampton",
+      "region": "wm",
+      "name": "Pendeford Park, Wolverhampton",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£12.2m loan; 160,000 sq ft on 10 acres; 300 jobs.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Pendeford Park Limited has a £12,200,000 CIF loan for an industrial scheme at Pendeford, Wolverhampton, of 160,000 sq ft on 10 acres, with 300 jobs. No drawdown is yet shown against this loan.",
+      "status_date": "2026-11-16",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.625,
+      "lng": -2.15,
+      "loc_precision": "area",
+      "place": "Pendeford, Wolverhampton",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-bilston-urban-village-industrial-scheme",
+      "region": "wm",
+      "name": "Bilston Urban Village industrial scheme",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£12.5m loan (£2.7m drawn); 83,000 sq ft; 165 jobs.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "Goold Estates' Bilston Urban Village industrial scheme in Wolverhampton has a CIF loan of £12,500,000, with only £2,681,364 drawn so far. The scheme is expected to deliver 83,000 sq ft and 165 jobs.",
+      "status_date": "2026-11-16",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.56,
+      "lng": -2.079,
+      "loc_precision": "area",
+      "place": "Bilston Urban Village, Wolverhampton",
+      "sources": [
+        {
+          "title": "WMCA, 16 November 2026: Commercial Investment Fund Dashboard",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-16",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37879#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-city-densification-fund-west-midlands",
+      "region": "wm",
+      "name": "City Densification Fund (West Midlands)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": 150,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Three recently announced funding streams have not yet been built into the budget: the City Densification Fund (£150m over five years), the Mayoral Regeneration Growth Fund (£110m over 20 years) and the Housing Accelerator Fund (£200m over 10 years). Their implications will be assessed once funding conditions are confirmed.",
+      "status_date": "2026-11-13",
+      "unknowns": "",
+      "lat": 52.48,
+      "lng": -1.9,
+      "loc_precision": "region",
+      "place": "West Midlands",
+      "sources": [
+        {
+          "title": "WMCA, 13 November 2026: Draft Budget 2027/28 and Medium Term Financial Plan and 2026/27 Financial Update",
+          "url": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37937#page=9"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://governance.wmca.org.uk/mgConvert2PDF.aspx?ID=37937#page=9"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wm-arts-centre-transformation-bilston",
+      "region": "wm",
+      "name": "Arts centre transformation, Bilston",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "culture"
+      ],
+      "value_gbp_m": 6,
+      "value_note": "",
+      "funding": "",
+      "stage": "delivering",
+      "status": "A council agreed to underwrite more than £500,000 to safeguard funding for the £6m arts centre transformation.",
+      "status_date": "2026-11-20",
+      "unknowns": "Marker is approximate.",
+      "lat": 52.566,
+      "lng": -2.074,
+      "loc_precision": "area",
+      "place": "Bilston",
+      "sources": [
+        {
+          "title": "Wolverhampton, 20 November 2026: Communications Plan Overview",
+          "url": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334992#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://wolverhampton.moderngov.co.uk/mgConvert2PDF.aspx?ID=334992#page=1"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-leeds-station-capacity-and-access",
+      "region": "wy",
+      "name": "Leeds station capacity and access",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 300,
+      "value_note": "",
+      "funding": "",
+      "stage": "pipeline",
+      "status": "The paper says Leeds Station will start with £300 million of investment to improve capacity, access and its link to the city centre. It also links this to thousands of homes at South Bank New Town and regeneration across Leeds.",
+      "status_date": "2026-12-03",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.795,
+      "lng": -1.548,
+      "loc_precision": "site",
+      "place": "Leeds station",
+      "sources": [
+        {
+          "title": "WYCA, 3 December 2026: West Yorkshire Rail Vision",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46429#page=10"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46429#page=10"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-leeds-sustainable-travel-gateway",
+      "region": "wy",
+      "name": "Leeds Sustainable Travel Gateway",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 46,
+      "value_note": "£46m; opened 9 November 2026; 700-space cycle hub.",
+      "funding": "",
+      "stage": "complete",
+      "status": "The Leeds Sustainable Travel Gateway opened on 9 November, representing a £46m investment at Leeds station. It includes improved public realm, new lifts, segregated cycle infrastructure and a 700-space cycle hub.",
+      "status_date": "2026-12-03",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.7952,
+      "lng": -1.5465,
+      "loc_precision": "site",
+      "place": "Leeds station",
+      "sources": [
+        {
+          "title": "WYCA, 3 December 2026: Rail Performance Quarterly Update",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46437#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46437#page=4"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-leeds-college-of-building",
+      "region": "wy",
+      "name": "Leeds College of Building",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "skills"
+      ],
+      "value_gbp_m": 15,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Approval in principle of up to £15m for Leeds College of Building, subject to business case approval, with delegated authority to the interim Chief Executive to approve the Final Business Case and release funding.",
+      "status_date": "2026-12-10",
+      "unknowns": "Which campus. Marker is approximate.",
+      "lat": 53.792,
+      "lng": -1.53,
+      "loc_precision": "area",
+      "place": "Leeds",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46510#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46510#page=8"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-castleford-regeneration-and-growth-corridor",
+      "region": "wy",
+      "name": "Castleford regeneration and growth corridor",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "transport",
+        "housing"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Development agreement with Muse Places signed October 2026 (up to 15 years); Castleford Riverside phase 1 under construction.",
+      "funding": "",
+      "stage": "delivering",
+      "status": "Castleford Growth Corridor works cannot start on site until February 2027 because Yorkshire Water is working on the corridor between August 2026 and January 2027. Capital spend overall is £157.4m against a £576.4m budget, with a forecast of £563.0m. The Development Agreement between Wakefield Council and Muse Places Ltd was executed on 16 October 2026, creating a Castleford Strategic Regeneration Partnership of up to 15 years. It covers housing growth, economic development, town centre renewal and securing external investment, with the Council keeping approval rights over every project and no commitment to specific spend. Castleford Riverside Phase 1 is under construction, delivering a riverside park, public realm and improved pedestrian and cycling links. With all land interests now secured, the Council will work with a Strategic Regeneration Partner on Riverside East and will procure demolition contractors. Recommended that Cabinet delegate authority to approve Pride in Place projects, funding allocations and delivery arrangements.",
+      "status_date": "2026-12-10",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.725,
+      "lng": -1.355,
+      "loc_precision": "area",
+      "place": "Castleford",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Financial Monitoring - Quarter 2 2026/27",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=2"
+        },
+        {
+          "title": "Wakefield, 19 November 2026: Strategic Regeneration Partner Projects - Castleford and Cathedral Quarter, Wakefield",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143613#page=4"
+        },
+        {
+          "title": "Wakefield, 17 November 2026: Key Regeneration Update Across the Five Towns: Progress, Delivery and Associated Approvals",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143524#page=10"
+        },
+        {
+          "title": "Wakefield, 17 November 2026: Key Regeneration Update Across the Five Towns: Progress, Delivery and Associated Approvals",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143524#page=11"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46515#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-a639-park-road",
+      "region": "wy",
+      "name": "A639 Park Road",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 11.9,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended: approve progression through decision point 4 (full business case) to delivery, with funding of £9,758,000 and a total scheme value of £11,901,000, subject to conditions.",
+      "status_date": "2026-11-26",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.695,
+      "lng": -1.31,
+      "loc_precision": "area",
+      "place": "Park Road, Pontefract",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: A639 Park Road",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46327#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46327#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-a6177-toller-lane-junction",
+      "region": "wy",
+      "name": "A6177 Toller Lane junction",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 8.56,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Approved the scheme progressing through Decision Point 4 (Full Business Case) and starting Activity 5 (Delivery), subject to conditions, taking total approved funding to £8,562,139, with £255,000 of development funding released immediately.",
+      "status_date": "2026-11-26",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.805,
+      "lng": -1.78,
+      "loc_precision": "site",
+      "place": "Toller Lane, Bradford",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Transport and Local Infrastructure",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=5"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=5"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-a62-to-cooper-bridge-corridor",
+      "region": "wy",
+      "name": "A62 to Cooper Bridge corridor",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport",
+        "housing"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Since 3 September 2026, delegated approvals have moved several Leeds and Kirklees transport schemes forward, including A62 to Cooper Bridge with total development costs rising to £6,096,509, New Town Eastside, and Kirkstall Road and Burley Road. Mobility Hubs Phase 1 also had a further £250,000 of development costs approved.",
+      "status_date": "2026-11-26",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.665,
+      "lng": -1.755,
+      "loc_precision": "area",
+      "place": "Cooper Bridge, Kirklees",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Delegated Decisions",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46327#page=13"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46327#page=13"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-westgate-connector-leeds",
+      "region": "wy",
+      "name": "Westgate connector, Leeds",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Approved the scheme progressing through Decision Point 2 to 4 (Business Justification Case) and starting Activity 5 (Delivery). The vote was 5 for, 1 against and 2 abstentions.",
+      "status_date": "2026-11-26",
+      "unknowns": "Marker is approximate.",
+      "lat": 53.799,
+      "lng": -1.55,
+      "loc_precision": "area",
+      "place": "Westgate, Leeds",
+      "sources": [
+        {
+          "title": "WYCA, 26 November 2026: Transport and Local Infrastructure",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46309#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-knottingley-regeneration-programme",
+      "region": "wy",
+      "name": "Knottingley regeneration programme",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "at_risk",
+      "status": "The report was noted; a proposed solution to the funding gap is due at Cabinet in November, with work on site to start the following year. Recommended that Cabinet approve £1.080 million of CIL funding, progression to construction, and delegated authority for an Agreement for Lease with Kellingley Miners Welfare FC.",
+      "status_date": "2026-11-19",
+      "unknowns": "Funding gap; a solution was due at Cabinet. Marker is approximate.",
+      "lat": 53.7092,
+      "lng": -1.2383,
+      "loc_precision": "area",
+      "place": "Knottingley",
+      "sources": [
+        {
+          "title": "Wakefield, 19 November 2026: Knottingley Regeneration Programme Update.",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143635#page=4"
+        },
+        {
+          "title": "Wakefield, 17 November 2026: Key Regeneration Update Across the Five Towns: Progress, Delivery and Associated Approvals",
+          "url": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143524#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://mg.wakefield.gov.uk/mgConvert2PDF.aspx?ID=143635#page=4"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-housing-investment-fund-west-yorkshire",
+      "region": "wy",
+      "name": "Housing Investment Fund (West Yorkshire)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "housing"
+      ],
+      "value_gbp_m": 334.62,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "West Yorkshire Combined Authority has developed a £334.62 million Housing Investment Fund within its four-year Integrated Settlement running from April 2026 to March 2030. Together Housing's High Rise strategy is included as a priority project in the indicative pipeline for this fund.",
+      "status_date": "2026-12-07",
+      "unknowns": "",
+      "lat": 53.8,
+      "lng": -1.55,
+      "loc_precision": "region",
+      "place": "West Yorkshire",
+      "sources": [
+        {
+          "title": "Calderdale, 7 December 2026: Calderdale Strategic Housing Partnership",
+          "url": "https://Calderdale.moderngov.co.uk/mgConvert2PDF.aspx?ID=22536#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://Calderdale.moderngov.co.uk/mgConvert2PDF.aspx?ID=22536#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-city-densification-fund-west-yorkshire",
+      "region": "wy",
+      "name": "City Densification Fund (West Yorkshire)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "housing",
+        "growth"
+      ],
+      "value_gbp_m": 145,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "The £145 million City Densification Fund has been agreed with Government. It will support additional housing and commercial development, and its revised outcomes and targets are in the draft Outcome Delivery Plan.",
+      "status_date": "2026-12-10",
+      "unknowns": "",
+      "lat": 53.8,
+      "lng": -1.55,
+      "loc_precision": "region",
+      "place": "West Yorkshire",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Integrated Settlement Progress Update & Outcome Delivery Plan",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46528#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46528#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-local-innovation-partnerships-fund-west-yorkshire",
+      "region": "wy",
+      "name": "Local Innovation Partnerships Fund (West Yorkshire)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "innovation"
+      ],
+      "value_gbp_m": 30,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "The Mayor reported that West Yorkshire had secured £30 million from the Local Innovation Partnerships Fund, working with UK Research and Innovation, to support business growth in Advanced Materials and Fintech. Future rounds of the fund will be fully devolved to West Yorkshire, and the Great North trade mission to India brought new health technology and textiles partnerships.",
+      "status_date": "2026-12-10",
+      "unknowns": "",
+      "lat": 53.8,
+      "lng": -1.55,
+      "loc_precision": "region",
+      "place": "West Yorkshire",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Mayor's Update",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=2"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "wy-regeneration-and-commercial-investment-fund",
+      "region": "wy",
+      "name": "Regeneration and Commercial Investment Fund",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Up to £6m development funding; extra £4m for the Employment Land Accelerator Fund.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Approved the programme to progress through Decision Point 2, development funding of up to £6,000,000, and an extra £4,000,000 (extended to March 2029) for the Employment Land Accelerator Fund. A recommendation delegating certain investment decisions to the Chief Executive (1.4) was withdrawn and referred back for further work.",
+      "status_date": "2026-12-10",
+      "unknowns": "",
+      "lat": 53.8,
+      "lng": -1.55,
+      "loc_precision": "region",
+      "place": "West Yorkshire",
+      "sources": [
+        {
+          "title": "WYCA, 10 December 2026: Regeneration Commercial Investment Support",
+          "url": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=7"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://westyorkshire.moderngov.co.uk/mgConvert2PDF.aspx?ID=46491#page=7"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-schneider-electric-smart-factory-scarborough",
+      "region": "yny",
+      "name": "Schneider Electric smart factory, Scarborough",
+      "aliases": [],
+      "type": "private_investment",
+      "themes": [
+        "growth",
+        "innovation"
+      ],
+      "value_gbp_m": 42,
+      "value_note": "",
+      "funding": "",
+      "stage": "complete",
+      "status": "Schneider Electric's new £42 million smart factory in Scarborough is cited as a blueprint for sustainable manufacturing, being net zero in scope 1 and 2 emissions. The paper also notes only 73.2% of premises in the region have gigabit-capable coverage, against 81.7% for the UK.",
+      "status_date": "2026-11-06",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.26,
+      "lng": -0.415,
+      "loc_precision": "area",
+      "place": "Scarborough",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: York and North Yorkshire's Strategy for a Sustainable Future - Final adoption",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=95"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=95"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-york-outer-ring-road-phase-1a",
+      "region": "yny",
+      "name": "York Outer Ring Road phase 1A",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": 42,
+      "value_note": "",
+      "funding": "",
+      "stage": "business_case",
+      "status": "Funding of £42 million is available for Phase 1A of the York Outer Ring Road (A19 to Wigginton Road), covering dualling, roundabout improvements, a new access north of Clifton Moor Roundabout and a 2.5km active travel route. Advanced works are planned for Spring 2027, followed by a Full Business Case to West Yorkshire Combined Authority. Projected in-year spend on the York Outer Ring Road is £2,563k, covering planning conditions, land negotiations and the full business case. Main construction of Phase 1A is now expected to start in 2028/29 and finish by the end of 2029/30, so most spend has slipped to those years.",
+      "status_date": "2026-12-01",
+      "unknowns": "Main construction now expected 2028/29 to 2029/30. Marker is approximate.",
+      "lat": 53.995,
+      "lng": -1.105,
+      "loc_precision": "area",
+      "place": "A19 to Wigginton Road, York",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Major Projects Update: York Outer Ring Road",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=13"
+        },
+        {
+          "title": "York, 3 November 2026: York Outer Ring Road (YORR)",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196316#page=29"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=13"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-castle-gateway-york",
+      "region": "yny",
+      "name": "Castle Gateway, York",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "culture",
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "The Castle and Eye of York scheme has secured planning approval, though tendering has been delayed and £500k of cost has moved from 2026/27 to 2027/28. A £1.1m WYCA allocation has been reconfirmed for the transport elements, and a £2m grant application has gone to YNYCA.",
+      "status_date": "2026-11-03",
+      "unknowns": "Tendering delayed. Marker is approximate.",
+      "lat": 53.956,
+      "lng": -1.08,
+      "loc_precision": "site",
+      "place": "Castle and Eye of York",
+      "sources": [
+        {
+          "title": "York, 3 November 2026: Castle Gateway",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196316#page=31"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-03",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196316#page=31"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-haxby-york-north-station",
+      "region": "yny",
+      "name": "Haxby (York North) station",
+      "aliases": [],
+      "type": "transport",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£4m council allocation; planning decision expected early 2027.",
+      "funding": "",
+      "stage": "pipeline",
+      "status": "Network Rail has appointed a design and build contractor for the new Haxby York North Station, and a planning application is expected to be determined at the start of 2027. The council has previously allocated £4 million, currently used for direct council costs, surrounding works and land purchase or transfer.",
+      "status_date": "2026-12-01",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.015,
+      "lng": -1.075,
+      "loc_precision": "site",
+      "place": "Haxby, York",
+      "sources": [
+        {
+          "title": "York, 1 December 2026: Major Projects Update: Haxby York North Station",
+          "url": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=14"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://democracy.york.gov.uk/mgConvert2PDF.aspx?ID=196807#page=14"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-brunswick-centre-and-sq1-scarborough",
+      "region": "yny",
+      "name": "Brunswick Centre and SQ1, Scarborough",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth",
+        "culture"
+      ],
+      "value_gbp_m": null,
+      "value_note": "£1m tranche 1; up to £6m tranche 2 in principle.",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommended: approve £1m tranche 1 capital funding, a Grant Funding Agreement with North Yorkshire Council, and in-principle ringfencing of up to £6m for tranche 2, all subject to due diligence and subsidy control advice.",
+      "status_date": "2026-11-06",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.281,
+      "lng": -0.402,
+      "loc_precision": "site",
+      "place": "Scarborough town centre",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Scarborough Mayoral Development Zone Update",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2216#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "parent": "yny-scarborough-mdz",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2216#page=3"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-scarborough-harbour-west-pier",
+      "region": "yny",
+      "name": "Scarborough Harbour West Pier",
+      "aliases": [],
+      "type": "capital_project",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": null,
+      "value_note": "",
+      "funding": "",
+      "stage": "approved",
+      "status": "Recommendation to the Executive to approve the final budget, use of the ringfenced funds and the Scarborough Harbour reserve, and funding of the balance (currently estimated at £2.4m) from the Capital Contingencies Reserve, and to delegate authority to complete the agreements. The paper does not record the outcome.",
+      "status_date": "2026-12-01",
+      "unknowns": "Marker is approximate.",
+      "lat": 54.282,
+      "lng": -0.393,
+      "loc_precision": "site",
+      "place": "West Pier, Scarborough",
+      "sources": [
+        {
+          "title": "North Yorkshire, 1 December 2026: Scarborough Harbour West Pier Regeneration Scheme - Request for Funding",
+          "url": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98861#page=6"
+        }
+      ],
+      "confidence": "medium",
+      "parent": "yny-scarborough-mdz",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://edemocracy.northyorks.gov.uk/mgConvert2PDF.aspx?ID=98861#page=6"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-rural-bus-franchising-pilot",
+      "region": "yny",
+      "name": "Rural bus franchising pilot",
+      "aliases": [],
+      "type": "programme",
+      "themes": [
+        "transport"
+      ],
+      "value_gbp_m": null,
+      "value_note": "Services cost £16.7m a year now; £25.7m with level one improvements, £33.6m with level two.",
+      "funding": "",
+      "stage": "proposed",
+      "status": "The consultant's report estimates that bus services across the five rural pilot areas currently cost £16.7 million per year. This would rise to around £25.7 million with all level one improvements and £33.6 million with full level two implementation, with the Yorkshire Dales seeing the largest increase, from £1.1 million to approximately £8.1 million. The draft final report costs the proposed bus improvements across the five rural pilot areas, with an estimated baseline cost of £16.7m rising by £9m to £25.7m for level one improvements, and to £33.6m if level two improvements are made. The largest step-change is proposed for the Yorkshire Dales, rising from £1.1m to £2m at level one and £8.1m at level two, and no fare revenue has been assumed to offset these costs.",
+      "status_date": "2026-11-19",
+      "unknowns": "",
+      "lat": 54,
+      "lng": -1.5,
+      "loc_precision": "region",
+      "place": "Five rural pilot areas",
+      "sources": [
+        {
+          "title": "YNYCA, 19 November 2026: York and North Yorkshire Rural Franchising Pilot Study",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2258#page=11"
+        },
+        {
+          "title": "YNYCA, 19 November 2026: York and North Yorkshire Rural Franchising Pilot Study",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2258#page=108"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2258#page=11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-local-growth-fund-york-and-north-yorkshire",
+      "region": "yny",
+      "name": "Local Growth Fund (York and North Yorkshire)",
+      "aliases": [],
+      "type": "fund",
+      "themes": [
+        "growth"
+      ],
+      "value_gbp_m": 40,
+      "value_note": "",
+      "funding": "",
+      "stage": "delivering",
+      "status": "The Local Growth Plan unlocked a £40m Local Growth Fund, whose spend will now be managed across thematic areas such as business, skills and infrastructure. Sector work includes a Bio-Industrial cluster with Tees Valley CA, a Yorkshire Regional Defence & Security Cluster, £800,000 awarded through Great Ideas and Export Support grants totalling £1.2m.",
+      "status_date": "2026-11-06",
+      "unknowns": "",
+      "lat": 54,
+      "lng": -1.5,
+      "loc_precision": "region",
+      "place": "York and North Yorkshire",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: Transport and Economy Half Year Delivery Update 26/27",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2206#page=8"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2206#page=8"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "yny-energy-generation-accelerator-programme",
+      "region": "yny",
+      "name": "Energy Generation Accelerator Programme",
+      "aliases": [],
+      "type": "programme",
+      "themes": [
+        "energy"
+      ],
+      "value_gbp_m": 2.5,
+      "value_note": "£2.5m; includes Harewood Whin Green Energy Park (solar, 5MW+).",
+      "funding": "",
+      "stage": "delivering",
+      "status": "The Strategy sets out a £2.5 million Energy Generation Accelerator Programme, already underway, to build an investment-ready pipeline of renewable energy projects. It also describes Harewood Whin Green Energy Park, a former landfill site being developed as a solar-first project producing more than 5MW.",
+      "status_date": "2026-11-06",
+      "unknowns": "",
+      "lat": 54,
+      "lng": -1.5,
+      "loc_precision": "region",
+      "place": "York and North Yorkshire",
+      "sources": [
+        {
+          "title": "YNYCA, 6 November 2026: York and North Yorkshire's Strategy for a Sustainable Future - Final adoption",
+          "url": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=36"
+        }
+      ],
+      "confidence": "medium",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "change": "Added from a reviewed council papers watcher proposal.",
+          "source": "https://YorkNorthYorks-CA.moderngov.co.uk/mgConvert2PDF.aspx?ID=2212#page=36"
+        }
+      ],
+      "last_checked": "2026-12-11"
     }
   ]
 }

@@ -1,0 +1,125 @@
+{
+  "_meta": {
+    "generated_by": "council papers watcher",
+    "date": "2026-12-07",
+    "region": "sy",
+    "how_to_review": "Each change has a source link and the quote it rests on. Merge the ones you agree with; nothing here is in schemes.json yet.",
+    "pulled_from": "https://github.com/vasantchariai-dev/councilwatch watcher/2026-12-07"
+  },
+  "patches": [],
+  "new": [
+    {
+      "id": "sy-goldthorpe-town-deal-programme",
+      "name": "Goldthorpe Town Deal programme",
+      "region": "sy",
+      "status": "The Goldthorpe Town Deal secured £23.1m of Government funding for 2022/23 to 2027/28, now fully allocated across Goldthorpe, Thurnscoe and Bolton upon Dearne. Projects include the Goldthorpe Housing Project and the ES10 employment site, and the paper notes weak property values, high vacancy and substantial private investment in major housing allocation sites.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Barnsley, 2 December 2026: Barnsley Dearne 2040 Vision and Masterplan",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139505#page=2"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "the Council secured £23.1m of Government funding to be delivered over the period 2022/23 to 2027/28.",
+        "page": 2,
+        "finding_id": "9c964584bbb0"
+      }
+    },
+    {
+      "id": "sy-pride-in-place-programme-rotherham-and-maltby-ea",
+      "name": "Pride in Place programme (Rotherham and Maltby East)",
+      "region": "sy",
+      "status": "Rotherham's Pride in Place programme is a 10 year, £19.5million government programme, split 75% capital and 25% revenue across three investment periods. The Council acts as Accountable Body, and Rotherham's plan was approved by MHCLG in March 2026.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Rotherham, 1 December 2026: Update on Pride in Place programme",
+          "url": "https://moderngov.rotherham.gov.uk/mgConvert2PDF.aspx?ID=161037#page=3"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "10 Year programme - £19.5million • 75% Capital / 25% Revenue • Divided into three investment periods – 4years, 3 years, 3 years",
+        "page": 3,
+        "finding_id": "ced326067eab"
+      }
+    },
+    {
+      "id": "sy-barnsley-dearne-2040-vision-and-masterplan",
+      "name": "Barnsley Dearne 2040 Vision and Masterplan",
+      "region": "sy",
+      "status": "Recommended that Cabinet approves publication of the Vision and Masterplan and the development of a phased delivery plan and investment programme.",
+      "status_date": "2026-12-02",
+      "sources": [
+        {
+          "title": "Barnsley, 2 December 2026: Barnsley Dearne 2040 Vision and Masterplan",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=139505#page=1"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Approves publication of the Barnsley Dearne 2040 Vision and Masterplan as the strategic framework for future regeneration and investment in the Dearne",
+        "page": 1,
+        "finding_id": "d55974d724f4"
+      }
+    },
+    {
+      "id": "sy-10m-investment-in-barnsley-s-highway-network",
+      "name": "£10m investment in Barnsley's highway network",
+      "region": "sy",
+      "status": "Cabinet to note that officers will work up detailed proposals for the £10m, with a future Cabinet report to approve the Highways Capital Programme 2027/28.",
+      "status_date": "2026-11-04",
+      "sources": [
+        {
+          "title": "Barnsley, 4 November 2026: £10m investment in Barnsley's highway network (Cab.04.11.2026/9)",
+          "url": "https://barnsleymbc.moderngov.co.uk/mgConvert2PDF.aspx?ID=138877#page=4"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "proposed £10m will cover the period from 2027/28 to 2030/31",
+        "page": 4,
+        "finding_id": "8697c7613a92"
+      }
+    },
+    {
+      "id": "sy-impact-fund-pride-in-place-rotherham",
+      "name": "Impact Fund (Pride in Place, Rotherham)",
+      "region": "sy",
+      "status": "The Impact Fund brings £1.5m to RMBC, made up of £604,000 for community facilities and £896,000 for a children's playground programme. It is aimed at community spaces, public spaces and high street and town centre revitalisation.",
+      "status_date": "2026-12-01",
+      "sources": [
+        {
+          "title": "Rotherham, 1 December 2026: Update on Pride in Place programme",
+          "url": "https://moderngov.rotherham.gov.uk/mgConvert2PDF.aspx?ID=161037#page=16"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": "Spotted by the council papers watcher. Type, stage, value and location not yet checked.",
+      "evidence": {
+        "quote": "Impact Fund - £1.5m to RMBC Objectives • Community Spaces • Public Spaces • High St & Town Centre revitalisation",
+        "page": 16,
+        "finding_id": "40685bff6f33"
+      }
+    }
+  ],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "new schemes only; patches still pending",
+    "accepted": [
+      "sy-barnsley-dearne-2040-vision-and-masterplan",
+      "sy-10m-investment-in-barnsley-s-highway-network"
+    ],
+    "rejected": [
+      "sy-goldthorpe-town-deal-programme",
+      "sy-pride-in-place-programme-rotherham-and-maltby-ea",
+      "sy-impact-fund-pride-in-place-rotherham"
+    ]
+  }
+}

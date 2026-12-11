@@ -66,7 +66,8 @@ const logPath = join(UPDATES, 'pulled.json');
 const log: { file: string; branch: string; commit: string; pulled: string; dropped: string[] }[] = existsSync(logPath)
   ? JSON.parse(readFileSync(logPath, 'utf8'))
   : [];
-const seen = new Set(log.map((l) => `${l.commit}:${l.file}`));
+// A file is pulled once, whichever branch carries it: later watcher branches also contain earlier days' files.
+const seen = new Set(log.map((l) => l.file));
 const today = new Date().toISOString().slice(0, 10);
 
 let pulled = 0;
@@ -76,7 +77,7 @@ for (const branch of branches) {
     .split('\n')
     .filter((f) => UPDATE_NAME.test(f));
   for (const file of files) {
-    if (seen.has(`${commit}:${file}`)) continue;
+    if (seen.has(file) || existsSync(join(UPDATES, 'applied', file))) continue;
     const parsed = updateFileSchema.safeParse(JSON.parse(git('show', `${branch}:updates/${file}`)));
     if (!parsed.success) {
       console.log(`${branch} ${file}: not in the expected format, skipped.`);

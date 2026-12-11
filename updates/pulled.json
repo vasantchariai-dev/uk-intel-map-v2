@@ -56,5 +56,115 @@
     "commit": "f408a281925f153fb683bbe5297b92f8148aba24",
     "pulled": "2026-11-30",
     "dropped": []
+  },
+  {
+    "file": "2026-12-07-bel.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"5G Innovation Region\": the map already tracks it",
+      "new scheme \"Lagan Pedestrian and Cycle Bridge\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-ccr.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Local Growth Fund (Wales)\": the map already tracks it",
+      "new scheme \"Cardiff Parkway\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-em.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Local Growth Fund (EMCCA)\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-gcr.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Neuranics\": the map already tracks it",
+      "new scheme \"Glasgow City Region City Deal\": the map already tracks it",
+      "new scheme \"Laser Supply Chain and Advanced Packaging\": the map already tracks it",
+      "new scheme \"Enabling Commercial Space (ECS) Programme\": the map already tracks it",
+      "new scheme \"NCASP\": the map already tracks it",
+      "new scheme \"Cowlairs\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-gm.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Wigan-Hindley Link Road\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-lcr.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Connected Places - St Helens Town Centre\": the map already tracks it",
+      "new scheme \"Glass Futures\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-ne.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Aykley Heads, Durham\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-sy.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": []
+  },
+  {
+    "file": "2026-12-07-tv.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Darlington Economic Campus (Brunswick Street)\": the map already tracks it"
+    ]
+  },
+  {
+    "file": "2026-12-07-wm.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": []
+  },
+  {
+    "file": "2026-12-07-wy.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": []
+  },
+  {
+    "file": "2026-12-07-yny.json",
+    "branch": "watcher/2026-12-07",
+    "commit": "f8d22917a1474b2dacb56d968cf992be3a332212",
+    "pulled": "2026-12-11",
+    "dropped": [
+      "new scheme \"Selby Station Gateway\": the map already tracks it"
+    ]
   }
 ]

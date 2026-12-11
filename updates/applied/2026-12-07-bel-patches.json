@@ -98,5 +98,18 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "bel-brcd#0"
+    ],
+    "rejected": [
+      "bel-amic#1",
+      "bel-ireach#2",
+      "bel-belfast-stories#3",
+      "bel-city-centre#4"
+    ]
+  }
 }

@@ -116,5 +116,19 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "yny-selby-growth-zone#3",
+      "yny-bioyorkshire#5"
+    ],
+    "rejected": [
+      "yny-transport-settlement#0",
+      "yny-carbon-negative#1",
+      "yny-scarborough-mdz#2",
+      "yny-york-central#4"
+    ]
+  }
 }

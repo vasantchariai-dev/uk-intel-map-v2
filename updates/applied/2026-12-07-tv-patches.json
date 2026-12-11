@@ -116,5 +116,19 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "tv-teesworks#0",
+      "tv-freeport#2",
+      "tv-investment-zone#3"
+    ],
+    "rejected": [
+      "tv-transport-plan#1",
+      "tv-best-value-inspection#4",
+      "tv-darlington-station#5"
+    ]
+  }
 }

@@ -242,5 +242,26 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "em-lipf#0",
+      "em-ratcliffe#3",
+      "em-step-fusion#4",
+      "em-trent-supercluster#5",
+      "em-connected-factories#6",
+      "em-energy-plans#7",
+      "em-alstom#8",
+      "em-becketwell#9",
+      "em-peak-resort#10",
+      "em-brrz#11",
+      "em-visitor-economy#12"
+    ],
+    "rejected": [
+      "em-investment-zone#1",
+      "em-freeport#2"
+    ]
+  }
 }

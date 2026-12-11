@@ -62,5 +62,15 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [],
+    "rejected": [
+      "em-visitor-economy#0",
+      "em-investment-zone#1",
+      "em-freeport#2"
+    ]
+  }
 }

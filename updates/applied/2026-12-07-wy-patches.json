@@ -170,5 +170,22 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "wy-bus-franchising#0",
+      "wy-bradford-city-village#1",
+      "wy-mass-transit#2",
+      "wy-leeds-south-bank#3",
+      "wy-lba-parkway#6",
+      "wy-investment-zone#7",
+      "wy-bradford-dhez#8"
+    ],
+    "rejected": [
+      "wy-investment-pipeline#4",
+      "wy-wakefield-city-centre#5"
+    ]
+  }
 }

@@ -224,5 +224,25 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks). Part of this item is exempt: record it in unknowns as exempt."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "gm-good-growth-fund#0",
+      "gm-ashton#1",
+      "gm-whitworth-street-west#2",
+      "gm-trafford-wharf#3",
+      "gm-wingates#4",
+      "gm-kendals#6",
+      "gm-cottonworks-wigan#8",
+      "gm-prestwich#9",
+      "gm-victoria-north#11"
+    ],
+    "rejected": [
+      "gm-princes-gate#5",
+      "gm-sister#7",
+      "gm-atom-valley#10"
+    ]
+  }
 }

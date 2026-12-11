@@ -296,5 +296,29 @@
       "note": "Proposed by the council papers watcher. Stage and value are not changed: check the paper and update them by hand if needed. Matched through the watcher's watch list (a scheme the map tracks)."
     }
   ],
-  "new": []
+  "new": [],
+  "_review": {
+    "reviewed": "2026-12-11",
+    "scope": "patches",
+    "accepted": [
+      "wm-investment-programme#0",
+      "wm-city-centre-south#1",
+      "wm-arden-cross#3",
+      "wm-bus#5",
+      "wm-futures-fund#6",
+      "wm-gigapark#8",
+      "wm-gic#9",
+      "wm-wolverhampton-city-centre#11",
+      "wm-bemdc#14"
+    ],
+    "rejected": [
+      "wm-crsts#2",
+      "wm-cif-rif#4",
+      "wm-investment-zone#7",
+      "wm-west-bromwich#10",
+      "wm-construction-skills#12",
+      "wm-sports-quarter#13",
+      "wm-metro-sports-quarter#15"
+    ]
+  }
 }
